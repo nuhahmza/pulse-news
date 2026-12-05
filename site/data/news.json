@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-05T17:25:26.988Z",
+ "updated": "2026-12-05T23:25:01.426Z",
  "items": [
+  {
+   "title": "Nikon Z70 vs. Nikon Z50II comparison",
+   "link": "https://nikonrumors.com/2026/12/05/nikon-z70-vs-nikon-z50ii-comparison.aspx/",
+   "summary": "With the official announcement of the new Nikon Z70, Nikon finally has a high-end APS-C mirrorless body sitting above the Z50II. Both cameras use the DX format and run on the EXPEED 7 processor, so on paper they share th",
+   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Z70-vs.-Nikon-Z50II-comparison-550x307.webp",
+   "source": "Nikon Rumors",
+   "category": "photo",
+   "date": "2026-12-05T22:55:34.000Z"
+  },
+  {
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
+   "category": "ai",
+   "date": "2026-12-05T22:46:47.000Z"
+  },
+  {
+   "title": "RED Control App Now Supports the Nikon ZR – Live View, Focus and Iris Control, Anamorphic De-Squeeze",
+   "link": "https://www.cined.com/red-control-app-nikon-zr-support-live-view-focus-iris-control-anamorphic-de-squeeze/",
+   "summary": "RED has just updated its RED Control and RED Control Pro apps with support for the Nikon ZR. Connect the camera over USB or Wi-Fi, and you get live view, LUTs, framing guides, anamorphic de-squeeze, focus and iris contro",
+   "image": "https://www.cined.com/content/uploads/2026/12/red-control-app-nikon-zr-featured-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-05T21:55:27.000Z"
+  },
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-05T20:22:40.000Z"
+  },
+  {
+   "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+   "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+   "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to ",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-05T20:04:56.000Z"
+  },
+  {
+   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+   "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half th",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-05T20:00:14.000Z"
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptograph",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
+   "category": "ai",
+   "date": "2026-12-05T19:49:32.000Z"
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-05T18:51:03.000Z"
+  },
+  {
+   "title": "5 Ways to Combine Your Old Photographs Into a New Composition",
+   "link": "https://fstoppers.com/education/5-ways-combine-your-old-photographs-new-composition-905703?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Polyptychs give photographers a new way to work with images they already have, rather than yet another set of recommendations on how to shoot properly. [ Read More ]",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/main.jpg.webp?itok=hgrC56-F",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-05T17:03:01.000Z"
+  },
   {
    "title": "Jensen Huang does not recall",
    "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
@@ -27,6 +108,15 @@
    "source": "Fuji Rumors",
    "category": "photo",
    "date": "2026-12-05T16:04:09.000Z"
+  },
+  {
+   "title": "Why a Used Canon EOS 5DS R and 3 Primes Make a Portrait Kit for Under $2,000",
+   "link": "https://fstoppers.com/education/why-used-canon-eos-5ds-r-and-3-primes-make-portrait-kit-under-2000-905765?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "A Canon EOS 5DS R and three fast primes would have cost more than $12,500 new, adjusted for inflation, and the same kit now sells used for a small slice of that. If most of your work is portraits, an older high-resolutio",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_7.jpg.webp?itok=4eESe3TF",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-05T16:03:02.000Z"
   },
   {
    "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
@@ -261,6 +351,15 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-05T09:46:19.000Z"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-05T09:00:00.000Z"
   },
   {
    "title": "Kondor Blue Mini Mic Mount",
@@ -506,15 +605,6 @@
    "date": "2026-12-04T19:19:49.000Z"
   },
   {
-   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-   "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-04T19:11:44.000Z"
-  },
-  {
    "title": "Cinema Film for Your 35mm Camera: A Deep Dive into the Candido Collective",
    "link": "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/",
    "summary": "With this review, we are bringing the series of color negative films from the Candido Collective into our library of film reviews. [ Read More ]",
@@ -603,15 +693,6 @@
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-04T18:00:53.000Z"
-  },
-  {
-   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-   "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can ",
-   "image": "",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-04T17:56:52.000Z"
   },
   {
    "title": "Watch out, Whoop: Screenless Fitbit Air and Garmin Cirqa sales are setting records",
@@ -805,7 +886,7 @@
   {
    "title": "Nikon Z70 camera explained (videos)",
    "link": "https://nikonrumors.com/2026/12/04/nikon-z70-camera-explained-videos.aspx/",
-   "summary": "Here are several videos explaining the new Nikon Z70 camera (B&H | Erhardt | WEX | Canada): https://www.youtube.com/watch?v=nRF4X6amsYg Nikon Z70 vs. Fujifilm X-T6: the new flagship APS-C showdown The post Nikon Z70 came",
+   "summary": "Here are several videos explaining the new Nikon Z70 camera (B&H | Erhardt | WEX | Canada): https://www.youtube.com/watch?v=nRF4X6amsYg Nikon Z70 vs. Fujifilm X-T6: the new flagship APS-C showdown Nikon Z70 vs. Nikon Z50",
    "image": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Z70-camera-product-tour-550x309.jpg",
    "source": "Nikon Rumors",
    "category": "photo",
@@ -1361,15 +1442,6 @@
    "date": "2026-12-03T17:46:26.000Z"
   },
   {
-   "title": "My AI shopping agent failed me on Black Friday",
-   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could s",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "ai",
-   "date": "2026-12-03T17:42:52.000Z"
-  },
-  {
    "title": "‘The board did not ask me to leave,’ Jensen Huang says",
    "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
@@ -1377,15 +1449,6 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-03T17:36:34.000Z"
-  },
-  {
-   "title": "LinkedIn still has a ton of AI posts",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-   "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "ai",
-   "date": "2026-12-03T17:30:05.000Z"
   },
   {
    "title": "Why Bad Conditions Don't Exist in Landscape Photography",
@@ -1404,24 +1467,6 @@
    "source": "Google AI",
    "category": "ai",
    "date": "2026-12-03T17:00:00.000Z"
-  },
-  {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huan",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-03T16:40:08.000Z"
-  },
-  {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Aikido-founders.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-03T16:27:49.000Z"
   },
   {
    "title": "Updated pre-order list for the new Nikon Z70 camera and WR-R12 wireless remote controller",
@@ -1568,20 +1613,20 @@
    "date": "2026-12-03T14:00:00.000Z"
   },
   {
-   "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
-   "link": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
-   "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_105327.jpg",
-   "source": "ZDNet",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00.000Z"
-  },
-  {
    "title": "3 Gemini holiday trends — and prompts to try",
    "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
    "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
    "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00.000Z"
+  },
+  {
+   "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
+   "link": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
+   "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_105327.jpg",
+   "source": "ZDNet",
    "category": "ai",
    "date": "2026-12-03T14:00:00.000Z"
   },
@@ -1631,15 +1676,6 @@
    "date": "2026-12-03T12:13:31.000Z"
   },
   {
-   "title": "How to Fix a 4-Light Portrait Setup That Comes Out Overexposed",
-   "link": "https://fstoppers.com/education/how-fix-4-light-portrait-setup-comes-out-overexposed-905746?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "A plain gray backdrop with clean edge light on hair and shoulders looks simple, but it usually means balancing four heads that all affect each other, with something like a Broncolor Focus 110 umbrella carrying the face. ",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/cover_0.jpg.webp?itok=HD4VNzn6",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-03T12:03:01.000Z"
-  },
-  {
    "title": "How we measure alignment",
    "link": "https://openai.com/index/how-we-measure-alignment",
    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
@@ -1683,15 +1719,6 @@
    "source": "CineD",
    "category": "video",
    "date": "2026-12-03T10:23:57.000Z"
-  },
-  {
-   "title": "1 Year With the Sony a7 V: Why It Replaced an a7S III",
-   "link": "https://fstoppers.com/gear/1-year-sony-a7-v-why-it-replaced-a7s-iii-905745?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Sony's a7 V sells for $2,898 and sits in the middle of the lineup, yet it now carries a partially stacked sensor and autofocus borrowed from the flagship. If you shoot both stills and video, the question is whether one m",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/cover.jpg.webp?itok=G3nYCvMv",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-03T10:03:01.000Z"
   },
   {
    "title": "The Jensen Huang Scandal Has Only Gotten Worse",
@@ -1919,20 +1946,20 @@
    "date": "2026-12-02T16:53:30.000Z"
   },
   {
-   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-   "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "instagram",
-   "date": "2026-12-02T16:00:00.000Z"
-  },
-  {
    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
    "source": "TechCrunch",
+   "category": "instagram",
+   "date": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+   "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+   "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
    "category": "instagram",
    "date": "2026-12-02T16:00:00.000Z"
   },
@@ -1982,15 +2009,6 @@
    "date": "2026-12-02T13:48:04.000Z"
   },
   {
-   "title": "Nikon Z70 price revealed (*UPDATED*)",
-   "link": "https://nikonrumors.com/2026/12/02/nikon-z70-price.aspx/",
-   "summary": "The price of the upcoming Nikon Z70 camera in Europe will be €2,350 – not sure if this includes VAT. Based on that, I estimate the US price at around $2,400. Update: the US price will be $2,200 for the body only. Several",
-   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Z70-camera-price-leaked2-550x366.png",
-   "source": "Nikon Rumors",
-   "category": "photo",
-   "date": "2026-12-02T13:38:07.000Z"
-  },
-  {
    "title": "These Are the Four Cameras Sony Recommends for Hybrid Shooting",
    "link": "https://ymcinema.com/2026/12/02/these-are-the-four-cameras-sony-recommends-for-hybrid-shooting/",
    "summary": "In a recent Alpha Universe campaign, Sony is emphasizing the advantages of hybrid shooting, highlighting four interchangeable-lens cameras designed to serve both photographers and filmmakers. Interestingly, Sony’s select",
@@ -2025,24 +2043,6 @@
    "source": "CineD",
    "category": "video",
    "date": "2026-12-02T10:11:22.000Z"
-  },
-  {
-   "title": "FUJIFILM X-T6 Announced – 40.2MP X-Trans CMOS 6 HR, 8K/30p, 8-Stop IBIS, and New FORTE CHROME Film Simulation",
-   "link": "https://www.cined.com/fujifilm-x-t6-announced-40-2mp-x-trans-cmos-6-hr-8k-30p-8-stop-ibis-and-new-forte-chrome-film-simulation/",
-   "summary": "FUJIFILM has announced the X-T6, the first camera of the sixth generation of its X Series. It combines a new 40.2MP back-illuminated X-Trans CMOS 6 HR sensor with the X-Processor 6, records 8K/30p 4:2:2 10-bit video with",
-   "image": "https://www.cined.com/content/uploads/2026/12/FUJIFILM-X-T6-4-300x169.jpeg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-02T10:02:54.000Z"
-  },
-  {
-   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-   "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-   "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-02T01:05:00.000Z"
   },
   {
    "title": "Voice Code Bench joins the Open ASR Leaderboard",
@@ -2702,20 +2702,20 @@
    "date": "2026-11-05T15:33:58.000Z"
   },
   {
-   "title": "You can edit your videos with AI on Instagram’s new desktop Edits app",
-   "link": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
-   "summary": "Instagram's standalone video editing app is now available on macOS, where you can plug in your AI agent of choice to assemble your videos. Instagram's Matthew Simari, head of product management for Edits, said in an inte",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/instagram-edits-desktop-timeline-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "instagram",
-   "date": "2026-11-05T15:00:00.000Z"
-  },
-  {
    "title": "Instagram brings Edits to desktop to take on CapCut",
    "link": "https://techcrunch.com/2026/11/05/instagram-brings-edits-to-desktop-to-take-on-capcut/",
    "summary": "The move puts Edits in more direct competition with ByteDance's CapCut, the video-editing app Meta sought to challenge when it launched Edits last year.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/11/Introducing-Edits-on-desktop_.png?resize=1200,726",
    "source": "TechCrunch",
+   "category": "instagram",
+   "date": "2026-11-05T15:00:00.000Z"
+  },
+  {
+   "title": "You can edit your videos with AI on Instagram’s new desktop Edits app",
+   "link": "https://www.theverge.com/tech/1027444/instagram-edits-desktop-ai-agents-muse-mcp",
+   "summary": "Instagram's standalone video editing app is now available on macOS, where you can plug in your AI agent of choice to assemble your videos. Instagram's Matthew Simari, head of product management for Edits, said in an inte",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/instagram-edits-desktop-timeline-1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
    "category": "instagram",
    "date": "2026-11-05T15:00:00.000Z"
   },
@@ -2772,15 +2772,6 @@
    "source": "TechCrunch",
    "category": "instagram",
    "date": "2026-10-26T21:05:11.000Z"
-  },
-  {
-   "title": "New York’s first microdrama film festival searches for its audience",
-   "link": "https://www.theverge.com/entertainment/1014494/alza-vertical-film-festival-bill-block-salvador-paskowitz-microdramas-verticals",
-   "summary": "It remains to be seen if people really want to watch vertical content on horizontal TV screens, but many filmmakers and creators were confident that their latest projects would play well at Alza - New York City's first m",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/gettyimages-2300700160.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "tiktok",
-   "date": "2026-10-21T20:49:07.000Z"
   },
   {
    "title": "How TikTok and creator Anna Sitar think about creator partnerships that convert",
