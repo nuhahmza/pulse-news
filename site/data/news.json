@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-05T23:25:01.426Z",
+ "updated": "2026-12-06T04:12:49.872Z",
  "items": [
+  {
+   "title": "Fstoppers Buying Guides: 60 Guides, 492 Picks, and an Incredible Library of Gear Advice in One Place",
+   "link": "https://fstoppers.com/gear/buying-guides-60-guides-492-picks-and-incredible-library-gear-advice-one-place-905773?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Fstoppers now has a buying guide for almost everything in your camera bag, plus plenty of what sits on your desk. There are 60 of them, running to about 300,000 words, which is longer than Moby-Dick. Together they make 4",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/buying-guides-announcement-lead.jpg.webp?itok=gTV9mGSJ",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-06T02:15:54.000Z"
+  },
   {
    "title": "Nikon Z70 vs. Nikon Z50II comparison",
    "link": "https://nikonrumors.com/2026/12/05/nikon-z70-vs-nikon-z50ii-comparison.aspx/",
@@ -18,6 +27,15 @@
    "source": "The Verge",
    "category": "ai",
    "date": "2026-12-05T22:46:47.000Z"
+  },
+  {
+   "title": "5 Second Lenses to Buy After Your Kit Lens, by Budget and Style",
+   "link": "https://fstoppers.com/gear/5-second-lenses-buy-after-your-kit-lens-budget-and-style-905344?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "The zoom that came with your camera covers roughly a 24mm to 75mm view in full frame terms, and at its long end, its aperture narrows to f/5.6 or f/6.3. Each of the five lens types below does something the kit zoom can't",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/second-lens-after-kit-lens-lead.jpg.webp?itok=zsfnei9N",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-05T22:03:02.000Z"
   },
   {
    "title": "RED Control App Now Supports the Nikon ZR – Live View, Focus and Iris Control, Anamorphic De-Squeeze",
@@ -1478,15 +1496,6 @@
    "date": "2026-12-03T16:04:06.000Z"
   },
   {
-   "title": "Why a Bird and Landscape Photographer Bought Back Canon's $749 RF 100-400mm",
-   "link": "https://fstoppers.com/gear/why-bird-and-landscape-photographer-bought-back-canons-749-rf-100-400mm-905748?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "The Canon RF 100-400mm f/5.6-8 IS USM costs a fraction of what Canon's L telephotos do, and it skips weather-sealing, fluorine coatings, and even a lens hood in the box. It also weighs little enough to slip into a coat p",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/cover_2.jpg.webp?itok=kL1aILUX",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-03T16:03:01.000Z"
-  },
-  {
    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
    "link": "https://huggingface.co/blog/allenai/molmo3",
    "summary": "",
@@ -1559,15 +1568,6 @@
    "date": "2026-12-03T14:11:03.000Z"
   },
   {
-   "title": "Why a Longtime Sony Shooter Took 3 Non-Sony Cameras to Europe",
-   "link": "https://fstoppers.com/gear/why-longtime-sony-shooter-took-3-non-sony-cameras-europe-905747?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "A Sony a6700 with a pancake lens is about as sensible as a travel kit gets, yet a dedicated Sony user just spent weeks in Europe carrying an Olympus PEN E-P7, a Fujifilm X100VI, and a Ricoh GR II instead. His reasons com",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/cover_1.jpg.webp?itok=D7cxSth1",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-03T14:03:02.000Z"
-  },
-  {
    "title": "Rethinking governance for AI at scale",
    "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
    "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d",
@@ -1613,20 +1613,20 @@
    "date": "2026-12-03T14:00:00.000Z"
   },
   {
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
-   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
-   "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-03T14:00:00.000Z"
-  },
-  {
    "title": "Apple’s iPhone App of the Year turned my phone into a retro camera – and it’s delightful",
    "link": "https://www.zdnet.com/tech/apple-iphone-app-of-the-year-2026-not-boring-camera/",
    "summary": "I spoke with the developers behind Apple’s winning iPhone and Mac apps and tried them myself. Here’s why they won, plus all 17 winners.",
    "image": "https://www.zdnet.com/wp-content/uploads/sites/3/IMG_20261203_105327.jpg",
    "source": "ZDNet",
+   "category": "ai",
+   "date": "2026-12-03T14:00:00.000Z"
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+   "source": "Google AI",
    "category": "ai",
    "date": "2026-12-03T14:00:00.000Z"
   },
