@@ -1,6 +1,852 @@
 {
- "updated": "2026-12-10T04:29:05.852Z",
+ "updated": "2026-12-10T20:04:53.699Z",
  "items": [
+  {
+   "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "link": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "summary": "Panos Panay hints at smart glasses and various form factors.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308582583-1024x648.jpg",
+   "source": "Ars Technica",
+   "category": "ai",
+   "date": "2026-12-10T19:48:22.000Z"
+  },
+  {
+   "title": "Black Forest Labs releases Flung 8B, its first language model built with its Flux image-generation technique",
+   "link": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/",
+   "summary": "Black Forest Labs has released Flung 8B, its first language model. Instead of writing one word at a time, it shapes text from noise the way an image generator does. The Freiburg company's model produces up to 6.5 tokens ",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/bfl_black_orest_labs_logo-2.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T19:35:48.000Z"
+  },
+  {
+   "title": "How 'DISC' Shot an Oscar-Contending Short in One Hotel Room",
+   "link": "https://nofilmschool.com/blake-winston-rice-disc",
+   "summary": "I love a story that throws two awkward characters into a ridiculous situation. Bonus points if they have to deal with some extremely personal issues that leave them trauma-bonded. Which is probably why I love the short f",
+   "image": "https://nofilmschool.com/media-library/a-man-and-woman-smile-at-each-other-in-a-close-intimate-moment.png?id=68884568&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T19:30:03.000Z"
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10T19:15:09.000Z"
+  },
+  {
+   "title": "• New Heipi Hybrid Photo/Video Tripod Head Surpasses $100K on Kickstarter",
+   "link": "https://www.sonyalpharumors.com/new-heipi-hybrid-photo-video-tripod-head-surpasses-100k-on-kickstarter/",
+   "summary": "This new innovative hybrid head collected over 100k on Kickstarter (Click here). This is how it works: Reminder: The German company Spinn announced their latest new Swift-Lock GO project on Kickstarter (Click here). The ",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/heipi.png",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-10T19:13:20.000Z"
+  },
+  {
+   "title": "Beyond Hackintosh: Linux begins learning how to run Mac apps without macOS",
+   "link": "https://www.provideocoalition.com/beyond-hackintosh-linux-begins-learning-how-to-run-mac-apps-without-macos/",
+   "summary": "In case you’ve never heard of it before: a Hackintosh is a non-Apple computer adapted to run macOS, in many cases, violating Apple’s terms of service. The term «Hackintosh» is a compound word between the prefix Hack and ",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/Cutefish.jpeg",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2026-12-10T19:02:33.000Z"
+  },
+  {
+   "title": "UK court rules an AI model trained on copyrighted photos isn't itself a copyright violation",
+   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "summary": "Getty Images has lost its UK copyright appeal against Stability AI. The appeals court ruled unanimously that the model weights contain no copies of the training material—and without a copy, there’s no infringing copy. St",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/model_weights_storage.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T19:01:31.000Z"
+  },
+  {
+   "title": "Maxon’s Winter Release is Here With Improved 2D/3D Workflows and Upgrades for Autograph and Red Giant",
+   "link": "https://nofilmschool.com/maxon-winter-2026-release",
+   "summary": "As we covered with the company’s Fall 2026 release, which brought helpful new features and improvements across pretty much all of its VFX and design apps, Maxon is back with a new Winter 2026 release that brings even mor",
+   "image": "https://nofilmschool.com/media-library/maxon-one-december-2026-release-graphic-with-software-interface-previews-and-colorful-app-icons.png?id=68899110&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T19:00:02.000Z"
+  },
+  {
+   "title": "Fujifilm X-T6 on Track to Become Most Preordered Camera (after X100VI) on FujiRumors",
+   "link": "https://www.fujirumors.com/fujifilm-x-t6-on-track-to-become-most-preordered-camera-after-x100vi-on-fujirumors/",
+   "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera So how is the Fujifilm X-T6 selling? Well, that’s hard to say for me. I don’t have access to wor",
+   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/X-T6-Preorders.jpg",
+   "source": "Fuji Rumors",
+   "category": "photo",
+   "date": "2026-12-10T18:59:30.000Z"
+  },
+  {
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "link": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+   "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/07/google-chrome-logo-hand.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-10T18:49:39.000Z"
+  },
+  {
+   "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+   "link": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+   "summary": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+   "image": "https://media.wired.com/photos/6b18a4fd53fd3609eff7b6a9/master/pass/Neuralese-Isnt-Scary-Business.jpg",
+   "source": "WIRED",
+   "category": "ai",
+   "date": "2026-12-10T18:38:50.000Z"
+  },
+  {
+   "title": "How Spotify’s new 10,000-title Audiobooks+ compares to Audible and Kindle+",
+   "link": "https://www.zdnet.com/home-and-office/spotify-audiobooks-plus-unlimited-subscription-compares-audible-kindle-plus/",
+   "summary": "Audiobook+ subscribers get unlimited access to 10,000+ titles, and may qualify for a 3-month free trial.",
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/bb9f3f15-345d-4914-af98-6d37d63c0736.jpg",
+   "source": "ZDNet",
+   "category": "ai",
+   "date": "2026-12-10T18:33:19.000Z"
+  },
+  {
+   "title": "SmallHD’s PageOS Gets Boost With El Zone Support Updates and Other Upgrades",
+   "link": "https://nofilmschool.com/smallhd-pageos-update-6-4-2",
+   "summary": "When SmallHD released PageOS 6 , it promised to bring a more intuitive approach to SmallHD monitoring that has now proven helpful to filmmakers and video pros looking to streamline their production workflows. The softwar",
+   "image": "https://nofilmschool.com/media-library/a-hand-holds-a-smallhd-camera-monitor-displaying-a-rugged-mountain-landscape.png?id=68898866&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T18:30:02.000Z"
+  },
+  {
+   "title": "ChatGPT users can book doctor appointments through the app now – how it works",
+   "link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+   "summary": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/drwaiting-GettyImages-2295366323.jpg",
+   "source": "ZDNet",
+   "category": "ai",
+   "date": "2026-12-10T18:13:30.000Z"
+  },
+  {
+   "title": "8 ways AI agents changed our holiday shopping during Cyber Week",
+   "link": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
+   "summary": "Retailers with shopper agents grew sales 69% faster than traditional retailers, according to Salesforce research.",
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/aishoppingGettyImages-2151984085.jpg",
+   "source": "ZDNet",
+   "category": "ai",
+   "date": "2026-12-10T18:10:47.000Z"
+  },
+  {
+   "title": "Falcam’s TreeRoot Pro Is Taller and Has a Substantially Improved Ball Head",
+   "link": "https://petapixel.com/2026/12/10/falcams-treeroot-pro-is-taller-and-has-a-substantially-improved-ball-head/",
+   "summary": "Falcam has announced the TreeRoot Pro, an upgraded version of its lightweight TreeRoot travel tripod that features a new center column, taller reach, and a substantially improved ball head. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T18:07:37.000Z"
+  },
+  {
+   "title": "Wanna Be a RED-Head? This KOMODO-X Essentials Pack Gets a $2,000 Holiday Savings Discount",
+   "link": "https://nofilmschool.com/red-komodo-x-essentials-pack",
+   "summary": "Despite RED Digital Cinema being acquired by Nikon back in 2024 (has it really been that long already?), RED cameras are still around, capable, and in demand. While there aren’t as many reasons to become a RED-head now b",
+   "image": "https://nofilmschool.com/media-library/black-red-komodo-x-cinema-camera-with-top-touchscreen-lens-mount-and-side-ventilation-grille.jpg?id=68898972&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T17:48:08.000Z"
+  },
+  {
+   "title": "Cryptography for normies",
+   "link": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+   "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcemen",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_C.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
+   "category": "ai",
+   "date": "2026-12-10T17:37:01.000Z"
+  },
+  {
+   "title": "Nikon Japan: Nikon Z70 deliveries may take longer than expected due to an “overwhelming number of orders”",
+   "link": "https://nikonrumors.com/2026/12/10/nikon-japan-nikon-z70-deliveries-may-take-longer-than-expected-due-to-an-overwhelming-number-of-orders.aspx/",
+   "summary": "Nikon Japan updated the Z70 product pre-order page with a warning that deliveries may take longer than expected due to an “overwhelming number of orders”: “Due to the overwhelming number of orders for this product, deliv",
+   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Z70-DX-camera-1-550x321.jpg",
+   "source": "Nikon Rumors",
+   "category": "photo",
+   "date": "2026-12-10T17:28:20.000Z"
+  },
+  {
+   "title": "The Geminids Meteor Shower Peaks This Weekend: Where to Get the Best View",
+   "link": "https://petapixel.com/2026/12/10/the-geminids-meteor-shower-peaks-this-weekend-where-to-get-the-best-view/",
+   "summary": "The strongest annual meteor shower is coming to town this weekend, and all stargazers need to see the Geminids is a clear patch of sky. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T17:28:12.000Z"
+  },
+  {
+   "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "link": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-3-1152x648.jpg",
+   "source": "Ars Technica",
+   "category": "ai",
+   "date": "2026-12-10T17:25:57.000Z"
+  },
+  {
+   "title": "Don Pettit on Shooting 1.2 Million Photos in Orbit and Why Space Gear Gets Burned Up",
+   "link": "https://petapixel.com/2026/12/10/don-pettit-on-shooting-1-2-million-photos-in-orbit-and-why-space-gear-gets-burned-up/",
+   "summary": "Nikon has a long history with NASA and space science. Astronauts aboard the International Space Station (ISS) famously use Nikon cameras, including the Nikon Z9, and the Z9 even traveled to the Moon aboard the Artemis II",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T17:21:01.000Z"
+  },
+  {
+   "title": "New updates to SynthID Detector",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "link": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-10T17:00:00.000Z"
+  },
+  {
+   "title": "Claude helped a researcher find a dwarf planet candidate hiding in plain sight in public data",
+   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "summary": "A researcher used Anthropic's Claude Fable 5.2 to find a dwarf planet candidate in public astronomy archives in under five hours. The object is an estimated 700 to 900 kilometers across, roughly one-third the size of Plu",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_dwarf_planet.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T16:40:59.000Z"
+  },
+  {
+   "title": "Instinct brings its AI agent to Google Messages with RCS support",
+   "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+   "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-phone-hand-GettyImages-2260903444.jpeg?resize=1200,767",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-10T16:39:55.000Z"
+  },
+  {
+   "title": "Shutterstock to Cut Contributor Royalties to Photographers for 2027",
+   "link": "https://petapixel.com/2026/12/10/shutterstock-to-cut-contributor-royalties-to-photographers-for-2027/",
+   "summary": "Shutterstock and Depositphotos are changing their contributor payment structures from January 1, 2027, with both stock photography agencies reducing the amount photographers earn from licensed content. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T16:38:21.000Z"
+  },
+  {
+   "title": "What Joe Wright's 'Pride & Prejudice' Camera Knew That Most Period Dramas Don't",
+   "link": "https://nofilmschool.com/joe-wright-pride-prejudice-camera",
+   "summary": "There's been plenty said about Netflix's new Pride & Prejudice series online since it came out last week. Dolly Alderton wrote it, Euros Lyn directed it, and Emma Corrin and Jack Lowden star as Elizabeth and Darcy. The r",
+   "image": "https://nofilmschool.com/media-library/a-man-and-woman-stand-close-in-a-grassy-field-at-dawn-their-foreheads-touching.jpg?id=61242973&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T16:30:02.000Z"
+  },
+  {
+   "title": "A24 Drops Chilling First Teaser for Kyle Edward Ball’s 'The Land of Nod'",
+   "link": "https://nofilmschool.com/the-land-of-nod-trailer",
+   "summary": "When A24 drops a new trailer, people lean in. That's because the studio has a knack for highlighting voices that connect with audiences on another, sometimes even more disturbing, level. So you have to be a little excite",
+   "image": "https://nofilmschool.com/media-library/the-land-of-nod-trailer.webp?id=68899183&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T16:26:05.000Z"
+  },
+  {
+   "title": "Read and Download the 2027 Oscar Screenplays",
+   "link": "https://nofilmschool.com/2027-oscar-screenplays",
+   "summary": "We don't have the nominations yet, but my favorite part of awards season is getting to read all the most buzzed-about screenplays. As the For Your Consideration campaigns get sent out, I'll keep adding to this list so yo",
+   "image": "https://nofilmschool.com/media-library/2027-oscar-screenplays.png?id=67558582&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-10T16:00:02.000Z"
+  },
+  {
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Muse_Connectors_16_9_Blog-Image.jpg?resize=1200,675",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-10T16:00:00.000Z"
+  },
+  {
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp",
+   "source": "Google AI",
+   "category": "ai",
+   "date": "2026-12-10T16:00:00.000Z"
+  },
+  {
+   "title": "Fujifilm’s New 180MP Sensor Could Pave the Way for a 12K GFX ETERNA",
+   "link": "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna/",
+   "summary": "Fujifilm has officially revealed a 180-megapixel medium-format sensor for its GFX system. The announcement, discreetly presented at the end of the X Summit in Paris on December 2, 2026, has understandably attracted consi",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Fujifilms-New-180MP-Sensor-Could-Pave-the-Way-for-a-12K-GFX-ETERNA.003.webp",
+   "source": "Y.M.Cinema",
+   "category": "video",
+   "date": "2026-12-10T15:55:06.000Z"
+  },
+  {
+   "title": "Big Cinema, Small Footprint: essential gear for fast-moving location shoots",
+   "link": "https://www.provideocoalition.com/big-cinema-small-footprint-essential-gear-for-fast-moving-location-shoots/",
+   "summary": "Modern production teams need to balance theatrical image quality with rapid on-set mobility, so here is a short guide with tips and hardware suggestions to help you navigate the storm. Filmmaking has never been cheap and",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/bigcinemaguide_heroimage.jpg",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2026-12-10T15:40:05.000Z"
+  },
+  {
+   "title": "What 40 years of photography taught this British bird photographer",
+   "link": "https://www.dpreview.com/articles/what-40-years-of-photography-taught-this-british-bird-photographer/",
+   "summary": "DPReview community member Alan Young shares the Nikon Z8 lenses he uses in Yorkshire hides and throughout Asia, plus his advice for photographing fleeting wildlife.",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/DNR-C-GN-Malton-Hide-18112026_DSC8959-DxO_DeepPRIME-XD3-Edit-21.40.54-Alan-Young.png",
+   "source": "DPReview",
+   "category": "photo",
+   "date": "2026-12-10T15:28:31.000Z"
+  },
+  {
+   "title": "The Xiaomi 18 Has All the Important Photo Features of the 18 Pro",
+   "link": "https://petapixel.com/2026/12/10/the-xiaomi-18-has-all-the-important-photo-features-of-the-18-pro/",
+   "summary": "Xiaomi has announced the standard Xiaomi 18 smartphone, taking nearly all the standout features of the 18 Pro series and lowering the price. [ Read More ]",
+   "image": "https://petapixel.com/assets/uploads/2026/12/xiaomi-18-featured.jpg",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T15:20:41.000Z"
+  },
+  {
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "link": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/1sunflower.jpeg?resize=1081,1200",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-10T15:20:13.000Z"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "link": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10T15:05:52.000Z"
+  },
+  {
+   "title": "Another day, another new Z-mount lens from China: Viltrox AF 40mm f/1.2 Pro",
+   "link": "https://nikonrumors.com/2026/12/10/another-day-another-new-z-mount-lens-from-china-viltrox-af-40mm-f-1-2-pro.aspx/",
+   "summary": "Viltrox announed a new Viltrox AF 40mm f/1.2 Pro APS-C lens for Nikon Z-mount (previously reported here). The lens is currently in stock at: B&H Photo Viltrox online store (use code NIKONRUMORS for a discount): Additiona",
+   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/Viltrox-AF-40mm-f1.2-Pro-lens-Nikon-Z-mount-9-550x367.jpeg",
+   "source": "Nikon Rumors",
+   "category": "photo",
+   "date": "2026-12-10T15:02:51.000Z"
+  },
+  {
+   "title": "Thypoch 23mm f/1.4 Sculptor Review: Old School Excellence",
+   "link": "https://petapixel.com/2026/12/10/thypoch-23mm-f-1-4-sculptor-review-old-school-excellence/",
+   "summary": "This review is going to be a little bit different this time because the sample photos in it are from halfway across the globe. I have recently returned from a family vacation where I was able to introduce my children to ",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T15:00:16.000Z"
+  },
+  {
+   "title": "Meet the man who designed Anthropic’s wild corporate structure",
+   "link": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+   "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of ",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/decoder.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
+   "category": "ai",
+   "date": "2026-12-10T15:00:00.000Z"
+  },
+  {
+   "title": "Investing in San Francisco",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5jEQZpUot57PqIUPJZOgCH/be3a1a57c4721b9ad05cb7de89fe6d33/investing-in-san-francisco-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-10T15:00:00.000Z"
+  },
+  {
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "link": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-10T14:58:02.000Z"
+  },
+  {
+   "title": "Light the Render After You Render It: Redshift Passes in After Effects",
+   "link": "https://www.provideocoalition.com/light-the-render-after-you-render-it-redshift-passes-in-after-effects/",
+   "summary": "When Perception built the end titles for Pixar’s Lightyear, the studio put the front half of the pipeline plainly: “Everything was rendered in Redshift, comped in After Effects.” The render wasn’t the finished frame. It ",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/MakeItTerrible-hero.png",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2026-12-10T14:56:54.000Z"
+  },
+  {
+   "title": "Fascinating Documentary Explores the Reasons Behind Film Photography’s Resurgence",
+   "link": "https://petapixel.com/2026/12/10/fascinating-documentary-explores-the-reasons-behind-film-photographys-resurgence/",
+   "summary": "A new in-depth documentary looking at the reasons behind film's resurgence has been published -- and it's free. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T14:51:33.000Z"
+  },
+  {
+   "title": "Sony FX3 & FX6 Get Open Gate Via Hack | Nikon Z70 With 8K RAW | Camera Shipments to China Halve – Focus Check ep146",
+   "link": "https://www.cined.com/sony-fx3-fx6-get-open-gate-via-hack-nikon-z70-with-8k-raw-camera-shipments-to-china-halve-focus-check-ep146/",
+   "summary": "Sony still doesn’t offer open gate on the FX3 – so the community did it themselves. Arcane Lantern, a hack that patches settings in the camera’s memory instead of flashing firmware, now unlocks 3:2 full-sensor recording ",
+   "image": "https://www.cined.com/content/uploads/2026/12/ep146_1920x1080-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-10T14:51:22.000Z"
+  },
+  {
+   "title": "Rare Photo of First Everest Climbers on Their Final Push to the Summit Goes to Auction",
+   "link": "https://petapixel.com/2026/12/10/rare-photo-of-first-everest-climbers-on-their-final-push-to-the-summit-goes-to-auction/",
+   "summary": "A rare photograph of Edmund Hillary and Tenzing Norgay's final push to become the first climbers to summit Mount Everest is going up for auction. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T14:21:20.000Z"
+  },
+  {
+   "title": "New Sony PDT-FP1 successor is coming soon?",
+   "link": "https://www.sonyalpharumors.com/new-sony-pdt-fp1-successor-is-coming-soon/",
+   "summary": "A source sent me this info: New sony pdt-fp1 is coming soon. But I don’t know if it has anything to do with the 1 and 2 December you write about. So, what makes this interesting is that the device is used particularly by",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-19.12.16.png",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-10T14:12:56.000Z"
+  },
+  {
+   "title": "The Huawei Pura X Max Takes on Samsung and Apple",
+   "link": "https://petapixel.com/2026/12/10/the-huawei-pura-x-max-takes-on-samsung-and-apple/",
+   "summary": "Huawei thinks it has found the right formula for a wide-screen foldable phone in the Pura X Max, pairing the form factor with a more capable camera system than competitors have delivered so far. The promise is to capture",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T14:09:01.000Z"
+  },
+  {
+   "title": "5 Lightroom Color Range Masks That Select What AI Masks Miss",
+   "link": "https://fstoppers.com/education/5-lightroom-color-range-masks-select-what-ai-masks-miss-905831?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Lightroom's AI masks can find a sky, a person, or a mountain in one click, but they have no button for the one strip of yellow trees that makes a fall landscape work. A color range mask can select those trees because it ",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_26.jpg.webp?itok=iZGXPixK",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T14:03:02.000Z"
+  },
+  {
+   "title": "I wore Google’s trendy new AI glasses for a week",
+   "link": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+   "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few ne",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268879_Android_XR_glasses_AKrales_0336.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
+   "category": "ai",
+   "date": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+   "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+   "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+   "image": "https://media.wired.com/photos/6b1a612927400ffbfdb2a675/master/pass/Home%20Screen%20-%20SOURCE%20Reece%20Rogers.png",
+   "source": "WIRED",
+   "category": "ai",
+   "date": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "title": "Throwback Thursday: Canon’s PowerShot A720 IS, a forgotten rough diamond",
+   "link": "https://www.dpreview.com/opinion/throwback-thursday-canons-powershot-a720-is-a-forgotten-rough-diamond/",
+   "summary": "Canon's utilitarian compacts haven't recaptured the zeitgeist but, looking back, they had their charm.",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Canon_A720IS_3qtr.jpg",
+   "source": "DPReview",
+   "category": "photo",
+   "date": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "title": "My Gear of the Year is a lens I wish I could have bought as a beginner photographer",
+   "link": "https://www.dpreview.com/opinion/my-gear-of-the-year-is-a-lens-i-wish-i-could-have-bought-as-a-beginner-photographer/",
+   "summary": "Sigma's 50-120mm F2.8 OS DC opens up possibilities for so many APS-C shooters.",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/10/Sigma_50-120mm_vs_standard_US_can.jpg",
+   "source": "DPReview",
+   "category": "photo",
+   "date": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "title": "Honoring human rights defenders",
+   "link": "https://openai.com/index/honoring-human-rights-defenders",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-10T14:00:00.000Z"
+  },
+  {
+   "title": "Viltrox AF 40mm f/1.2 Pro for Fujifilm X Released",
+   "link": "https://www.fujirumors.com/viltrox-af-40mm-f-1-2-pro-for-fujifilm-x-released/",
+   "summary": "The Viltrox AF 40mm f/1.2 Pro has been announced and you can order it now at the Viltrox Store here. Viltrox AF 40mm f/1.2 Pro BHphoto / Amazon / Viltrox Store The post Viltrox AF 40mm f/1.2 Pro for Fujifilm X Released a",
+   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/Viltrox-AF-40mm-F1.2-Pro.jpg",
+   "source": "Fuji Rumors",
+   "category": "photo",
+   "date": "2026-12-10T13:53:06.000Z"
+  },
+  {
+   "title": "New Viltrox 40mm f/1.2 APS-C E-mount lens available for preorder",
+   "link": "https://www.sonyalpharumors.com/new-viltrox-40mm-f-1-2-aps-c-e-mount-lens-available-for-preorder/",
+   "summary": "The new 40mm f/1.2 APS-C lens has been announced and you can preorder it at Viltrox, Amazon, BHphoto. The post New Viltrox 40mm f/1.2 APS-C E-mount lens available for preorder first appeared on sonyalpharumors .",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Viltrox-40mm-PRO.png",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-10T13:38:57.000Z"
+  },
+  {
+   "title": "Heavens Above: Photographer Captures Extraordinary 280-Megapixel Image of the Milky Way",
+   "link": "https://petapixel.com/2026/12/10/heavens-above-photographer-captures-extraordinary-280-megapixel-image-of-the-milky-way/",
+   "summary": "An astrophotographer spent a week battling unpredictable weather on the Canary Island of La Palma before finally getting the conditions he needed to capture an extraordinary 280-megapixel panorama of the winter night sky",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T13:23:09.000Z"
+  },
+  {
+   "title": "Instagram Launches Podcast to Promote its Algorithm as Australia Looks to Ban it",
+   "link": "https://petapixel.com/2026/12/10/instagram-launches-podcast-to-promote-its-algorithm-as-australia-looks-to-ban-it/",
+   "summary": "Instagram has launched a podcast promoting its algorithm as Australia prepares to let users opt out of it from late 2027. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T13:07:09.000Z"
+  },
+  {
+   "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+   "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+   "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebr",
+   "image": "https://about.fb.com/wp-content/uploads/2026/12/Museum-Of-Ordinary-Things-poster-Instagrams-microdrama-series-2026.jpg.jpeg?fit=8000%2C4500",
+   "source": "Meta Newsroom",
+   "category": "instagram",
+   "date": "2026-12-10T13:03:47.000Z"
+  },
+  {
+   "title": "We Review the Viltrox AF 40mm f/1.2 Pro Lens",
+   "link": "https://fstoppers.com/gear/review-viltrox-af-40mm-f12-pro-lens-905806?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "I put the new AF 40mm f/1.2 Pro lens from Viltrox through its paces in a variety of environments, covering low light, fine texture, edge definition, and wide-open close-ups, which is where a fast prime either proves itse",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/voltrox_40mm_1.2_pro.jpg.webp?itok=reD8D4BK",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T13:03:02.000Z"
+  },
+  {
+   "title": "Viltrox Delivers APS-C Photographers a Very Fast New Portrait Prime",
+   "link": "https://petapixel.com/2026/12/10/viltrox-delivers-aps-c-photographers-a-very-fast-new-portrait-prime/",
+   "summary": "Viltrox is adding a less common focal length to its Pro lens lineup with the AF 40mm f/1.2 Pro, an APS-C autofocus prime built to pair a bright f/1.2 maximum aperture with a relatively compact body. Available for Sony E,",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T13:00:16.000Z"
+  },
+  {
+   "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/conduct-founders.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-10T13:00:00.000Z"
+  },
+  {
+   "title": "Viltrox’s new 40mm F1.2 Pro gives APS-C shooters another fast prime for $499",
+   "link": "https://www.dpreview.com/news/viltroxs-new-40mm-f1-2-pro-is-the-smallest-lightest-lens-in-its-pro-lineup/",
+   "summary": "The AF 40mm F1.2 Pro brings a 60mm-equiv. field of view to Sony E, Nikon Z and Fujifilm XF shooters.",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/M-PI-viltrox-40mm-f1p2-pro-08.jpg",
+   "source": "DPReview",
+   "category": "photo",
+   "date": "2026-12-10T13:00:00.000Z"
+  },
+  {
+   "title": "SmallHD PageOS 6.4.2 Released – EL Zone F-Log2 C Support for GFX ETERNA 55, Camera-Specific Clipping, File-Based License Activation",
+   "link": "https://www.cined.com/smallhd-pageos-6-4-2-released-el-zone-f-log2-c-support-for-gfx-eterna-55-camera-specific-clipping-file-based-license-activation/",
+   "summary": "SmallHD has released PageOS 6.4.2 for its current monitors. The update brings EL Zone support for F-Log2 C, the log format of the FUJIFILM GFX ETERNA 55, and makes the EL Zone false color tool aware of each camera model’",
+   "image": "https://www.cined.com/content/uploads/2026/12/smallhd-pageos-6-4-2-el-zone-featured-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-10T12:57:49.000Z"
+  },
+  {
+   "title": "PetaPixel Shares New Theory on Why Reviewers Had Different Experiences with the Fujifilm X-T6 Autofocus",
+   "link": "https://www.fujirumors.com/petapixel-shares-new-theory-on-why-reviewers-had-different-experiences-with-the-fujifilm-x-t6-autofocus/",
+   "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera Here on FujiRumors we have tried to make sense about the different feedback reviewers had about ",
+   "image": "",
+   "source": "Fuji Rumors",
+   "category": "photo",
+   "date": "2026-12-10T12:47:26.000Z"
+  },
+  {
+   "title": "How a Swiss startup turned 50,000 neural networks into training data for a single AI model",
+   "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+   "summary": "Swiss startup Weight Space Labs has introduced Theta, an AI model trained on the weights of 50,000 neural networks. It can halve a model’s size, reconstruct it, and train new networks nearly three times as fast, with the",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/theta-00-featured-full.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T12:46:43.000Z"
+  },
+  {
+   "title": "A Mini Foldable “Tablet” With Flagship Cameras in Your Pocket: Reviewing the HUAWEI Pura X Max",
+   "link": "https://fstoppers.com/mobile/mini-foldable-tablet-flagship-cameras-your-pocket-reviewing-huawei-pura-x-max-905760?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Foldable phones and truly capable camera systems rarely go hand in hand. This is possibly because fitting large sensors and serious optics into a split, ultra-thin chassis is still a massive engineering challenge. Despit",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/cr5_8312_web.jpg.webp?itok=pEx3KbhA",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T12:33:01.000Z"
+  },
+  {
+   "title": "The Photo of Abraham Lincoln That Inspired the Five-Dollar Bill Goes to Auction",
+   "link": "https://petapixel.com/2026/12/10/the-photo-of-abraham-lincoln-that-inspired-the-five-dollar-bill-goes-to-auction/",
+   "summary": "A signed 1864 photograph of President Abraham Lincoln that inspired the U.S. five-dollar bill is up for auction. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-10T12:28:31.000Z"
+  },
+  {
+   "title": "TTArtisan's $330 Tilt-Shift Lens Keeps Buildings Straight, but You Shift It by Hand",
+   "link": "https://fstoppers.com/architecture/ttartisans-330-tilt-shift-lens-keeps-buildings-straight-shift-it-hand-905830?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Tilt-shift lenses have long been some of the most expensive glass in an architectural kit, and Canon's 24mm version still costs $2,399. TTArtisan's 24mm f/5.6 tilt-shift costs $330, which puts straight verticals within r",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_25.jpg.webp?itok=POUookSs",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T12:03:01.000Z"
+  },
+  {
+   "title": "AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics",
+   "link": "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics/",
+   "summary": "Black Forest Labs is buying Zurich-based robotics startup mimic robotics and launching a robotics division with more than 60 specialists, including talent from ETH Zurich, Google DeepMind, and Tesla’s Optimus program. Th",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/10/bfl_black_orest_labs_logo-1.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T11:58:48.000Z"
+  },
+  {
+   "title": "SmallRig x CineD OrBrella Update: Final Sample Testing Completed, All Functions Working",
+   "link": "https://www.cined.com/smallrig-x-cined-orbrella-update-final-sample-testing-completed-all-functions-working/",
+   "summary": "Today, I have good news from the factory! The final round of sample testing for our SmallRig x CineD OrBrella FM 60B is complete, and all functions are performing as they should. SmallRig also sent me a set of photos fro",
+   "image": "https://www.cined.com/content/uploads/2026/12/smallrig-cined-orbrella-fm60b-folded-units-featured-1-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-10T11:47:45.000Z"
+  },
+  {
+   "title": "Instagram Content in 2027: What’s Worth Your Time (and What Isn’t)",
+   "link": "https://www.socialmediaexaminer.com/instagram-content-in-2027-whats-worth-your-time-and-what-isnt/",
+   "summary": "Want to know what to post on Instagram when you only have a few hours a week? Wondering whether carousels, reels, Instagram Live, or long-form video will get you the most reach? ​In this article, you’ll discover which In",
+   "image": "https://www.socialmediaexaminer.com/wp-content/uploads/2026/12/SMMP748_AI_.jpg",
+   "source": "Social Media Examiner",
+   "category": "instagram",
+   "date": "2026-12-10T11:00:00.000Z"
+  },
+  {
+   "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+   "link": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+   "summary": "Proton has entered the coding agent race, but some may still have security doubts.",
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/lumo-code.png",
+   "source": "ZDNet",
+   "category": "ai",
+   "date": "2026-12-10T11:00:00.000Z"
+  },
+  {
+   "title": "Adobe Posts Record Revenue but Expects Zero Growth in Its Creative Business in 2027",
+   "link": "https://ymcinema.com/2026/12/10/adobe-creative-business-zero-growth-2027/",
+   "summary": "Adobe closed fiscal 2026 with record revenue of $26.64 billion, up 12% year over year. However, beneath the strong financial results lies a particularly significant forecast for filmmakers, editors, photographers, and po",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/06/Adobes-Stock-Free-Fall-Is-This-The-End-Of-The-Creative-Software-Empire.001.webp",
+   "source": "Y.M.Cinema",
+   "category": "video",
+   "date": "2026-12-10T10:51:03.000Z"
+  },
+  {
+   "title": "MEIKE 35mm f/1.2 MIX Announced – Fast APS-C Autofocus Prime for Sony E, Nikon Z and FUJIFILM X",
+   "link": "https://www.cined.com/meike-35mm-f-1-2-mix-announced-fast-aps-c-autofocus-prime-for-sony-e-nikon-z-and-fujifilm-x/",
+   "summary": "MEIKE has just launched the 35mm f/1.2 MIX, a fast autofocus prime for APS-C cameras in Sony E, Nikon Z and FUJIFILM X mount. It gives you a normal field of view of about 53mm in full-frame terms, has a de-clickable aper",
+   "image": "https://www.cined.com/content/uploads/2026/12/meike-35mm-f1-2-mix-black-silver-featured-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-10T10:41:21.000Z"
+  },
+  {
+   "title": "4 Versions of Every Shot to Get Before You Leave a Location",
+   "link": "https://fstoppers.com/education/4-versions-every-shot-get-leave-location-905829?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "It's easy to come home from a good location with 30 versions of the same picture, all shot from the same spot at the same focal length. A short list of frames to get at every stop fixes that, and it works on a casual hik",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_24.jpg.webp?itok=2J3ZD6Cp",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T10:03:01.000Z"
+  },
+  {
+   "title": "How to Send a PDF on Instagram",
+   "link": "https://metricool.com/send-pdf-instagram/",
+   "summary": "Since Instagram DMs don’t accept file attachments, the way to send a PDF on Instagram is to share a link to it. You can paste that link into a chat yourself or let Metricool Flows send it to everyone who comments or mess",
+   "image": "https://metricool.com/wp-content/uploads/send-pdf-instagram.webp",
+   "source": "Metricool",
+   "category": "instagram",
+   "date": "2026-12-10T10:00:00.000Z"
+  },
+  {
+   "title": "Anthropic's unreleased internal model reasoned about how its answers would change future training updates before post-training even started",
+   "link": "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+   "summary": "A new Anthropic study finds that problematic AI behavior emerges as early as pretraining. For example, the company's internal Model 4 tried to keep training from changing its goals, while production models picked up back",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/anthropic_claude.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T09:27:12.000Z"
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "summary": "",
+   "image": "https://cdn-uploads.huggingface.co/production/uploads/6468b319b2321e47d3267049/UlkIoHF8utiV_2uPcieKD.gif",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10T09:18:08.000Z"
+  },
+  {
+   "title": "European Film Awards 2027 – Fatherland Leads With 11 Nominations and Joins the LUX Audience Award Shortlist",
+   "link": "https://www.cined.com/european-film-awards-2027-nominations-fatherland-lux-audience-award/",
+   "summary": "Paweł Pawlikowski’s Fatherland leads the nominations for the 39th European Film Awards with 11 nods, including European Cinematographer for Łukasz Żal, who shot the black-and-white film on the ARRI ALEXA 35. La Bola Negr",
+   "image": "https://www.cined.com/content/uploads/2026/11/european-film-awards-2027-nominations-featured-16x9-1-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-10T08:40:59.000Z"
+  },
+  {
+   "title": "Meta brings the foundation model approach behind modern AI to brain research",
+   "link": "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/",
+   "summary": "Meta FAIR is breaking down device silos in brain research with its new Universal Brain Model, a single foundation model that combines five previously separate recording methods. Trained on 113,100 hours of brain recordin",
+   "image": "https://the-decoder.com/wp-content/uploads/2025/02/meta-brain-decoding.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-10T08:32:45.000Z"
+  },
+  {
+   "title": "21 Short Video Ideas That Actually Get Views (2026)",
+   "link": "https://metricool.com/short-video-ideas/",
+   "summary": "Short-form vertical video is the primary growth engine across modern social networks. Whether you publish on Instagram Reels, TikTok, or YouTube Shorts, short video formats capture attention faster and travel further thr",
+   "image": "https://metricool.com/wp-content/uploads/short-video-ideas-get-views.webp",
+   "source": "Metricool",
+   "category": "instagram",
+   "date": "2026-12-10T08:01:00.000Z"
+  },
+  {
+   "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+   "image": "https://media.wired.com/photos/6b171f8a7eee16fad0752cbf/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business-DSC07397_BTS.jpg",
+   "source": "WIRED",
+   "category": "ai",
+   "date": "2026-12-10T08:00:00.000Z"
+  },
+  {
+   "title": "Major Firmware Update Coming for the EOS R5 Mark II and EOS R1",
+   "link": "https://www.canonrumors.com/major-firmware-update-coming-for-the-eos-r5-mark-ii-and-eos-r1/",
+   "summary": "We have been told that major new firmware for the EOS R5 Mark II and EOS R1 is now being tested in the real world. The new firmware is reportedly scheduled for release in early February, but with anything software relate",
+   "image": "https://www.canonrumors.com/wp-content/uploads/2025/12/new-feature-firmware-update-for-the-eos-r5-mark-ii-and-eos-r1.jpg",
+   "source": "Canon Rumors",
+   "category": "photo",
+   "date": "2026-12-10T07:39:09.000Z"
+  },
+  {
+   "title": "Sony Steals the Show at PetaPixel’s 2026 Awards!",
+   "link": "https://www.sonyalpharumors.com/sony-steals-the-show-at-petapixels-2026-awards/",
+   "summary": "PetaPixel unveiled the best gear of the year, and Sony really won a lot of awards: Accessory of the Year Winner: Kodak SlideTag Official selection: Freewell Filters (Dunna Did It & Brandon Li collaborations) Official sel",
+   "image": "",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-10T06:39:40.000Z"
+  },
+  {
+   "title": "Roundup: Sony E-mount deals in Europe, UK and Australia",
+   "link": "https://www.sonyalpharumors.com/amazon-deals-2026-12-10/",
+   "summary": "Angebote – Amazon.de Die heißesten Kamera-Angebote: Sony A1: 5.099,09 € statt 6.499 € (−22 %) bei Calumet Sony A7 IV body: 1.999 € statt 2.799 € (−29 %) bei Fotokoch, auch bei Foto Leistenschneider (1.999 €) Sony ZV-E1 +",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/sonyalpharumors_de_fotokoch_sony-a7-iv-body_2026-12-10.jpg",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-10T06:10:53.000Z"
+  },
+  {
+   "title": "Pelican AEGIS Sx5 Access Sling on sale for $24.95 USD",
+   "link": "https://www.newsshooter.com/2026/12/09/pelican-aegis-sx5-access-sling-on-sale-for-24-95-usd/",
+   "summary": "The Pelican AEGIS Sx5 Access Sling is on sale for $24.95 USD, which is a discount of $65 USD. Key features The AEGIS Sx5 Access Sling has an adjustable strap so you can wear it over your shoulder, around your waist, or c",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Pelican-1.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-10T05:42:44.000Z"
+  },
+  {
+   "title": "Save $160 USD on the ProGrade Digital 480GB CFexpress 2.0 Type A Gold Memory Card",
+   "link": "https://www.newsshooter.com/2026/12/09/save-160-usd-on-the-prograde-digital-480gb-cfexpress-2-0-type-a-gold-memory-card/",
+   "summary": "You can save $160 USD on the ProGrade Digital 480GB CFexpress 2.0 Type A Gold Memory Card and purchase it for $239.99 USD. Key features The 480GB CFexpress 2.0 Type A Gold Memory Card uses an NVMe PCIe 3.0 x1 interface t",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/ProGrade-1.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-10T05:36:02.000Z"
+  },
+  {
+   "title": "Save $400 USD on the Anton/Bauer Dionic 98Wh 26V Gold Mount Plus Battery",
+   "link": "https://www.newsshooter.com/2026/12/09/save-400-usd-on-the-anton-bauer-dionic-98wh-26v-gold-mount-plus-battery-2/",
+   "summary": "You can save $400 USD on the Anton/Bauer Dionic 98Wh 26V Gold Mount Plus Battery and purchase it for $312.50 USD. Key features the Dionic 98Wh 26V Gold Mount Plus Battery can be used to power cine-style cameras like the ",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/ANTON-BAUER.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-10T05:30:15.000Z"
+  },
+  {
+   "title": "A German Photographers' Group Is Preparing to Sue Stability AI Over 3 Members' Photos",
+   "link": "https://fstoppers.com/legal/german-photographers-group-preparing-sue-stability-ai-over-3-members-photos-905860?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "The BFF, a German association of freelance photographers and filmmakers, has sent Stability AI a formal cease-and-desist warning and says it is preparing a lawsuit over three photos by its members. It wants the company b",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/bgh-karlsruhe-palais-lead.jpg.webp?itok=CJQrHERL",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T04:57:01.000Z"
+  },
+  {
+   "title": "Chuck O'Rear, the Photographer Behind Windows XP's 'Bliss,' Has Died at 84",
+   "link": "https://fstoppers.com/historical/chuck-orear-photographer-behind-windows-xps-bliss-died-84-905859?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Charles \"Chuck\" O'Rear, the National Geographic veteran whose picture of a grassy Sonoma hill under a deep blue sky greeted Windows XP users as the default desktop, died in Hendersonville, North Carolina, on November 17.",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/chuck-orear-crop-duster-lead.jpg.webp?itok=j4sw5F_b",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T04:54:02.000Z"
+  },
+  {
+   "title": "Telescopes Photographed a Possible Dwarf Planet for 16 Years Before AI Noticed It",
+   "link": "https://fstoppers.com/astrophotography/telescopes-photographed-possible-dwarf-planet-16-years-ai-noticed-it-905870?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "An astrophysics PhD student typed \"Please find Planet 9\" into Anthropic's Claude, and in just under five hours, the AI model found a possible dwarf planet in public telescope images instead. A team at MIT had found the s",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/subaru-telescope-maunakea-lead.jpg.webp?itok=UkcZdfxW",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T04:05:16.000Z"
+  },
   {
    "title": "Codex CompactDrive Reader XTS",
    "link": "https://www.newsshooter.com/2026/12/09/codex-compactdrive-reader-xts/",
@@ -9,6 +855,24 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-10T02:56:17.000Z"
+  },
+  {
+   "title": "The 20 Most Rented Cameras of 2026, According to Lensrentals",
+   "link": "https://fstoppers.com/gear/20-most-rented-cameras-2026-according-lensrentals-905866?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Canon's RF 24-70mm f/2.8L IS USM was the most rented product at Lensrentals in 2026 for the second year in a row, and the EOS R6 Mark II was again its most rented camera. It was also the first year that the company rente",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/canon-rf-24-70mm-f2-8l-is-usm-lead.jpg.webp?itok=lb2yAP23",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T02:34:59.000Z"
+  },
+  {
+   "title": "Evoto Announces Free Color Editing Tools",
+   "link": "https://fstoppers.com/news/evoto-announces-free-color-editing-tools-905783?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "The past five years have been an exciting time for AI-based photo editing and retouching. This innovation has come with a subscription- and credit-based, pay-to-play business model for apps such as Lightroom and Evoto. I",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/evoto-free-color-main.jpg.webp?itok=18raRBnj",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-10T02:26:58.000Z"
   },
   {
    "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
@@ -74,6 +938,15 @@
    "date": "2026-12-10T00:38:14.000Z"
   },
   {
+   "title": "TikTok showcases top-performing brands of 2026",
+   "link": "https://www.socialmediatoday.com/news/tiktok-showcases-top-performing-brands-of-2026/876912/",
+   "summary": "Some of the most successful brands on the app included E.l.f. Beauty, Gucci and Deliveroo, each of which found innovative ways to connect with in-app communities.",
+   "image": "https://imgproxy.divecdn.com/E8SYKaFNbAEej6-YmkPB0cYtI6pQ4dkzQxrGhE2wojI/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfaGlnaF9ncm93dGhfMzAucG5n.webp",
+   "source": "Social Media Today",
+   "category": "tiktok",
+   "date": "2026-12-10T00:31:49.000Z"
+  },
+  {
    "title": "OSEE Mega 15S4 Horizontal/Vertical Multiview Production Monitor",
    "link": "https://www.newsshooter.com/2026/12/09/osee-mega-15s4-horizontal-vertical-multiview-production-monitor/",
    "summary": "The OSEE Mega 15S4 Horizontal/Vertical Multiview Production Monitor is now available to purchase. It is essentially a 15.4″ version of the company’s larger 22S4 and it features the same multi-input display, and onboard m",
@@ -81,6 +954,33 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-10T00:17:37.000Z"
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "link": "https://huggingface.co/blog/phonon-15-languages",
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Accelerating Color’s beta development with open models",
+   "link": "https://huggingface.co/blog/color-speech",
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/color-speech/thumbnail.png",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10T00:00:00.000Z"
+  },
+  {
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "summary": "",
+   "image": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
+   "source": "Hugging Face",
+   "category": "ai",
+   "date": "2026-12-10T00:00:00.000Z"
   },
   {
    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
@@ -110,15 +1010,6 @@
    "date": "2026-12-09T22:45:59.000Z"
   },
   {
-   "title": "Sony Steals the Show at PetaPixel’s 2026 Awards!",
-   "link": "https://www.sonyalpharumors.com/sony-steals-the-show-at-petapixels-2026-awards/",
-   "summary": "PetaPixel unveiled the best gear of the year, and Sony really won a lot of awards: Accessory of the Year Winner: Kodak SlideTag Official selection: Freewell Filters (Dunna Did It & Brandon Li collaborations) Official sel",
-   "image": "",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-09T22:39:40.000Z"
-  },
-  {
    "title": "Try your Google AI Ultra plan in eligible coding agents",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
@@ -146,6 +1037,15 @@
    "date": "2026-12-09T22:19:32.000Z"
   },
   {
+   "title": "TikTok fined for breaches of Australia’s under-16 social media ban",
+   "link": "https://www.socialmediatoday.com/news/tiktok-fined-for-breaches-of-australias-under-16-social-media-ban/876904/",
+   "summary": "It&rsquo;s the first social media platform to be fined under the country&rsquo;s law, which was enacted last year.",
+   "image": "https://imgproxy.divecdn.com/Y4ZmvMFIMSqp4fqK6QP6VSNEJdYXSyfKg8o4E5lDU40/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfbG9nby5wbmc=.webp",
+   "source": "Social Media Today",
+   "category": "tiktok",
+   "date": "2026-12-09T22:10:00.000Z"
+  },
+  {
    "title": "The Army Photographer Who Found Marilyn Monroe at a Target-Drone Factory Said Ronald Reagan Sent Him",
    "link": "https://fstoppers.com/historical/army-photographer-who-found-marilyn-monroe-target-drone-factory-said-ronald-905348?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
    "summary": "In the best-known color frame, Norma Jeane Dougherty stands in a green work blouse at the Radioplane Company, holding a wooden propeller beside a small red engine, with a factory badge clipped at her waist and shelves of",
@@ -162,15 +1062,6 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-09T21:48:56.000Z"
-  },
-  {
-   "title": "See How NASA’s Roman Space Telescope Stacks Up Against Hubble, Webb, and Euclid",
-   "link": "https://petapixel.com/2026/12/09/see-how-nasas-roman-space-telescope-stacks-up-against-hubble-webb-and-euclid/",
-   "summary": "NASA shared the incredible first photos from its cutting-edge, $4.3 billion Nancy Grace Roman Space Telescope this week. In many ways, Roman picks up the mantle from the Hubble Space Telescope. Those are mighty big shoes",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T21:37:41.000Z"
   },
   {
    "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
@@ -245,15 +1136,6 @@
    "date": "2026-12-09T20:15:02.000Z"
   },
   {
-   "title": "New GFX Eterna 55 Firmware Adds Support for Fujifilm’s Latest Filmmaking Products",
-   "link": "https://petapixel.com/2026/12/09/new-gfx-eterna-55-firmware-adds-support-for-fujifilms-latest-filmmaking-products/",
-   "summary": "Fujifilm has released firmware version 1.20 for the GFX Eterna 55 cinema camera and shared a look at upcoming updates. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T20:05:52.000Z"
-  },
-  {
    "title": "AI’s Jevons paradox may be losing steam",
    "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
    "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
@@ -315,15 +1197,6 @@
    "source": "The Decoder",
    "category": "ai",
    "date": "2026-12-09T19:14:55.000Z"
-  },
-  {
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "summary": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-09T19:14:53.000Z"
   },
   {
    "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
@@ -398,15 +1271,6 @@
    "date": "2026-12-09T18:07:54.000Z"
   },
   {
-   "title": "The PetaPixel Awards: The Best of Photo and Video Gear of 2026",
-   "link": "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026/",
-   "summary": "We are proud to announce the results of the sixth-annual PetaPixel Awards, honoring the best new photography products released in the last year. Despite hardships in manufacturing, 2026 had some real stand-out achievemen",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T18:00:02.000Z"
-  },
-  {
    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
    "link": "https://openai.com/index/violence-interventions-in-chatgpt",
    "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
@@ -416,24 +1280,6 @@
    "date": "2026-12-09T18:00:00.000Z"
   },
   {
-   "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-   "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-   "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addr",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-09T17:59:47.000Z"
-  },
-  {
-   "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-   "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-   "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-09T17:50:19.000Z"
-  },
-  {
    "title": "The DPReview community shares their most memorable photos",
    "link": "https://www.dpreview.com/articles/the-dpreview-community-shares-their-most-memorable-photos/",
    "summary": "As photographers, we often take hundreds, if not thousands, of photos every year. Most are never seen again, but some are diamonds in the rough we cherish. Here's yours.",
@@ -441,15 +1287,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-09T17:48:28.000Z"
-  },
-  {
-   "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-   "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-   "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-09T17:47:47.000Z"
   },
   {
    "title": "Sundance 2027 Announces Its Lineup",
@@ -470,24 +1307,6 @@
    "date": "2026-12-09T17:34:17.000Z"
   },
   {
-   "title": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-   "link": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-   "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matc",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-09T17:17:03.000Z"
-  },
-  {
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "summary": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-09T17:04:49.000Z"
-  },
-  {
    "title": "Photographing in Fog: How to Plan, Find, and Capture Better Images in Misty Conditions",
    "link": "https://fstoppers.com/education/photographing-fog-how-plan-find-and-capture-better-images-misty-conditions-905689?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
    "summary": "There are few weather conditions that get us landscape photographers as excited as the prospect of fog. It has the ability to transform an otherwise familiar location, change the way we see a landscape, and create photog",
@@ -497,11 +1316,11 @@
    "date": "2026-12-09T17:03:02.000Z"
   },
   {
-   "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-   "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-   "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
-   "source": "TechCrunch",
+   "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
+   "link": "https://www.zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration/",
+   "summary": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here’s everything that’s new and improved.",
+   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/zorinos182hero.jpg",
+   "source": "ZDNet",
    "category": "ai",
    "date": "2026-12-09T17:00:00.000Z"
   },
@@ -511,15 +1330,6 @@
    "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
    "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
    "source": "Google AI",
-   "category": "ai",
-   "date": "2026-12-09T17:00:00.000Z"
-  },
-  {
-   "title": "The new Zorin OS 18.2 may be the best way to ditch Windows – here’s why",
-   "link": "https://www.zdnet.com/linux/zorin-os-18-2-linux-distro-windows-migration/",
-   "summary": "I tested an early release, and this nearly perfect Linux distro does indeed live up to the hype. Here’s everything that’s new and improved.",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/zorinos182hero.jpg",
-   "source": "ZDNet",
    "category": "ai",
    "date": "2026-12-09T17:00:00.000Z"
   },
@@ -540,15 +1350,6 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-09T16:31:03.000Z"
-  },
-  {
-   "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-   "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the ",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-09T16:30:00.000Z"
   },
   {
    "title": "New: Meike 35mm f/1.2 MIX APS-C lens for Nikon Z-mount",
@@ -578,24 +1379,6 @@
    "date": "2026-12-09T16:03:01.000Z"
   },
   {
-   "title": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
-   "link": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/",
-   "summary": "Google has released the latest version of Nano Banana, its AI image model, that takes aim at professional image editing apps by introducing layers and transparent backgrounds. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T16:02:06.000Z"
-  },
-  {
-   "title": "How to Stop a Script from Landing in Development Hell",
-   "link": "https://nofilmschool.com/naked-gun-writers-development-hell",
-   "summary": "Making films and TV is a special kind of torture because of development hell. You can write something amazing, get some incredible buzz behind you, and maybe even win some competition or get named to the Black List . Peo",
-   "image": "https://nofilmschool.com/media-library/a-body-wrapped-in-cloth-lies-inside-a-coffin-shaped-glowing-red-chamber.jpg?id=68868000&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-09T16:00:04.000Z"
-  },
-  {
    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
    "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
    "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
@@ -623,15 +1406,6 @@
    "date": "2026-12-09T15:37:24.000Z"
   },
   {
-   "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-   "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-09T15:25:26.000Z"
-  },
-  {
    "title": "OWC Launches USB4 Portable Dock for $109.99",
    "link": "https://www.provideocoalition.com/owc-usb4-portable-dock-launch/",
    "summary": "Other World Computing (OWC) launches its OWC USB4 Portable Dock on December 9, 2026, with general availability at $109.99. OWC designed the dock to connect a laptop to a workstation over one cable. The USB4 cable is buil",
@@ -641,24 +1415,6 @@
    "date": "2026-12-09T15:24:29.000Z"
   },
   {
-   "title": "All the Hilarious 2026 Nikon Comedy Wildlife Award Winning Photos",
-   "link": "https://petapixel.com/2026/12/09/all-the-hilarious-2026-nikon-comedy-wildlife-award-winning-photos/",
-   "summary": "The Nikon Comedy Wildlife Awards 2026 winners have been revealed, and — spoiler alert — they are hilarious. They aren't just laugh-out-loud funny, though; they are also fantastic photos expertly captured by talented wild",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T15:24:26.000Z"
-  },
-  {
-   "title": "Samsung’s P7 SSD Gets a New Smartphone-Friendly Form Factor",
-   "link": "https://petapixel.com/2026/12/09/samsungs-p7-ssd-gets-a-new-smartphone-friendly-form-factor/",
-   "summary": "Samsung has introduced the P7 Wanderer Portable SSD, an external storage drive built to make high-quality smartphone video recording more convenient. With an integrated magnetic ring, USB4 connectivity, and support for d",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T15:23:08.000Z"
-  },
-  {
    "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
    "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
    "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following mont",
@@ -666,33 +1422,6 @@
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-09T14:54:05.000Z"
-  },
-  {
-   "title": "Influencers Ordered to Delete Their Children’s Photos from Social Media",
-   "link": "https://petapixel.com/2026/12/09/denmark-orders-two-influencers-to-delete-their-childrens-photos-from-social-media/",
-   "summary": "Denmark has ordered two influencers to remove all photos and videos of their own children from social media, after the kids' other parents filed complaints. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T14:53:22.000Z"
-  },
-  {
-   "title": "Canon Photo Contest Winner in Japan Dogged by AI Accusations",
-   "link": "https://petapixel.com/2026/12/09/canon-photo-contest-winner-in-japan-dogged-by-ai-accusations/",
-   "summary": "It should have been a crowning moment. But for one Japanese photographer, a place among the winners of Canon's 60th photo contest has turned into an ordeal after they faced accusations online that their work was AI-gener",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T14:35:52.000Z"
-  },
-  {
-   "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-   "link": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-   "summary": "Google has launched its own breed of cute little AI helpers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-09T14:30:00.000Z"
   },
   {
    "title": "Google is rolling out its Gemini AI agent for work",
@@ -720,24 +1449,6 @@
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-09T14:22:13.000Z"
-  },
-  {
-   "title": "50 Awe-Inspiring Photos from the 2026 International Landscape Photographer of the Year",
-   "link": "https://petapixel.com/2026/12/09/50-awe-inspiring-photos-from-the-2026-international-landscape-photographer-of-the-year/",
-   "summary": "The International Landscape Photographer of the Year winners have been unveiled, and they are absolutely incredible. [ Read More ]",
-   "image": "https://petapixel.com/assets/uploads/2026/12/ilpoty-2026-featured.jpg",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T14:06:54.000Z"
-  },
-  {
-   "title": "Micha Bar-Am, One of Israel’s Most Influential Photographers, Dies",
-   "link": "https://petapixel.com/2026/12/09/micha-bar-am-one-of-israels-most-influential-photographers-dies/",
-   "summary": "Micha Bar-Am, one of Israel’s foremost photographers who documented Israel at war and peace for decades, has died. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T14:06:01.000Z"
   },
   {
    "title": "Why 10 Sheets of Film and a 4x5 Camera Can Pull You Out of a Photography Rut",
@@ -794,24 +1505,6 @@
    "date": "2026-12-09T13:41:38.000Z"
   },
   {
-   "title": "The Fujifilm X-T6 Can Focus on Stuff You Can’t See with Your Naked Eye",
-   "link": "https://www.fujirumors.com/the-fujifilm-x-t6-can-focus-on-stuff-you-cant-see-with-your-naked-eye/",
-   "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera Do you remember when I shared a rumor that said the Fujifilm X-T6 could focus in complete darkne",
-   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/DARK-AF.jpg",
-   "source": "Fuji Rumors",
-   "category": "photo",
-   "date": "2026-12-09T13:37:38.000Z"
-  },
-  {
-   "title": "Kodak to Manufacture Microfilm Once More Amid Data Loss and Cyberattack Threats",
-   "link": "https://petapixel.com/2026/12/09/kodak-to-manufacture-microfilm-once-more-amid-data-loss-and-cyberattack-threats/",
-   "summary": "Kodak has announced it is bringing back microfilm as a data storage solution, amid uncertainty surrounding AI and cyberattacks. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T13:30:20.000Z"
-  },
-  {
    "title": "Kodak to Resume Microfilm Manufacturing, With Worldwide Availability Planned for 2027",
    "link": "https://www.provideocoalition.com/kodak-microfilm-return/",
    "summary": "Eastman Kodak Company announced it is returning to microfilm manufacturing, with availability starting in 2027. Boomers and Gen X rejoice. And for those generations that don’t know about microfilm, a history lesson is on",
@@ -839,15 +1532,6 @@
    "date": "2026-12-09T13:06:49.000Z"
   },
   {
-   "title": "Agents used 24x more tokens than us in 2026 – and 9 other ‘State of AI’ findings",
-   "link": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
-   "summary": "OpenRouter’s latest State of AI report changes how I think about deploying agents, budgeting tokens, and choosing models. Here’s why.",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/GettyImages-2308063314.jpg",
-   "source": "ZDNet",
-   "category": "ai",
-   "date": "2026-12-09T13:00:32.000Z"
-  },
-  {
    "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
    "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
    "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.",
@@ -855,15 +1539,6 @@
    "source": "WIRED",
    "category": "ai",
    "date": "2026-12-09T13:00:00.000Z"
-  },
-  {
-   "title": "Dear Fujifilm X-T6 Reviewers – Make Sure to Enable Fujifilm’s Most Stupid – but Important – Setting",
-   "link": "https://www.fujirumors.com/dear-fujifilm-x-t6-reviewers-make-sure-to-enable-fujifilms-most-stupid-but-important-setting/",
-   "summary": "Fujifilm’s Stupid Setting There is a setting buried somewhere deep into the Fujifilm menu. It might be the most stupid setting Fujifilm ever came up with. In fact, it is so stupid, that I don’t know of any other camera b",
-   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/Fujifilm-X-T6-Stupid-Boost.jpeg",
-   "source": "Fuji Rumors",
-   "category": "photo",
-   "date": "2026-12-09T12:59:52.000Z"
   },
   {
    "title": "Vertical vs. Horizontal Headshots: Why Loose Framing Beats Both",
@@ -911,15 +1586,6 @@
    "date": "2026-12-09T11:42:16.000Z"
   },
   {
-   "title": "4 skills security pros need now that AI rewrote all the job descriptions",
-   "link": "https://www.zdnet.com/business/ai-cybersecurity-pro-skills-needed-isc2-study/",
-   "summary": "Achieving success in the cybersecurity field has never been easy, but AI is making it eve harder. Here’s how to kickstart your career, according to new research.",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/tunnelcyberGettyImages-816332756.jpg",
-   "source": "ZDNet",
-   "category": "ai",
-   "date": "2026-12-09T11:00:00.000Z"
-  },
-  {
    "title": "10 Trending TikTok Songs This Week: UK",
    "link": "https://metricool.com/trending-tiktok-songs-uk/",
    "summary": "If you want to find out this week's trending songs on TikTok for the UK, and how to use them in your content, check out this list.",
@@ -927,15 +1593,6 @@
    "source": "Metricool",
    "category": "tiktok",
    "date": "2026-12-09T10:50:15.000Z"
-  },
-  {
-   "title": "3 Long Exposures That Make Flat Light Work at an Overphotographed Bridge",
-   "link": "https://fstoppers.com/education/3-long-exposures-make-flat-light-work-overphotographed-bridge-905812?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "A flat, gray morning is hard to get excited about, especially when the subject is a landmark that every photographer nearby has already shot. Long exposures and strong separation between dark and light shapes can still g",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_20.jpg.webp?itok=FbhUOCNS",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-09T10:03:02.000Z"
   },
   {
    "title": "Instagram Lead Generation: How to Generate Leads on Instagram",
@@ -965,15 +1622,6 @@
    "date": "2026-12-09T09:49:35.000Z"
   },
   {
-   "title": "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
-   "link": "https://the-decoder.com/unclear-ownership-and-superficial-security-checks-leave-companies-weeks-behind-ai-driven-attackers-sacr-finds/",
-   "summary": "Autonomous AI agents have turned vulnerability discovery into a commodity, but companies are still weeks behind on fixes. An analysis by Software Analyst Cyber Research (SACR) traces the gap to unclear ownership, securit",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/cybersecurity_lockdown_mode.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-09T09:49:28.000Z"
-  },
-  {
    "title": "How much water and electricity does AI use?",
    "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
@@ -990,15 +1638,6 @@
    "source": "CineD",
    "category": "video",
    "date": "2026-12-09T08:47:14.000Z"
-  },
-  {
-   "title": "Meike AF 35mmF1.2 MIX for Fujifilm X Announced",
-   "link": "https://www.fujirumors.com/meike-af-35mmf1-2-mix-for-fujifilm-x-announced/",
-   "summary": "The Meike AF 35mm f/1.2 Mix for Fujifilm X has been announced You can get it at Meike Global Store here. Meike AF 23mm f/1.4 X BHphoto / Amazon / Adroama Meike AF 33mm f/1.4 X BHphoto / Amazon / Adorama / Meike Meike AF ",
-   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/Meike-35mmF1.2-MIX.jpeg",
-   "source": "Fuji Rumors",
-   "category": "photo",
-   "date": "2026-12-09T08:27:46.000Z"
   },
   {
    "title": "PHAZED LOGIC KLOX One– timecode converter & 4×4 USB audio interface",
@@ -1046,51 +1685,6 @@
    "date": "2026-12-09T07:26:30.000Z"
   },
   {
-   "title": "Getty Says It Will Pay Contributors in Full as Its Bankruptcy Plan Heads to Court December 16",
-   "link": "https://fstoppers.com/business/getty-says-it-will-pay-contributors-full-its-bankruptcy-plan-heads-court-905836?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Getty Images' plan to leave bankruptcy goes before a judge on December 16 and 17, a day later than scheduled. Getty estimated that it owed independent contributors $59.3 million when it filed in October, and it says they",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/getty-images-logo-lead.jpg.webp?itok=01YFcBKj",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-09T05:39:01.000Z"
-  },
-  {
-   "title": "Today’s Sony deals in Europe, UK and Australia",
-   "link": "https://www.sonyalpharumors.com/amazon-deals-2026-12-09/",
-   "summary": "Angebote – Amazon.de Die heißesten Kamera-Angebote: Sony A1: 5.099,09 € statt 6.499 € (−22 %) bei Calumet Sony A7 IV body: 1.999 € statt 2.799 € (−29 %) bei Fotokoch Sony A7 IV body: 1.999 € statt 2.099 € (−5 %) bei Foto",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/sonyalpharumors_de_fotokoch_sony-a7-iv-body_2026-12-09.jpg",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-09T05:28:43.000Z"
-  },
-  {
-   "title": "No Film School's Best Winter Holiday Deals of 2026",
-   "link": "https://nofilmschool.com/winter-holiday-deals-2026",
-   "summary": "The winter holidays are upon us, which means all the good filmmaking boys and girls out there are hanging tight between gigs and using their free time to stock up on filmmaking and videography gear and deals. As we've do",
-   "image": "https://nofilmschool.com/media-library/no-film-school-s-best-winter-holiday-deals-of-2026.png?id=62299828&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-09T05:01:01.000Z"
-  },
-  {
-   "title": "OM System's New PEN Topped a Japanese Sales Chart in Just 3 Days",
-   "link": "https://fstoppers.com/gear/om-systems-new-pen-topped-japanese-sales-chart-just-3-days-905835?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "OM System's new PEN went on sale in Japan on November 28, and it still finished the month as the best-selling new digital camera at Map Camera, one of the country's major camera retailers. Two more small cameras, the Ric",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/om-system-pen-bh-silver-black-lead.jpg.webp?itok=sy9oILEO",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-09T04:39:01.000Z"
-  },
-  {
-   "title": "NASA Stitched a 10-Gigapixel Photo of the Milky Way's Core From Hundreds of 60-Second Exposures",
-   "link": "https://fstoppers.com/astrophotography/nasa-stitched-10-gigapixel-photo-milky-ways-core-hundreds-60-second-exposures-905834?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "NASA's newest space telescope has photographed the center of the Milky Way in a mosaic of more than 10 billion pixels, with over 300 million stars in the frame. It's built from hundreds of 60-second exposures made in Oct",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/roman-milky-way-core-lead.jpg.webp?itok=lYkLafMu",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-09T03:37:29.000Z"
-  },
-  {
    "title": "TerraMaster D4-321 4-Bay DAS with 10Gbps USB Connectivity & Up to 128TB Capacity",
    "link": "https://www.newsshooter.com/2026/12/08/terramaster-d4-321-4-bay-das-with-10gbps-usb-connectivity-up-to-128tb-capacity/",
    "summary": "The TerraMaster D4-321 is a 4-Bay DAS with 10Gbps USB connectivity and up to 128TB capacity. It was designed for content creators, professionals, home users, and small businesses. The four-bay D4-321 provides high-speed ",
@@ -1118,60 +1712,6 @@
    "date": "2026-12-09T02:38:00.000Z"
   },
   {
-   "title": "Neewer’s $40 RR01 LED Light Rolls Up Like a Tape Measure",
-   "link": "https://petapixel.com/2026/12/08/neewers-40-rr01-led-light-rolls-up-like-a-tape-measure/",
-   "summary": "Neewer has introduced the RR01 Bi-Color LED Video Roll Light Stick, a portable LED light with a patented tape-measure-style design that rolls up for storage. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-09T02:00:55.000Z"
-  },
-  {
-   "title": "RØDE NTH-50 Wireless adds Bluetooth, USB-C audio and built-in mics for $249",
-   "link": "https://www.newsshooter.com/2026/12/08/rode-nth-50-wireless/",
-   "summary": "RØDE's NTH-50 Wireless adds Bluetooth 5.4, USB-C digital audio and built-in Sonaura microphones to its NTH-50 on-ear headphones for $249 USD. The post RØDE NTH-50 Wireless adds Bluetooth, USB-C audio and built-in mics fo",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/RODE-NTH-50-Wireless-featured.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-09T01:31:02.000Z"
-  },
-  {
-   "title": "SHAPE Sony BPU-100 V2",
-   "link": "https://www.newsshooter.com/2026/12/08/shape-sony-bpu-100-v2/",
-   "summary": "The SHAPE Sony BPU-100 V2 is a 98Wh BP-U battery that works with cameras such as the Sony FX6, FX9, FS7, FS5, and Z280. It features an LCD charging display, USB-C fast charging, and two 100W D-Tap outputs to power access",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/SHAPE.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-09T01:22:35.000Z"
-  },
-  {
-   "title": "SHAPE V-Mount Silent Foldable Pyramidal Charger",
-   "link": "https://www.newsshooter.com/2026/12/08/shape-v-mount-silent-foldable-pyramidal-charger/",
-   "summary": "The SHAPE V-Mount Silent Foldable Pyramidal Charger is being touted as a compact GaN charger for V-Mount batteries. Its fanless, pyramid-shaped body cools passively through open air, so it runs completely silent on set, ",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_144fcd28.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-09T01:10:28.000Z"
-  },
-  {
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "link": "https://huggingface.co/blog/recall-eval",
-   "summary": "",
-   "image": "https://huggingface.co/blog/assets/recall-eval/thumbnail.jpg",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-09T00:00:00.000Z"
-  },
-  {
-   "title": "Meike Announces $450 Mix 35mm f/1.2 APS-C Lens",
-   "link": "https://petapixel.com/2026/12/08/meike-announces-450-mix-35mm-f-1-2-aps-c-lens/",
-   "summary": "Meike is bringing a new fast prime to APS-C mirrorless photographers with the Mix 35mm f/1.2. The autofocus lens pairs a standard focal length with a wide maximum aperture, making it well-suited for everyday shooting as ",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-08T23:00:10.000Z"
-  },
-  {
    "title": "Apple’s 2026 iPhone App of the Year is a camera app: (Not Boring) Camera",
    "link": "https://www.dpreview.com/news/apples-2026-iphone-app-of-the-year-is-a-camera-app-not-boring-camera/",
    "summary": "It beat finalists ElevenReader and Raylie, making it the second camera app in three years to take Apple's top iPhone prize.",
@@ -1179,24 +1719,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-08T22:13:18.000Z"
-  },
-  {
-   "title": "Mapcamera November bestsellers: Sony A7V and FX5 are doing great",
-   "link": "https://www.sonyalpharumors.com/mapcamera-november-bestsellers-sony-a7v-and-fx5-are-doing-great/",
-   "summary": "Mapcamera November Bestseller list contains a great surprise: OM System PEN Ricoh GR IV Fujifilm X-T30 III Sigma FP2 Canon EOS R8 Mark II Canon PowerShot SX740 HS Sony α7V Fujifilm X-M5 Fujifilm X-T5 Sony FX5 US and EU B",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/06/CTV-8331-Hands-on-Review-Springtime-with-the-Sony-A7V-Topshot.webp",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-08T22:09:49.000Z"
-  },
-  {
-   "title": "Kit Lens vs. Body Only: A Used Lens Beats 9 of 15 Camera Bundles",
-   "link": "https://fstoppers.com/gear/kit-lens-vs-body-only-used-lens-beats-9-15-camera-bundles-905347?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "A camera kit's lens is a good buy only when the kit charges less for it than the same lens costs used. At B&H's regular prices in early November 2026, nine of 15 current kits from Canon, Nikon, Sony, and Fujifilm charged",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/kit-lens-or-body-only-lead.jpg.webp?itok=PrqzliYF",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-08T22:03:01.000Z"
   },
   {
    "title": "The Week in Review: Fujifilm’s 8K X-T6 and Leica’s 60MP Q3 43 Monochrom lead the week",
@@ -1208,15 +1730,6 @@
    "date": "2026-12-08T22:00:44.000Z"
   },
   {
-   "title": "LumaTouch Launches AfterParty to Prepare Videos for Social Platforms",
-   "link": "https://www.provideocoalition.com/lumatouch-afterparty-video-platform-prep/",
-   "summary": "LumaTouch has launched AfterParty, an app for preparing edited videos for social and video platforms, with subscriptions available now at $14.99 per month. LumaTouch calls the work between finishing an edit and publishin",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a25792.jpg",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-08T21:32:46.000Z"
-  },
-  {
    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent adva",
@@ -1224,51 +1737,6 @@
    "source": "The Verge",
    "category": "ai",
    "date": "2026-12-08T21:31:00.000Z"
-  },
-  {
-   "title": "A Colorist Breaks Down the 'Star Wars: Starfighter' Trailer",
-   "link": "https://nofilmschool.com/star-wars-starfighter-trailer-colorist",
-   "summary": "You're probably aware that we got the first Star Wars: Starfighter teaser on Nov. 30. The film is set to open on May 28, 2027, and follows Kade Auberon, a pilot roped into an adventure after someone from his past catches",
-   "image": "https://nofilmschool.com/media-library/a-man-pilots-a-spacecraft-cockpit-surrounded-by-glowing-red-control-panels.png?id=68863386&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-08T21:30:08.000Z"
-  },
-  {
-   "title": "Ultramarine Linux just made a major desktop switch – and it’s better than ever",
-   "link": "https://www.zdnet.com/tech/ultramarine-linux-45-kde-plasma/",
-   "summary": "With KDE Plasma replacing Budgie, this Linux distro offers a faster, more flexible, and arguably more user-friendly take on Fedora.",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/umhero.jpg",
-   "source": "ZDNet",
-   "category": "ai",
-   "date": "2026-12-08T21:14:26.000Z"
-  },
-  {
-   "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
-   "link": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
-   "summary": "Anthropic now bars the use of Claude for cryptanalysis after reports that AI models found a weakness in widely used internet encryption. It warns that its filters could also block number theory research. Meanwhile, Anthr",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-08T21:03:07.000Z"
-  },
-  {
-   "title": "See What Made The 2026 Black List",
-   "link": "https://nofilmschool.com/the-2026-black-list",
-   "summary": "Every December, Hollywood pauses its year-end awards sprint to look at the movies that haven’t been made yet, but deserve to be. This list is different from the Black List website ; that's where aspiring writers can see ",
-   "image": "https://nofilmschool.com/media-library/the-2026-black-list.jpg?id=34050377&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-08T20:11:32.000Z"
-  },
-  {
-   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-   "link": "https://huggingface.co/blog/allenai/specter3",
-   "summary": "",
-   "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-08T20:06:21.000Z"
   },
   {
    "title": "Kodak is bringing back microfilm, pitching it as a hedge against cyberattacks",
@@ -1307,15 +1775,6 @@
    "date": "2026-12-08T19:40:46.000Z"
   },
   {
-   "title": "Microsoft patches 1,329 Windows bugs – and 2 are being exploited",
-   "link": "https://www.zdnet.com/tech/december-patch-tuesday-windows-11-update/",
-   "summary": "Microsoft’s December Patch Tuesday brings several new Windows 11 features like a better Search function, along with security fixes.",
-   "image": "https://www.zdnet.com/wp-content/uploads/sites/3/1000045124.jpg",
-   "source": "ZDNet",
-   "category": "ai",
-   "date": "2026-12-08T19:33:36.000Z"
-  },
-  {
    "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
    "link": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
    "summary": "NYT wants all Grok models trained on its articles destroyed.",
@@ -1323,15 +1782,6 @@
    "source": "Ars Technica",
    "category": "ai",
    "date": "2026-12-08T19:22:29.000Z"
-  },
-  {
-   "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
-   "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
-   "summary": "Google is releasing Nano Banana 3, an image model that splits finished images into as many as six layers and exports editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out ",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-08T19:18:26.000Z"
   },
   {
    "title": "Nikon Fisheye-Nikkor 6mm f/2.8 220° lens listed on eBay for $36k",
@@ -1352,33 +1802,6 @@
    "date": "2026-12-08T19:00:54.000Z"
   },
   {
-   "title": "A First Look at AfterParty, a New “Platform Prep” Video Application From the Creators of LumaFusion",
-   "link": "https://nofilmschool.com/afterparty-lumatouch",
-   "summary": "Announced today by LumaTouch, the company behind LumaFusion, AfterParty is a new video application designed for the creator community that aims to help creators of all types better prepare and optimize their edited video",
-   "image": "https://nofilmschool.com/media-library/afterparty-video-editor-ad-with-the-slogan-one-edit-six-platforms-and-social-media-icons.jpg?id=68863605&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-08T19:00:02.000Z"
-  },
-  {
-   "title": "“They Pull a Knife, You Pull a Gun”: Sean Connery's Unforgettable Lesson in 'The Untouchables'",
-   "link": "https://nofilmschool.com/they-pull-a-knife-you-pull-a-gun",
-   "summary": "I absolutely love Brian De Palma movies . They have so much style and these excellent camera movements that will accentuate character and blow your mind. Maybe the most accessible and \"normal\" of all his films is The Unt",
-   "image": "https://nofilmschool.com/media-library/they-pull-a-knife-you-pull-a-gun.jpg?id=68863114&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-08T18:30:02.000Z"
-  },
-  {
-   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-   "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift l",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "ai",
-   "date": "2026-12-08T18:21:20.000Z"
-  },
-  {
    "title": "What does the Fujifilm X-T6 offer over the already-very good X-T5?",
    "link": "https://www.dpreview.com/articles/what-does-the-fujifilm-x-t6-offer-over-the-already-very-good-x-t5/",
    "summary": "It's an update rather than a rethink, but the differences add up.",
@@ -1395,24 +1818,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-08T18:15:06.000Z"
-  },
-  {
-   "title": "How to Make an Easy, Cheap Rain Machine for Your Set",
-   "link": "https://nofilmschool.com/diy-rain-machine-film",
-   "summary": "Need to make it rain on set ? Unfortunately, we don't mean in the money way this time, although we wish that for you, too. No, today we're discussing a practical effect that can come in clutch when you need a moody shot ",
-   "image": "https://nofilmschool.com/media-library/a-person-in-a-yellow-raincoat-crouches-by-a-flooded-curb-during-a-heavy-downpour.jpg?id=68862961&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-08T18:00:02.000Z"
-  },
-  {
-   "title": "Canva’s new AI agent can design across its entire platform",
-   "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creativ",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "ai",
-   "date": "2026-12-08T18:00:00.000Z"
   },
   {
    "title": "Scaling a coordinated response to critical vulnerabilities",
@@ -1451,24 +1856,6 @@
    "date": "2026-12-08T17:05:11.000Z"
   },
   {
-   "title": "Nikon Tour 2026: Free Swag, Models, and Memory Cards — Is It Worth Attending?",
-   "link": "https://fstoppers.com/opinion/nikon-tour-2026-free-swag-models-and-memory-cards-it-worth-attending-905579?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "When the Nikon Tour rolled into my town, I had misgivings about going—I’m not big on promotional events. But I sucked it up in pursuit of a post, and what I found was unexpected. For three days in Baltimore, Nikon put va",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/dsc_0001.jpg.webp?itok=qxr-oFqy",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-08T17:03:02.000Z"
-  },
-  {
-   "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
-   "link": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-   "summary": "Google is announcing its new Nano Banana 3 image model today alongside an updated image generation experience in the Gemini app. As part of the changes, you can now build a \"custom style\" to use with images and make simp",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Styles_-Shawna-X-.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-   "source": "The Verge",
-   "category": "ai",
-   "date": "2026-12-08T17:00:00.000Z"
-  },
-  {
    "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
    "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
    "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hu",
@@ -1481,7 +1868,7 @@
    "title": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
    "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
    "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-   "image": "https://media.wired.com/photos/6b17e3639a266a7cd6029ef0/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.png",
+   "image": "https://media.wired.com/photos/6b1a82e64e5b09ca347c4ca6/191:100/w_1280,c_limit/Styles_%20Bruna%20Bismara.jpg",
    "source": "WIRED",
    "category": "ai",
    "date": "2026-12-08T17:00:00.000Z"
@@ -1523,24 +1910,6 @@
    "date": "2026-12-08T16:10:29.000Z"
   },
   {
-   "title": "Why Sharpness Shouldn't Decide Which 17mm Tilt-Shift Lens You Buy",
-   "link": "https://fstoppers.com/architecture/why-sharpness-shouldnt-decide-which-17mm-tilt-shift-lens-buy-905787?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "A 17mm tilt-shift lens lets you stand at the foot of a tower and keep its walls perfectly straight, which is why so many architectural shooters eventually add one to their bag. Picking between the Canon, TTArtisan, and L",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_19.jpg.webp?itok=oyB0PJRv",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-08T16:03:02.000Z"
-  },
-  {
-   "title": "Tool Tip Tuesday for Adobe Premiere: Four Color Management Settings to Get Right Before You Grade",
-   "link": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-four-color-management-settings-to-get-right-before-you-grade/",
-   "summary": "Welcome to Tool Tip Tuesday for Adobe Premiere on ProVideo Coalition There’s a way to have a much easier time with color grading, especially in the new Color Mode in Premiere 2027. It’s called color management. It means ",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/tool-tip-tuesday-color-management-settings-1024x757.png",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-08T16:00:00.000Z"
-  },
-  {
    "title": "TTArtisan announced a new 24mm f/5.6 ASPH tilt-shift lens for Nikon Z-mount",
    "link": "https://nikonrumors.com/2026/12/08/ttartisan-announced-a-new-24mm-f-5-6-asph-tilt-shift-lens-for-nikon-z-mount.aspx/",
    "summary": "TTArtisan announced a new 24mm f/5.6 ASPH tilt-shift lens for Nikon Z-mount ($329). Designed for architecture and interiors, the lens offers ±8 mm of shift, making it easier to frame tall subjects while keeping vertical ",
@@ -1548,24 +1917,6 @@
    "source": "Nikon Rumors",
    "category": "photo",
    "date": "2026-12-08T15:53:30.000Z"
-  },
-  {
-   "title": "Leica Launches Q3 43 Monochrom With a 60MP Black-and-White Sensor",
-   "link": "https://www.provideocoalition.com/leica-q3-43-monochrom-launch/",
-   "summary": "Leica has launched the Q3 43 Monochrom, a full-frame compact camera with a dedicated 60-megapixel black-and-white sensor and a fixed 43 mm lens. The sensor captures luminance without color or low-pass filters. Leica’s Tr",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2565a.jpg",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-08T15:52:31.000Z"
-  },
-  {
-   "title": "Sony camera hack news: Sony A6700 with Leica styles and Sony A7 IV gets Big 6 screen!",
-   "link": "https://www.sonyalpharumors.com/sony-camera-hack-news-sony-a6700-with-leica-styles-and-sony-a7-iv-gets-big-6-screen/",
-   "summary": "First of all, to create some order where there is CHAOS I made the new MirrorlessWorld.com website. It lets you pick your camera and see what hack projects exist that you might want to try out. As usual, be aware of the ",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-08.02.54.png",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-08T15:12:38.000Z"
   },
   {
    "title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
@@ -1586,15 +1937,6 @@
    "date": "2026-12-08T14:03:10.000Z"
   },
   {
-   "title": "Why One Portrait Photographer Has Never Calibrated a Monitor in 15 Years",
-   "link": "https://fstoppers.com/gear/why-one-portrait-photographer-never-calibrated-monitor-15-years-905786?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Monitor calibration is usually one of the first purchases people push on you once you start editing seriously, along with a fast laptop, a stack of SSDs, and a big external screen. Which of those you actually need decide",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_18.jpg.webp?itok=vDw4C8ac",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-08T14:03:01.000Z"
-  },
-  {
    "title": "Will the real modern D500 please stand up?",
    "link": "https://www.dpreview.com/opinion/will-the-real-modern-d500-please-stand-up/",
    "summary": "People are debating whether the Z70 is a true D500 successor, but it might have been under our noses, all along",
@@ -1613,33 +1955,6 @@
    "date": "2026-12-08T13:19:35.000Z"
   },
   {
-   "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
-   "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
-   "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, an",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-08T13:11:17.000Z"
-  },
-  {
-   "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
-   "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
-   "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But S",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-David-Sinclair-scaled.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-08T12:59:58.000Z"
-  },
-  {
-   "title": "The Motorola Signature 27 gets the new Sony LYTIA sensor with stunning dynamic range—could APS-C and full-frame versions be next?",
-   "link": "https://www.sonyalpharumors.com/the-motorola-signature-27-gets-the-new-sony-lytia-sensor-with-stunning-dynamic-range-could-aps-c-and-full-frame-versions-be-next/",
-   "summary": "As you know the latest DJI Osmo Pocket 4P features a 1 inch sensor with new Lofoic technology. In short every pixel has it’s own capacitor that stores extra highlight info so that you don’t get that clipping. Dynamic ran",
-   "image": "",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-08T12:48:44.000Z"
-  },
-  {
    "title": "TECNO One-Sensor, Full-Focal Architecture Concept – Three Lenses, One 200MP Sensor, Rotating Turntable",
    "link": "https://www.cined.com/tecno-one-sensor-full-focal-architecture-concept-three-lenses-one-200mp-sensor-rotating-turntable/",
    "summary": "What if your phone had three lenses but only one sensor behind them? TECNO just showed a concept that does exactly this: a rotating turntable carries a 15mm, 23mm, and 70mm lens, and moves the one you pick over a single ",
@@ -1647,15 +1962,6 @@
    "source": "CineD",
    "category": "video",
    "date": "2026-12-08T12:25:58.000Z"
-  },
-  {
-   "title": "Half of a First Roll Through the Lomo LC-Wide Came Back Blank, and the Weather Wasn't to Blame",
-   "link": "https://fstoppers.com/education/half-first-roll-through-lomo-lc-wide-came-back-blank-and-weather-wasnt-blame-905785?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Gray, wet, snowless December days push a lot of people to leave the camera at home, especially when the only film on hand is slow black and white stock. Those flat, soaked conditions also strip away the easy pretty pictu",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_17.jpg.webp?itok=3dwUeC4u",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-08T12:03:01.000Z"
   },
   {
    "title": "Instagram will alert parents when teens interact with likely sextortion scammers",
@@ -1683,15 +1989,6 @@
    "source": "Social Media Examiner",
    "category": "tiktok",
    "date": "2026-12-08T10:30:00.000Z"
-  },
-  {
-   "title": "Why Half of a Street Photographer's 10 Favorite Photos This Year Have No Decisive Moment",
-   "link": "https://fstoppers.com/education/why-half-street-photographers-10-favorite-photos-year-have-no-decisive-moment-905784?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Looking back over a year of your own photographs can tell you more about where your work is heading than a gear upgrade or a new destination. The frames you keep returning to are often quieter than the ones you expected ",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_16.jpg.webp?itok=0pDNJyI_",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-08T10:03:01.000Z"
   },
   {
    "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
@@ -1755,33 +2052,6 @@
    "source": "Nikon Rumors",
    "category": "photo",
    "date": "2026-12-08T00:35:32.000Z"
-  },
-  {
-   "title": "Post-quantum SSH on the Hub",
-   "link": "https://huggingface.co/blog/ssh-post-quantum",
-   "summary": "",
-   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-08T00:00:00.000Z"
-  },
-  {
-   "title": "TikTok tests comment search feature",
-   "link": "https://www.socialmediatoday.com/news/tiktok-tests-comment-search-feature/876631/",
-   "summary": "The option may improve discovery and offer an easy way to find out what app users are thinking about a given topic.",
-   "image": "https://imgproxy.divecdn.com/x66nDWRkZzIN6ejp2P2llw65GA6W5edL4w8-16-B6DA/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfc2VhcmNoMl9kekdwVm9aLnBuZw==.webp",
-   "source": "Social Media Today",
-   "category": "tiktok",
-   "date": "2026-12-07T22:41:37.000Z"
-  },
-  {
-   "title": "Leica Q3 43 Monochrom Announced – 8K Black-and-White Video, L-Log, 60MP Monochrome Sensor",
-   "link": "https://www.cined.com/leica-q3-43-monochrom-announced-8k-black-and-white-video-l-log-60mp-monochrome-sensor/",
-   "summary": "Leica has just added a black-and-white version of its Q3 43 compact, pairing the APO-Summicron 43 f/2 ASPH. lens with a 60MP full-frame sensor that has no color filter at all. It is a stills camera first, but it also rec",
-   "image": "https://www.cined.com/content/uploads/2026/12/Leica-Q3-43-Monochrom-2-300x169.jpeg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-07T21:37:56.000Z"
   },
   {
    "title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
@@ -1892,33 +2162,6 @@
    "date": "2026-12-07T14:00:55.000Z"
   },
   {
-   "title": "2026 DPReview Product of the Year: Sigma 50-120mm F2.8 is the first lens to take the title",
-   "link": "https://www.dpreview.com/news/2026-dpreview-product-of-the-year/",
-   "summary": "The Sony a7 V and OM System PEN take Honorable Mentions, but our top prize goes to a $799 F2.8 telephoto zoom small enough to carry everywhere.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-PRODUCT-OF-THE-YEAR-WINNER.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-07T14:00:00.000Z"
-  },
-  {
-   "title": "Golden Globes 2027 Nominations – The Cameras Behind the Best Motion Picture Nominees, From IMAX 65mm to ALEXA 35",
-   "link": "https://www.cined.com/golden-globes-2027-nominations-the-cameras-behind-the-best-motion-picture-nominees-from-imax-65mm-to-alexa-35/",
-   "summary": "The nominations for the 84th Golden Globes are out, and Christopher Nolan’s The Odyssey leads the film field with nine nominations. I looked at what shot the twelve Best Motion Picture nominees: four were shot on film, f",
-   "image": "https://www.cined.com/content/uploads/2026/12/golden-globes-2027-the-odyssey-imax-film-camera-christopher-nolan-featured-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-07T13:48:05.000Z"
-  },
-  {
-   "title": "SmallRig Cage Kit for FUJIFILM X-T6 Introduced – Three-Point Lock, HawkLock NATO Rails, Arca-Type Base",
-   "link": "https://www.cined.com/smallrig-cage-kit-for-fujifilm-x-t6-introduced-three-point-lock-hawklock-nato-rails-arca-type-base/",
-   "summary": "Only days after FUJIFILM announced the X-T6, SmallRig has a cage for it ready for pre-order. The new cage fits the camera with a three-point lock, adds HawkLock NATO rails on the top and side, and has an Arca-type plate ",
-   "image": "https://www.cined.com/content/uploads/2026/12/smallrig-cage-kit-fujifilm-x-t6-top-handle-featured-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-07T12:02:51.000Z"
-  },
-  {
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
    "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
    "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he to",
@@ -1926,24 +2169,6 @@
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-07T11:21:08.000Z"
-  },
-  {
-   "title": "INT DCP Baker v2 Released – Direct EXT3 Writing, Four Drives at Once, Intel Mac Support",
-   "link": "https://www.cined.com/int-dcp-baker-v2-released-direct-ext3-writing-four-drives-at-once-intel-mac-support/",
-   "summary": "Back in August, we looked at INT DCP Baker, a small Mac app from Tokyo that builds EXT3 and EXT2 cinema delivery drives without a Linux machine. Version 2 is now out, and it is a much bigger step than the version number ",
-   "image": "https://www.cined.com/content/uploads/2026/12/int-dcp-baker-v2-featured-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-07T11:06:27.000Z"
-  },
-  {
-   "title": "Hedge Canopy Released in Early Access – Find Footage by Describing the Shot, Even on Disconnected Drives",
-   "link": "https://www.cined.com/hedge-canopy-released-in-early-access-find-footage-by-describing-the-shot-even-on-disconnected-drives/",
-   "summary": "Hedge has just released Canopy, a new footage finder for macOS and Windows. You describe the shot you remember, and Canopy searches your analyzed footage across HDDs, SSDs, NAS storage and LucidLink, even when the drive ",
-   "image": "https://www.cined.com/content/uploads/2026/12/hedge-canopy-early-access-featured-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-07T10:02:00.000Z"
   },
   {
    "title": "Weekly Nikon news flash #915",
@@ -1964,15 +2189,6 @@
    "date": "2026-12-07T01:05:21.000Z"
   },
   {
-   "title": "Harness Adapters for All, Now!",
-   "link": "https://huggingface.co/blog/harness-adapters-for-all",
-   "summary": "",
-   "image": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
-   "source": "Hugging Face",
-   "category": "ai",
-   "date": "2026-12-07T00:00:00.000Z"
-  },
-  {
    "title": "Top 10 most viewed NikonRumors posts for November 2026",
    "link": "https://nikonrumors.com/2026/12/06/top-10-most-viewed-nikonrumors-posts-for-november-2026.aspx/",
    "summary": "Here are the most popular NikonRumors posts for November 2026: Updated Nikon Z70 camera rumored specifications Nikon cameras are being hacked with AI: custom firmware adds new features and community mods Confirmed: the c",
@@ -1980,42 +2196,6 @@
    "source": "Nikon Rumors",
    "category": "photo",
    "date": "2026-12-06T23:28:40.000Z"
-  },
-  {
-   "title": "Reader photos of the year mini-challenge begins: Show us your best shot from 2026",
-   "link": "https://www.dpreview.com/articles/reader-photos-of-the-year-mini-challenge-begins-show-us-your-best-shot-from-2026/",
-   "summary": "Our favorites will be featured in a slideshow on the DPReview homepage.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/C-GN-Mathew-Adnerson-Lotus-flower-IMG_0257-1.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-06T16:17:19.000Z"
-  },
-  {
-   "title": "Last of the autumnal sun: Fujifilm X-T6 sample gallery",
-   "link": "https://www.dpreview.com/samples/last-of-the-autumnal-sun-fujifilm-x-t6-sample-gallery/",
-   "summary": "Fujifilm's latest enthusiast APS-C camera shines in the winter gloom",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/DSCF0161.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-06T14:00:00.000Z"
-  },
-  {
-   "title": "2026 DPReview Awards: Sony a7 V wins Best Enthusiast / High-End Camera",
-   "link": "https://www.dpreview.com/news/2026-dpreview-awards-sony-a7-v-wins-best-enthusiast-high-end-camera/",
-   "summary": "Sony's mid-range camera stands out in perhaps the most competitive part of the market",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-DPR-AA-2026-BEST-ENTHUSIAST-WINNER.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-06T14:00:00.000Z"
-  },
-  {
-   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
-   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-   "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-   "source": "WIRED",
-   "category": "ai",
-   "date": "2026-12-06T12:00:00.000Z"
   },
   {
    "title": "ARRI’s New Americas CEO Signals a Stronger Push Beyond Cinema",
@@ -2045,15 +2225,6 @@
    "date": "2026-12-05T15:25:21.000Z"
   },
   {
-   "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
-   "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
-   "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
-   "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
-   "source": "WIRED",
-   "category": "ai",
-   "date": "2026-12-05T13:00:00.000Z"
-  },
-  {
    "title": "Nikon Announced the Z70: A $2,200 APS-C Camera With Internal 8K/60p RAW Recording",
    "link": "https://ymcinema.com/2026/12/05/nikon-z70-aps-c-8k-60p-raw/",
    "summary": "Nikon has officially announced the Z70, a high-performance APS-C mirrorless camera equipped with a newly developed 41-megapixel back-illuminated CMOS sensor and internal 8K/60p 12-bit RAW recording. Priced at $2,199.95, ",
@@ -2061,15 +2232,6 @@
    "source": "Y.M.Cinema",
    "category": "video",
    "date": "2026-12-05T11:18:34.000Z"
-  },
-  {
-   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-   "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-05T09:00:00.000Z"
   },
   {
    "title": "Nikon Z70 sample photos",
@@ -2099,15 +2261,6 @@
    "date": "2026-12-04T19:50:37.000Z"
   },
   {
-   "title": "Expanding AI access for California’s public servants",
-   "link": "https://openai.com/index/expanding-ai-access-california-government",
-   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-04T16:00:00.000Z"
-  },
-  {
    "title": "Canon’s Next Full-Frame Camera Won’t be an EOS R8 V",
    "link": "https://www.canonrumors.com/canons-next-full-frame-camera-wont-be-an-eos-r8-v/",
    "summary": "This week we reported that Canon will be releasing a new full-frame camera in the very early part of 2027. We weren't told exactly what the camera is, but it will be on the “affordable” side of things. We now know a few ",
@@ -2133,15 +2286,6 @@
    "source": "Nikon Rumors",
    "category": "photo",
    "date": "2026-12-04T13:48:31.000Z"
-  },
-  {
-   "title": "AI Kids Toys Are Close to Extinction This Christmas",
-   "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-   "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
-   "source": "WIRED",
-   "category": "ai",
-   "date": "2026-12-04T11:00:00.000Z"
   },
   {
    "title": "Nikon ZR Joins KOMODO and V-RAPTOR in the RED Control App",
@@ -2171,15 +2315,6 @@
    "date": "2026-12-03T21:38:30.000Z"
   },
   {
-   "title": "SmallRig released new accessories designed for the Nikon Z70 camera",
-   "link": "https://nikonrumors.com/2026/12/03/smallrig-released-new-accessories-designed-for-the-nikon-z70-camera.aspx/",
-   "summary": "SmallRig released new accessories designed for the Nikon Z70 camera. You can order them directly from the official SmallRig website – they ship worldwide (coming soon to B&H Photo). Here are the details: SmallRig Cage fo",
-   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/SmallRig-accessories-for-Nikon-Z70-camera-12-550x239.jpg",
-   "source": "Nikon Rumors",
-   "category": "photo",
-   "date": "2026-12-03T21:10:39.000Z"
-  },
-  {
    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
    "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
    "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
@@ -2205,15 +2340,6 @@
    "source": "Google AI",
    "category": "ai",
    "date": "2026-12-03T17:00:00.000Z"
-  },
-  {
-   "title": "Updated pre-order list for the new Nikon Z70 camera and WR-R12 wireless remote controller",
-   "link": "https://nikonrumors.com/2026/12/03/updated-pre-order-list-for-the-new-nikon-z70-camera-and-wr-r12-wireless-remote-controller.aspx/",
-   "summary": "Here is an updated pre-order list for the new Nikon Z70 camera and WR-R12 wireless remote controller (shipping starts mid-December 2026 for both): Nikon Z70 US: B&H Photo | Paul’s Photo | Service Photo DE: Foto Erhardt U",
-   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/Nikon-Z70-camera-3-550x309.jpeg",
-   "source": "Nikon Rumors",
-   "category": "photo",
-   "date": "2026-12-03T16:04:06.000Z"
   },
   {
    "title": "Rethinking governance for AI at scale",
@@ -2261,15 +2387,6 @@
    "date": "2026-12-03T11:00:00.000Z"
   },
   {
-   "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-   "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-   "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg",
-   "source": "Ars Technica",
-   "category": "ai",
-   "date": "2026-12-02T19:21:36.000Z"
-  },
-  {
    "title": "Instagram cracks down on undisclosed realistic AI-generated content",
    "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
    "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
@@ -2295,15 +2412,6 @@
    "source": "Y.M.Cinema",
    "category": "video",
    "date": "2026-12-02T13:06:17.000Z"
-  },
-  {
-   "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-   "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
-   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
-   "source": "Ars Technica",
-   "category": "ai",
-   "date": "2026-12-01T19:17:08.000Z"
   },
   {
    "title": "Threads will let you suggest and vote for new communities",
@@ -2432,33 +2540,6 @@
    "date": "2026-11-30T11:16:09.000Z"
   },
   {
-   "title": "One of Best Nikon lenses is on Amazon’s Cyber Monday",
-   "link": "https://ymcinema.com/2026/11/30/one-of-best-nikon-lenses-is-on-amazon-cyber-monday/",
-   "summary": "Nikon’s most versatile full-frame superzoom lens is now available for less than $1,000 on Amazon for Cyber Monday. The NIKKOR Z 28–400mm f/4–8 VR is priced at $996.95, marked by Amazon as its lowest price in the past 365",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/11/Nikon-Cyber-Monday-Full-Frame-28%E2%80%93400mm-Superzoom-Lens-Drops-Below-1000.002.webp",
-   "source": "Y.M.Cinema",
-   "category": "video",
-   "date": "2026-11-30T09:53:16.000Z"
-  },
-  {
-   "title": "Canon Cyber Monday: Full-Frame 8K Cinema Camera Kits Start at $3,949",
-   "link": "https://ymcinema.com/2026/11/29/canon-cyber-monday-full-frame-8k-cinema-camera-kits-start-at-3949/",
-   "summary": "Canon’s EOS R5 C is among the more interesting Cinema EOS offerings on Amazon during this year’s Cyber Monday shopping event. While we previously reported on the camera’s body-only price of $2,699, filmmakers looking for",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/11/Canon-Cyber-Monday-Full-Frame-8K-Cinema-Camera-Kits-Start-at-3949.003.webp",
-   "source": "Y.M.Cinema",
-   "category": "video",
-   "date": "2026-11-29T09:17:38.000Z"
-  },
-  {
-   "title": "Canon’s APS-C Lineup is Getting a Shake Up",
-   "link": "https://www.canonrumors.com/canons-aps-c-lineup-is-getting-a-shake-up/",
-   "summary": "We all know that Canon will be addressing their APS-C lineup throughout 2027, with at least one new camera coming in Q1 of 2027. The Shuffle We're told that Canon is going to change the segments for the next EOS R10 and ",
-   "image": "https://www.canonrumors.com/wp-content/uploads/2026/10/pb-canon-eos-r10-1200.jpg",
-   "source": "Canon Rumors",
-   "category": "photo",
-   "date": "2026-11-26T17:08:09.000Z"
-  },
-  {
    "title": "Instagram Trial Reels: How They Work + What I Learned Testing Them",
    "link": "https://buffer.com/resources/instagram-trial-reels/",
    "summary": "Instagram trial reels show your reel to non-followers first. Here's how they work in 2026, how to post and schedule them, and what my tests showed.",
@@ -2565,15 +2646,6 @@
    "source": "The Verge",
    "category": "instagram",
    "date": "2026-11-18T14:59:05.000Z"
-  },
-  {
-   "title": "11 Trending Songs on TikTok in November 2026 (+ How to Use Them)",
-   "link": "https://buffer.com/resources/trending-songs-tiktok/",
-   "summary": "An up-to-date list of the most viral songs and sounds on TikTok in November 2026 — and how to use them to boost your content.",
-   "image": "https://storage.ghost.io/c/6d/21/6d217297-aa70-41fe-b68d-e29e411dd3ed/content/images/2025/11/TrendingSounds-Tiktok-1.png",
-   "source": "Buffer",
-   "category": "tiktok",
-   "date": "2026-11-18T09:00:00.000Z"
   },
   {
    "title": "How to build a TikTok Shop holiday strategy that converts",
