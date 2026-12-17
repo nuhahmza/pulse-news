@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-16T23:22:16.445Z",
+ "updated": "2026-12-17T03:26:55.159Z",
  "items": [
+  {
+   "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
+   "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
+   "summary": "It's designed to be mounted to a laptop or phone, no tape required.",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/m-pi-samsung-p7-wanderer-on-laptop-16x9-Lead-1-e1797472540957.jpg",
+   "source": "DPReview",
+   "category": "photo",
+   "date": "2026-12-17T01:55:58.000Z"
+  },
+  {
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-17T01:09:22.000Z"
+  },
+  {
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-17T00:21:58.000Z"
+  },
+  {
+   "title": "The Filmmaking Choices That Have Kept 'Lawrence of Arabia' Timeless for 64 Years",
+   "link": "https://nofilmschool.com/lawrence-of-arabia-filmmaking-choices",
+   "summary": "Lawrence of Arabia has been sitting in my Letterboxd top four for a solid year now. I love Lawrence of Arabia maybe an unreasonable amount. It's a movie I can throw on. Yes, despite its runtime and despite its serious th",
+   "image": "https://nofilmschool.com/media-library/three-men-in-traditional-robes-sit-among-armed-riders-beneath-a-purple-flag.jpg?id=34063351&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-17T00:00:02.000Z"
+  },
+  {
+   "title": "5 Christmas-Themed Screenwriting Lessons From Shane Black Movies",
+   "link": "https://nofilmschool.com/screenwriting-lessons-from-shane-black",
+   "summary": "When adults asked me, \"Who do you want to be when you grow up?\" I had no idea what to say as a kid. There were too many options, and I mostly wanted to be rich and famous. But once I got into film school and started watc",
+   "image": "https://nofilmschool.com/media-library/screenwriting-lessons-from-shane-black.jpg?id=68942455&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-16T23:22:19.000Z"
+  },
   {
    "title": "Full list of discounted Nikkor Z lenses in the US: some lenses are now up to 40% off",
    "link": "https://nikonrumors.com/2026/12/16/full-list-of-discounted-nikkor-z-lenses-in-the-us-some-lenses-are-now-up-to-40-off.aspx/",
@@ -36,6 +81,15 @@
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-16T22:20:22.000Z"
+  },
+  {
+   "title": "Bonnie Parker Said She Didn't Smoke Cigars, but Film the Barrow Gang Left in Joplin Made Her Famous for One",
+   "link": "https://fstoppers.com/historical/bonnie-parker-said-she-didnt-smoke-cigars-film-barrow-gang-left-joplin-made-her-905357?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Bonnie Parker stands with one foot on the bumper of a 1932 Ford V-8, a revolver in her hand and a cigar clamped in her teeth, beside a Texas license plate that reads 587-956. The Metropolitan Museum of Art, which acquire",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/bonnie-parker-cigar-photo-joplin-lead.jpg.webp?itok=AOcS7NEL",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-16T22:03:01.000Z"
   },
   {
    "title": "Google launches Titanium, its first dedicated frontier cyber model",
@@ -76,7 +130,7 @@
   {
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692",
    "source": "TechCrunch",
    "category": "ai",
@@ -686,20 +740,20 @@
    "date": "2026-12-16T13:05:10.000Z"
   },
   {
-   "title": "Making data security an advantage in the AI era",
-   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-16T13:00:00.000Z"
-  },
-  {
    "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
    "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how goo",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04473_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "source": "The Verge",
+   "category": "ai",
+   "date": "2026-12-16T13:00:00.000Z"
+  },
+  {
+   "title": "Making data security an advantage in the AI era",
+   "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+   "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming p",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/MITTR-Capital-One-Software-social-card-1-v2.png?resize=1200,600",
+   "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-16T13:00:00.000Z"
   },
@@ -764,15 +818,6 @@
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-SHOPPING.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "source": "The Verge",
    "category": "ai",
-   "date": "2026-12-16T12:00:00.000Z"
-  },
-  {
-   "title": "NANLUX BE Mount Projection Attachment 25°-50°",
-   "link": "https://www.newsshooter.com/2026/12/16/nanlux-be-mount-projection-attachment-25-50/",
-   "summary": "NANLUX has announced a new NANLITE BE Mount Projection Attachment 25°-50°. It was specifically designed for the NANLUX Evoke 600C, and it is also compatible with Bowens Mount fixtures rated at 800W or below. It is not co",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_6da54783.jpg",
-   "source": "Newsshooter",
-   "category": "video",
    "date": "2026-12-16T12:00:00.000Z"
   },
   {
@@ -1109,15 +1154,6 @@
    "date": "2026-12-15T21:45:14.000Z"
   },
   {
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "image": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-15T21:34:10.000Z"
-  },
-  {
    "title": "How Composer Dylann Miller Used Horror Techniques to Score the Myanmar Documentary 'White Tiger Column'",
    "link": "https://nofilmschool.com/composer-dylann-miller",
    "summary": "If scoring a documentary about young people taking up arms against a military coup sounds intense...that's because it very much is. So how do you find the drama without feeling exploitative or taking away from the real h",
@@ -1161,15 +1197,6 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-15T21:00:03.000Z"
-  },
-  {
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "image": "https://techcrunch.com/wp-content/uploads/2020/02/virus-sign.jpg?resize=1200,889",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-15T20:49:47.000Z"
   },
   {
    "title": "This Nikon NIKKOR Z 28-400mm f/4-8 VR Lens Gets a Hefty Holiday Savings Price Drop",
@@ -1352,15 +1379,6 @@
    "date": "2026-12-15T17:03:01.000Z"
   },
   {
-   "title": "Lomography is Bringing Its Original Petzval Look to PL-Mount With This New Bokeh Control Cine Lens",
-   "link": "https://nofilmschool.com/joseph-petzval-35-t-1-7-bokeh-control-cine-lens",
-   "summary": "Designed to bring the look of analog 35mm cine cameras to your professional PL-mount cinema cameras, Lomography has revealed a new Joseph Petzval 35 T/1.7 Bokeh Control Cine Lens on the way, which could mark a new era fo",
-   "image": "https://nofilmschool.com/media-library/black-and-silver-cinema-camera-lens-with-toothed-focus-and-aperture-rings-shown-against-white.jpg?id=68934571&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-15T17:00:05.000Z"
-  },
-  {
    "title": "Blackmagic Design DaVinci Resolve Studio 21.2.2 released with Nikon camera control support",
    "link": "https://nikonrumors.com/2026/12/15/blackmagic-design-davinci-resolve-studio-21-2-2-released-with-nikon-camera-control-support.aspx/",
    "summary": "Blackmagic Design has released DaVinci Resolve version 21.2.2, and the headline feature for Nikon shooters is the addition of camera control (tethering) support for 16 Nikon Z mirrorless cameras. When DaVinci Resolve 21 ",
@@ -1368,15 +1386,6 @@
    "source": "Nikon Rumors",
    "category": "photo",
    "date": "2026-12-15T16:52:03.000Z"
-  },
-  {
-   "title": "Here’s Everything Set to Come With the Fujifilm GFX ETERNA 55’s New “Plus” Kit",
-   "link": "https://nofilmschool.com/fujifilm-gfx-eterna-55-plus-filmmaking-camera-kit",
-   "summary": "For those still intrigued by the Fujifilm GFX ETERNA 55 and its large-format cinema camera capabilities, the camera is about to get a new package option that could be the best deal for filmmakers or video crews looking t",
-   "image": "https://nofilmschool.com/media-library/a-man-in-a-black-shirt-operates-a-professional-video-camera-against-a-gray-wall.jpg?id=68934522&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-15T16:30:02.000Z"
   },
   {
    "title": "Do Viewers See Your Photo or Just the Thing in It?",
@@ -1739,15 +1748,6 @@
    "date": "2026-12-14T23:06:17.000Z"
   },
   {
-   "title": "A Photograph of Three Children Identified an Unknown Gettysburg Soldier When His Widow Recognized a Copy",
-   "link": "https://fstoppers.com/historical/photograph-three-children-identified-unknown-gettysburg-soldier-when-his-widow-905352?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Two boys and a girl sit in a row on a small albumen print that Philadelphia studios copied by the hundreds in the fall of 1863. The older boy wears a checked jacket, the younger one sits on a chair in the middle, and the",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/humiston-children-of-the-battlefield-lead.jpg.webp?itok=6TBvZz5P",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-14T22:03:01.000Z"
-  },
-  {
    "title": "Jason Momoa collects Leicas. Now he’s advising a marketplace for used cameras",
    "link": "https://www.dpreview.com/news/jason-momoa-and-other-celebrities-launch-paetina-a-used-camera-and-lens-marketpl/",
    "summary": "Paetina puts a verified name on every listing and tracks each item's past owners, but it leaves inspecting the gear to the sellers.",
@@ -1955,6 +1955,15 @@
    "date": "2026-12-14T08:16:35.000Z"
   },
   {
+   "title": "Save $300 USD on the SmallRig x Potato Jet TRIBEX Carbon II Tripod with Fluid Head",
+   "link": "https://www.newsshooter.com/2026/12/14/save-300-usd-on-the-smallrig-x-potato-jet-tribex-carbon-ii-tripod-with-fluid-head-2/",
+   "summary": "You can save $300 USD on the SmallRig x Potato Jet TRIBEX Carbon II Tripod with Fluid Head and purchase it for $499.99 USD. Key features The SmallRig x Potato Jet TRIBEX Carbon II Tripod with Fluid Head features hydrauli",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/SmallRig-Tripod.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-14T08:10:21.000Z"
+  },
+  {
    "title": "Weekly Nikon news flash #916",
    "link": "https://nikonrumors.com/2026/12/13/weekly-nikon-news-flash-916.aspx/",
    "summary": "→ I updated the list of all third-party lenses for Nikon Z-mount. → SPINN DESIGN launched a new SWIFT-LOCK GO camera carry system on Kickstarter (see their previous crowdfunding projects here and here). Additional inform",
@@ -1971,15 +1980,6 @@
    "source": "Nikon Rumors",
    "category": "photo",
    "date": "2026-12-14T01:39:27.000Z"
-  },
-  {
-   "title": "Abby’s Gear of the Year: The OM System PEN made me rethink what I need from a camera",
-   "link": "https://www.dpreview.com/opinion/abby-gear-of-the-year-the-om-system-pen/",
-   "summary": "After years of shooting full-frame and medium format, I found myself itching for something smaller.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/GN-abby-gear-of-the-year-om-system-pen.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-13T14:00:00.000Z"
   },
   {
    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
@@ -2466,6 +2466,15 @@
    "source": "The Verge",
    "category": "instagram",
    "date": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "title": "Threads will let you suggest and vote for new communities",
+   "link": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
+   "summary": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Hero--GTM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+   "source": "The Verge",
+   "category": "instagram",
+   "date": "2026-12-01T16:10:38.000Z"
   },
   {
    "title": "Threads now lets users propose and vote on new communities, adds recommendations",
