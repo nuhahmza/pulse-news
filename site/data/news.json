@@ -1,10 +1,37 @@
 {
- "updated": "2026-12-19T17:48:43.200Z",
+ "updated": "2026-12-19T21:03:03.476Z",
  "items": [
+  {
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-19T20:43:28.000Z"
+  },
+  {
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-19T20:05:57.000Z"
+  },
+  {
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "link": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+   "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants a",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-19T18:46:58.000Z"
+  },
   {
    "title": "PetaPixel Retests Fujifilm X-T6 Autofocus: Boost vs Normal… and The One Setting They Might Still Have Missed for Ultimate Autofocus",
    "link": "https://www.fujirumors.com/petapixel-retests-fujifilm-x-t6-autofocus-boost-vs-normal-and-the-one-setting-they-might-still-have-missed-for-ultimate-autofocus/",
-   "summary": "To Boost or Not to Boost? Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera Here on FujiRumors…",
+   "summary": "To Boost or Not to Boost? Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black body / kit – silver body/ kit) / Adorama/ BestBuy / Nuzira / Focuscamera At launch of…",
    "image": "https://i.ytimg.com/vi/RydX8MSJUBU/hqdefault.jpg",
    "source": "Fuji Rumors",
    "category": "photo",
@@ -527,7 +554,7 @@
    "title": "If You Haven’t Tried Ilford HP5 Plus, You Should: It’s as Simple as That",
    "link": "https://petapixel.com/2026/12/18/if-you-havent-tried-ilford-hp5-plus-you-should-its-as-simple-as-that/",
    "summary": "We get asked a lot by curious photographers for our opinion on which black-and-white film they should try. Invariably, we ask, \"Have you shot Ilford HP5 Plus?\" If their answer is \"no,\" then we hand them a box of this fil",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/If-You-Havent-Tried-Ilford-HP5-Plus-You-Should-Its-as-Simple-as-That.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T19:42:20.000Z"
@@ -560,19 +587,10 @@
    "date": "2026-12-18T19:17:18.000Z"
   },
   {
-   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
-   "link": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
-   "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-18T19:14:55.000Z"
-  },
-  {
    "title": "25 Last-Minute Photography Gifts for Every Budget",
    "link": "https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/",
    "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the photographer who has been especially good this yea",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-18-2026-PetaPixel-Cover.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T19:00:59.000Z"
@@ -653,7 +671,7 @@
    "title": "How Photographer Steven Madow Captured a Year of Rocket Launches in One Photo",
    "link": "https://petapixel.com/2026/12/18/how-photographer-steven-madow-captured-a-year-of-rocket-launches-in-one-photo/",
    "summary": "Steven Madow is an accomplished and talented rocket launch and astrophotographer. He is also now the first to capture a year of nighttime rocket launches in a single composite photo. [ Read More ]",
-   "image": "https://petapixel.com/assets/uploads/2026/12/madow-launchpad-wrapped-featured-image.jpg",
+   "image": "",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T17:00:16.000Z"
@@ -689,7 +707,7 @@
    "title": "Hubble Captures Supernova Lighting Up Distant Spiral Galaxy",
    "link": "https://petapixel.com/2026/12/18/hubble-captures-supernova-lighting-up-distant-spiral-galaxy/",
    "summary": "The Hubble Space Telescope has captured a remarkable image showing a supernova lighting up a distant spiral galaxy known as ESO 480-G11. [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Exploding-Star-Hubble.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T16:34:16.000Z"
@@ -1255,7 +1273,7 @@
   {
    "title": "EU Commission levies $2B fine against TikTok",
    "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
-   "summary": "The penalty addressed what the Commission called a breach of the Digital Services Act and a failure to address &ldquo;serious risks to the well-being&rdquo; of TikTok users.",
+   "summary": "The penalty addresses what the Commission calls a breach of the Digital Services Act and a failure to address &ldquo;serious risks to the well-being&rdquo; of TikTok users.",
    "image": "https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp",
    "source": "Social Media Today",
    "category": "tiktok",
@@ -1264,7 +1282,7 @@
   {
    "title": "TikTok adds holiday personalization features",
    "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
-   "summary": "The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.",
+   "summary": "Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.",
    "image": "https://imgproxy.divecdn.com/ej5pmeLto2iWERdhUtY-GyPgfm1wH45fDDP3hjBFUoU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfYXV0b2N1dC5wbmc=.webp",
    "source": "Social Media Today",
    "category": "tiktok",
@@ -1476,24 +1494,6 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-17T18:09:35.000Z"
-  },
-  {
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-17T18:00:31.000Z"
-  },
-  {
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "summary": "Claude can also now live translate a conversation with another person.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude_Voice_Work.jpeg?resize=1200,675",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-17T18:00:08.000Z"
   },
   {
    "title": "Hasselblad’s New Flagship E-Series Lens Offers Fast Focusing and Large Aperture Support",
