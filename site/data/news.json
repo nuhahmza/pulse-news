@@ -1,6 +1,87 @@
 {
- "updated": "2026-12-20T04:44:38.600Z",
+ "updated": "2026-12-20T10:40:17.705Z",
  "items": [
+  {
+   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+   "link": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+   "summary": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developi",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-20T10:35:53.000Z"
+  },
+  {
+   "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+   "image": "https://media.wired.com/photos/6b25bc7dea3a6017c8ff353d/master/pass/Gear_I%20Let%20OpenAI%E2%80%99s%20Skydive%20Loose%20on%20My%20iPhone%E2%80%94and%20I%20Could%20Barely%20Keep%20Up_v2.jpg",
+   "source": "WIRED",
+   "category": "ai",
+   "date": "2026-12-20T10:30:00.000Z"
+  },
+  {
+   "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+   "link": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+   "summary": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in m",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-20T10:00:20.000Z"
+  },
+  {
+   "title": "Nikon Patents a Four-Layer Image Sensor for Multiple Frame Rates Simultaneously",
+   "link": "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates/",
+   "summary": "Nikon’s recently published patent application, titled Imaging Element and Imaging Device, describes a four-layer stacked image sensor that can operate different groups of pixels at multiple frame rates simultaneously. Th",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-Patents-a-Four-Layer-Image-Sensor-for-Multiple-Frame-Rates-Simultaneously.006.webp",
+   "source": "Y.M.Cinema",
+   "category": "video",
+   "date": "2026-12-20T09:29:10.000Z"
+  },
+  {
+   "title": "Hacking is getting ridiculous: a Sony a6500 can now run Game Boy Color games—with sound",
+   "link": "https://www.sonyalpharumors.com/hacking-is-getting-ridiculous-a-sony-a6500-can-now-run-game-boy-color-games-with-sound/",
+   "summary": "Now this is both interesting and completely pointless :) Gottenvuran’s CamEmu turns the Sony a6500 into a handheld Game Boy Color. Hold the camera upright and use the control wheel to move. The Fn and AEL buttons handle ",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/screen-1.png",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-20T08:14:47.000Z"
+  },
+  {
+   "title": "EMUL8 V4 film emulation plugin for DaVinci Resolve & Final Cut Pro",
+   "link": "https://www.newsshooter.com/2026/12/19/emul8-v4-film-emulation-plugin-for-davinci-resolve-final-cut-pro/",
+   "summary": "CINEM8’s EMUL8 V4 is a film emulation plugin for DaVinci Resolve and Final Cut Pro. The latest version has been rebuilt from the ground up as native OFX plugins (replacing earlier DCTL/PowerGrade setups) to deliver faste",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/EMUL8.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-20T05:52:55.000Z"
+  },
+  {
+   "title": "A Little Something for Your Christmas Stocking",
+   "link": "https://fstoppers.com/apps/little-something-your-christmas-stocking-906076?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Some years ago, I found a cute, inexpensive Mac utility called lo-rain that put some raindrops over your desktop. It was clever, didn’t bog down my Mac, and added a little fun to my hours stuck at my screen. The develope",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/hero-2.jpg.webp?itok=qVpLfPen",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-20T04:33:02.000Z"
+  },
+  {
+   "title": "The FCC Told a Federal Court It Intends to Act on DJI's Ban Challenge Before the End of February",
+   "link": "https://fstoppers.com/legal/fcc-told-federal-court-it-intends-act-djis-ban-challenge-end-february-906082?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "The Federal Communications Commission told the Ninth Circuit Court of Appeals on Dec. 17 that it \"intends to act before the end of February\" on DJI's challenge to its place on the FCC's Covered List, which keeps new DJI ",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/dji-mini-4-pro-lead.jpg.webp?itok=93_WcaGE",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-20T04:03:01.000Z"
+  },
+  {
+   "title": "Wildlife Cameras Caught a Coyote Making the First Recorded Trip Across the New Bridge Over LA's 101 Freeway",
+   "link": "https://fstoppers.com/nature/wildlife-cameras-caught-coyote-making-first-recorded-trip-across-new-bridge-over-906081?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "A coyote has made the first documented end-to-end trip over the Wallis Annenberg Wildlife Crossing, the planted overpass that carries animals over the 101 Freeway and Agoura Road in Agoura Hills, California. Remote camer",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/coyote-crossing-oct28-lead.jpg.webp?itok=ebqsa0zs",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-20T04:03:01.000Z"
+  },
   {
    "title": "GripFilm 16mm (5/8″) Super Mini Gobo Clamp",
    "link": "https://www.newsshooter.com/2026/12/19/gripfilm-16mm-5-8-super-mini-gobo-clamp/",
@@ -245,15 +326,6 @@
    "date": "2026-12-19T14:00:00.000Z"
   },
   {
-   "title": "Abby’s 2026 Photo of the Year: The shot that showed me what I want to make",
-   "link": "https://www.dpreview.com/opinion/abbys-photo-of-the-year-the-shot-that-showed-me-what-i-want-to-make/",
-   "summary": "A quiet, unremarkable scene in my neighborhood captured what I've been trying to say about my work all year.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/GN-abby-photo-of-the-year-2026-lead-16x9-Lead-1.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-19T14:00:00.000Z"
-  },
-  {
    "title": "The Three-Year Journey to Digitize a 19th-Century Astrophotography Glass Plate Collection",
    "link": "https://petapixel.com/2026/12/19/a-three-year-journey-to-digitize-a-19th-century-astrophotography-glass-plate-collection/",
    "summary": "Anaelle Nadia Roc, a second-year PhD student in the department of astronomy at Columbia University in New York City, has spent the past three years helping to digitize the astrophotography collection of Lewis Morris Ruth",
@@ -278,15 +350,6 @@
    "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
    "source": "WIRED",
    "category": "ai",
-   "date": "2026-12-19T13:00:00.000Z"
-  },
-  {
-   "title": "Revisiting the Ricoh GR IIIx made me even more excited for the GR IVx",
-   "link": "https://www.dpreview.com/opinion/revisiting-the-ricoh-gr-iiix-made-me-even-more-excited-for-the-gr-ivx/",
-   "summary": "It turns out that you miss even little improvements when they're gone.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/gi_ricoh_gr_iiix_in_hand.jpeg",
-   "source": "DPReview",
-   "category": "photo",
    "date": "2026-12-19T13:00:00.000Z"
   },
   {
@@ -380,24 +443,6 @@
    "date": "2026-12-19T10:03:01.000Z"
   },
   {
-   "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
-   "link": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
-   "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion param",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/meta_muse_glimmer.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-19T10:00:53.000Z"
-  },
-  {
-   "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
-   "link": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
-   "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this ",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-19T08:50:32.000Z"
-  },
-  {
    "title": "Sony Plans 4K 240p X-OCN for the FX5 in August 2027 or Later",
    "link": "https://www.provideocoalition.com/sony-fx5-stock-availability/",
    "summary": "Sony plans to add 4K recording at 240p in X-OCN to the FX5 in a firmware update scheduled for August 2027 or later. The FX5 was reported in stock, but availability was uneven: some retailers showed the camera as temporar",
@@ -423,24 +468,6 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-19T01:57:30.000Z"
-  },
-  {
-   "title": "ACR gets film processing tools, better reflection removal, improved masks and more",
-   "link": "https://www.dpreview.com/news/acr-gets-film-processing-tools-better-reflection-removal-improved-masks-and-more/",
-   "summary": "Adobe has quietly put out what looks like a big update to Camera Raw",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/08/m_gi_adobe_photoshop_wordmark.jpeg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-19T01:10:22.000Z"
-  },
-  {
-   "title": "Peak Design wants your opinions on dual camera straps",
-   "link": "https://www.dpreview.com/news/peak-design-wants-your-opinions-on-dual-camera-straps/",
-   "summary": "The company is gathering \"hot takes\" from people who use two cameras at once.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/m_gi_peak_design_logo_black.jpeg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-19T00:07:28.000Z"
   },
   {
    "title": "Knuckle Puck Ergonomic Camera Handle",
@@ -659,15 +686,6 @@
    "date": "2026-12-18T19:42:20.000Z"
   },
   {
-   "title": "Polaroid to start building the Polaroid Go in its own Polish factory in January 2027",
-   "link": "https://www.dpreview.com/news/polaroid-opens-its-first-camera-factory-and-its-in-poland/",
-   "summary": "The Bydgoszcz plant will be small, but Polaroid says it will test new ways of building cameras and share what it learns with its contract factories.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/M-GNPolaroid-GoGen3-Comms-Lifestyle-16x9-05-0c0e8a-16x9-Lead-1.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-18T19:41:40.000Z"
-  },
-  {
    "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
    "link": "https://www.zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay/",
    "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
@@ -689,7 +707,7 @@
    "title": "25 Last-Minute Photography Gifts for Every Budget",
    "link": "https://petapixel.com/2026/12/18/25-last-minute-photography-gifts-for-every-budget/",
    "summary": "Still shopping for a photographer? B&H has a wide range of photography gifts on sale — from useful accessories under $100 to cameras, lenses, and bigger upgrades for the photographer who has been especially good this yea",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-18-2026-PetaPixel-Cover.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T19:00:59.000Z"
@@ -743,19 +761,10 @@
    "title": "Faster and Lighter: The Engineering Inside Hasselblad’s XCD 1,7/65E",
    "link": "https://petapixel.com/2026/12/18/faster-and-lighter-the-engineering-inside-hasselblads-xcd-17-65e/",
    "summary": "Packing for a hike to a favorite sunset spot usually requires some tough decisions that lead to the fastest, but heaviest, lenses being left behind. When the golden hour arrives, so does a frantic hour or two of walking ",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Hasselblad-XCD-65E-Cover3.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T17:27:20.000Z"
-  },
-  {
-   "title": "The 5 Mistakes I See at Every Night Photography Workshop",
-   "link": "https://fstoppers.com/astrophotography/5-mistakes-i-see-every-night-photography-workshop-905758?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "During our night photography workshops, we see people make these same mistakes repeatedly. And to be clear, this doesn't necessarily mean that they are bad photographers. We all make mistakes. But they may be making mist",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/0298_kenlee_joshuatree_180421_2306_keys_ranch_workshop_group_fstoppers_header.jpg.webp?itok=lZpKXeSd",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-18T17:03:01.000Z"
   },
   {
    "title": "Anthropic wants to solve biology. It needs scientists’ help.",
@@ -770,7 +779,7 @@
    "title": "How Photographer Steven Madow Captured a Year of Rocket Launches in One Photo",
    "link": "https://petapixel.com/2026/12/18/how-photographer-steven-madow-captured-a-year-of-rocket-launches-in-one-photo/",
    "summary": "Steven Madow is an accomplished and talented rocket launch and astrophotographer. He is also now the first to capture a year of nighttime rocket launches in a single composite photo. [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/madow-launchpad-wrapped-featured-image.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-18T17:00:16.000Z"
@@ -837,24 +846,6 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-18T16:30:02.000Z"
-  },
-  {
-   "title": "Saint Laurent and Polaroid quietly released a $1000 Polaroid SX-70",
-   "link": "https://www.dpreview.com/news/saint-laurent-wraps-a-polaroid-sx-70-in-suede-for-a-luxury-collaboration/",
-   "summary": "The French fashion house has released two suede versions of the iconic folding instant camera, in beige and khaki.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/A006OFYCLBD1040-B-16x9-Lead-2.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-18T16:03:54.000Z"
-  },
-  {
-   "title": "Why Photography Might Be the Best Hobby for an ADHD Brain",
-   "link": "https://fstoppers.com/education/why-photography-might-be-best-hobby-adhd-brain-906027?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Photography rewards patience, organization, and restraint at the checkout page, which are the areas where ADHD can make life harder. It also offers constant novelty, quick rewards, and a reason to leave the house, which ",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_59.jpg.webp?itok=CyfRM75c",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-18T16:03:01.000Z"
   },
   {
    "title": "Those Canon Firmware Updates Are Here for These Popular Cinema EOS Cameras",
@@ -938,15 +929,6 @@
    "date": "2026-12-18T14:28:11.000Z"
   },
   {
-   "title": "Camp Snap 110D review: A retro-styled point-and-shoot that’s all about the experience",
-   "link": "https://www.dpreview.com/reviews/camp-snap-110d-review-a-retro-styled-point-and-shoot-thats-all-about-the-experience/",
-   "summary": "This $75 screen-free digital camera isn't about image quality, but it brought some fun back to my photography.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/SI-camp-snap-110d-DSCF0099-16x9-Lead-1-e1797539583922.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-18T14:23:26.000Z"
-  },
-  {
    "title": "From Course to Daily Practice: Philip Bloom’s Filmmaking Masterclass App Launches",
    "link": "https://www.cined.com/from-course-to-daily-practice-philip-blooms-filmmaking-masterclass-app-launches/",
    "summary": "Philip Bloom’s MZed course “Filmmaking for Photographers” is now an app. Philip Bloom’s Filmmaking Masterclass cuts the course into 54 short lessons and puts them into a personal daily plan, with shooting exercises and a",
@@ -972,15 +954,6 @@
    "source": "Canon Rumors",
    "category": "photo",
    "date": "2026-12-18T14:08:46.000Z"
-  },
-  {
-   "title": "Photoshop's Remove Tool Can Get Your Real Photos Labeled as AI",
-   "link": "https://fstoppers.com/education/photoshops-remove-tool-can-get-your-real-photos-labeled-ai-906024?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Photoshop's Remove tool can quietly tag a photo as AI-edited, and Instagram and Facebook will then label anything built from that file as AI content. If you clean up stray cords, clutter, or a client's leftover decor bef",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_56.jpg.webp?itok=Wi2a8i4g",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-18T14:03:02.000Z"
   },
   {
    "title": "Denoise, Deblur, and Upscale Footage to 4K with Aiarty (Christmas Deal)",
@@ -1044,15 +1017,6 @@
    "source": "Sony Alpha Rumors",
    "category": "photo",
    "date": "2026-12-18T12:43:33.000Z"
-  },
-  {
-   "title": "It’s happening…MAJOR Sony rumors coming today!!!!",
-   "link": "https://www.sonyalpharumors.com/its-happening-major-sony-rumors-coming-today/",
-   "summary": "STAY tuned! Breaking MAJOR Sony rumors coming today! And yes it’s this kind of camera…so not a minor thing ;) – If you have more info about the next announcements drop me a message using this contact form or contact me a",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Sony-Alpha-BIG-camera.png",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-18T12:05:04.000Z"
   },
   {
    "title": "Amazon’s Most Popular Mirrorless Cameras Right Now",
@@ -1217,15 +1181,6 @@
    "date": "2026-12-18T05:00:13.000Z"
   },
   {
-   "title": "B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production",
-   "link": "https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production/",
-   "summary": "I found this interesting B&H podcast that features Steve Giralt, a New York City-based commercial director, director of photography (DP), and self-described visual engineer who is best known for blending high-speed cinem",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_8bffe440.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-18T04:56:19.000Z"
-  },
-  {
    "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
    "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher e",
@@ -1300,7 +1255,7 @@
   {
    "title": "EU Commission levies $2B fine against TikTok",
    "link": "https://www.socialmediatoday.com/news/eu-commission-levies-2b-fine-against-tiktok/886269/",
-   "summary": "The penalty addresses what the Commission calls a breach of the Digital Services Act and a failure to address &ldquo;serious risks to the well-being&rdquo; of TikTok users.",
+   "summary": "The penalty addressed what the Commission called a breach of the Digital Services Act and a failure to address &ldquo;serious risks to the well-being&rdquo; of TikTok users.",
    "image": "https://imgproxy.divecdn.com/vdoj2T5T_GEqWt0A18ttegnUTJm6dPOremACbAN4BQY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNzU0MDk3NjdfVjRobkFpMC5qcGc=.webp",
    "source": "Social Media Today",
    "category": "tiktok",
@@ -1309,7 +1264,7 @@
   {
    "title": "TikTok adds holiday personalization features",
    "link": "https://www.socialmediatoday.com/news/tiktok-adds-holiday-personalization-features/886268/",
-   "summary": "Users can customize their year-end recaps and choose festive wallpaper and chat bubble options for DMs.",
+   "summary": "The platform is allowing users to customize their year-end recaps and is offering festive wallpaper and chat bubble options for DMs.",
    "image": "https://imgproxy.divecdn.com/ej5pmeLto2iWERdhUtY-GyPgfm1wH45fDDP3hjBFUoU/g:ce/rs:fit:770:435/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS90aWt0b2tfYXV0b2N1dC5wbmc=.webp",
    "source": "Social Media Today",
    "category": "tiktok",
@@ -1550,15 +1505,6 @@
    "date": "2026-12-17T17:30:04.000Z"
   },
   {
-   "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-   "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-   "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-   "image": "https://media.wired.com/photos/6b232912d60349f58b10bea0/master/pass/science_anthropic_ai_biology.jpg",
-   "source": "WIRED",
-   "category": "ai",
-   "date": "2026-12-17T17:00:00.000Z"
-  },
-  {
    "title": "Global post-election report",
    "link": "https://openai.com/index/global-post-election-report",
    "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
@@ -1593,15 +1539,6 @@
    "source": "Fuji Rumors",
    "category": "photo",
    "date": "2026-12-17T16:59:12.000Z"
-  },
-  {
-   "title": "Mathew’s Gear of the Year: A convenient iPhone 17 Pro Max",
-   "link": "https://www.dpreview.com/archive/mathews-gear-of-the-year-a-convenient-iphone-17-pro-max/",
-   "summary": "I'm an impromptu photographer at the best of times, traveling around at speeds that give me no time to select proper equipment. Thankfully, I still have my phone.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/20251010-A13I3183.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-17T16:30:57.000Z"
   },
   {
    "title": "The fastest way to delete Android apps you don’t need – and why you must",
@@ -1676,24 +1613,6 @@
    "date": "2026-12-17T14:59:24.000Z"
   },
   {
-   "title": "Where’s the joy(stick)? What the Nikon Z50II taught me about a tiny control",
-   "link": "https://www.dpreview.com/opinion/wheres-the-joystick-what-the-nikon-z50ii-taught-me-about-a-tiny-control/",
-   "summary": "A D-pad can move the focus point, but it isn't the same as a joystick under your thumb.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/GN-puddle-autofocus-issue-16x9-Lead-1.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-17T14:36:35.000Z"
-  },
-  {
-   "title": "Waterfall photography, from Missouri’s Ozarks to Iceland",
-   "link": "https://www.dpreview.com/articles/waterfall-photography-from-missouris-ozarks-to-iceland/",
-   "summary": "WaterfallJoe started with a Nikon D3300 at car meets and now travels for waterfalls. He explains why rain, the OM-1 Mark II and the OM-3 work for his landscapes.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/DNR-C-GN-glen-falls-me-WaterfallJoe.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-17T14:28:40.000Z"
-  },
-  {
    "title": "What artists taught us about creative tools in 2026",
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
@@ -1737,15 +1656,6 @@
    "source": "The Verge",
    "category": "tiktok",
    "date": "2026-12-17T13:07:21.000Z"
-  },
-  {
-   "title": "Hasselblad’s XCD 65mm F1.7 is the company’s fastest medium format prime",
-   "link": "https://www.dpreview.com/news/hasselblad-xcd-65-1p7-e-announcement/",
-   "summary": "It ushers in big changes to the shutter and autofocus motors, too.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Image-6-X2D-II-100C-XCD-65E-16x9-Lead-1.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-17T13:00:00.000Z"
   },
   {
    "title": "Open models had a moment this year: Here's what you need to know about them.",
@@ -1847,15 +1757,6 @@
    "date": "2026-12-17T05:01:16.000Z"
   },
   {
-   "title": "Samsung’s tiny P7 Wander SSD solves some problems for creators, but not the biggest one: price",
-   "link": "https://www.dpreview.com/news/samsungs-tiny-p7-wander-ssd-solves-some-problems-for-creators-but-not-the-biggest-one-price/",
-   "summary": "It's designed to be mounted to a laptop or phone, no tape required.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/m-pi-samsung-p7-wanderer-on-laptop-16x9-Lead-1-e1797472540957.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-17T01:55:58.000Z"
-  },
-  {
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
    "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "summary": "",
@@ -1892,24 +1793,6 @@
    "date": "2026-12-16T22:41:45.000Z"
   },
   {
-   "title": "What 2026 photography gear excited you most?",
-   "link": "https://www.dpreview.com/articles/what-2026-photography-gear-excited-you-most/",
-   "summary": "GAS (Gear Acquisition Syndrome) is real. What excited you this year to consider getting?",
-   "image": "https://www.dpreview.com/wp-content/uploads/2020/08/7739765345-a_crowded_store_has_shelves_stacked_with_cameras_and_lenses.jpeg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-16T19:55:21.000Z"
-  },
-  {
-   "title": "Readers’ Choice Awards 2026: Vote for the best cameras and lenses of the year",
-   "link": "https://www.dpreview.com/archive/readers-choice-awards-2026-voting-opens/",
-   "summary": "Polls for the best prime lens, zoom lens and camera close Dec. 26, and the winners will go head to head for Product of the Year.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/16_9-RC-Product-of-the-Year-Winner.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-16T19:13:38.000Z"
-  },
-  {
    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
@@ -1935,15 +1818,6 @@
    "source": "ProVideo Coalition",
    "category": "video",
    "date": "2026-12-16T16:41:21.000Z"
-  },
-  {
-   "title": "Canon G7 X III and Fujifilm X100VI crash Lensrentals’ 2026 top 20",
-   "link": "https://www.dpreview.com/news/canon-g7-x-iii-and-fujifilm-x100vi-crash-lensrentals-2026-top-20/",
-   "summary": "Hard-to-get compacts and enthusiast-grade ILCs make up a good chunk of the cameras list, while it's high-end workhorses across the board on the lens side",
-   "image": "https://www.dpreview.com/wp-content/uploads/2013/02/4301209158-canon_eos_r6ii_in_hand_top.jpeg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-16T16:19:53.000Z"
   },
   {
    "title": "OWC Announces Atlas Dual Reader for CFexpress Type A and SD Cards",
@@ -2414,15 +2288,6 @@
    "date": "2026-12-10T16:00:00.000Z"
   },
   {
-   "title": "Fujifilm’s New 180MP Sensor Could Pave the Way for a 12K GFX ETERNA",
-   "link": "https://ymcinema.com/2026/12/10/fujifilm-180mp-sensor-12k-gfx-eterna/",
-   "summary": "Fujifilm has officially revealed a 180-megapixel medium-format sensor for its GFX system. The announcement, discreetly presented at the end of the X Summit in Paris on December 2, 2026, has understandably attracted consi",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Fujifilms-New-180MP-Sensor-Could-Pave-the-Way-for-a-12K-GFX-ETERNA.003.webp",
-   "source": "Y.M.Cinema",
-   "category": "video",
-   "date": "2026-12-10T15:55:06.000Z"
-  },
-  {
    "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
    "link": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
    "summary": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebr",
@@ -2567,20 +2432,20 @@
    "date": "2026-12-03T11:00:00.000Z"
   },
   {
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "instagram",
-   "date": "2026-12-02T16:00:00.000Z"
-  },
-  {
    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "source": "The Verge",
+   "category": "instagram",
+   "date": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+   "source": "TechCrunch",
    "category": "instagram",
    "date": "2026-12-02T16:00:00.000Z"
   },
