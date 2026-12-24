@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-23T22:44:06.782Z",
+ "updated": "2026-12-24T03:04:42.280Z",
  "items": [
+  {
+   "title": "AltCineCam NIKODA– a retro-styled Prototype Digital Cinema Camera",
+   "link": "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera/",
+   "summary": "Tom at Filmatura and software developer Erik Sutton have spent the past 10 months building NIKODA, a custom digital cinema camera prototype. Their goal was to try and create a camera that could recapture the tactile joy ",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NIKODA.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-24T00:30:49.000Z"
+  },
+  {
+   "title": "OWC USB4 Portable Dock Review",
+   "link": "https://www.newsshooter.com/2026/12/23/owc-usb4-portable-dock-review/",
+   "summary": "The new OWC USB4 Portable Dock was designed for people who travel and need to add additional connectivity to a laptop. The dock supports dual monitors, fast data transfers, wired networking, and pass-through charging, al",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/DSC_4711.jpeg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-24T00:00:16.000Z"
+  },
+  {
+   "title": "Art of the Frame Podcast: The Alan Smithee Round Table – CtrlMovie",
+   "link": "https://www.provideocoalition.com/art-of-the-frame-podcast-the-alan-smithee-round-table-ctrlmovie/",
+   "summary": "In this last episode of 2026 of the Alan Smithee Round Table, hosts Scott Simmons, Katie Hinson, and Michael Kammes talk with Tobias Weber about CtrlMovie. CtrlMovie is like choose-your-own-adventure for movies. An inter",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/CleanShot-2026-12-23-at-9.12.37-AM.jpg",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2026-12-23T23:59:49.000Z"
+  },
+  {
+   "title": "Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit",
+   "link": "https://www.newsshooter.com/2026/12/23/tilta-camera-cage-for-osmo-360-ii-with-horizontal-mounting-kit/",
+   "summary": "The Tilta Camera Cage for Osmo 360 II with Horizontal Mounting Kit was designed to not only protect the DJI Osmo 360 II, but to also expand mounting options. The cage features an aerospace-grade aluminum alloy constructi",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Tilta-Camera-Cage-for-Osmo-360-II.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-23T23:59:13.000Z"
+  },
   {
    "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
    "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
@@ -9,6 +45,15 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-23T22:19:38.000Z"
+  },
+  {
+   "title": "Stanton Ordered the Photographs of Lincoln Lying in State Destroyed, and a 14-Year-Old Found the One He Kept",
+   "link": "https://fstoppers.com/historical/stanton-ordered-photographs-lincoln-lying-state-destroyed-and-14-year-old-found-905361?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "The print has faded to brown, and it shows New York's City Hall rotunda at about 1 p.m. on April 24, 1865. Abraham Lincoln's open coffin rests on a black-draped catafalque at the head of the stairs, with two white busts ",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/11/lincoln-coffin-photo-stanton-rietveld-lead.jpg.webp?itok=TJBAJqFm",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-23T22:03:01.000Z"
   },
   {
    "title": "Nikon in 2026: A Strong Year Headlined by the Z70",
@@ -419,7 +464,7 @@
    "title": "The Ricoh GR IV Is Getting More Expensive in Japan, Will the Rest of the World Follow?",
    "link": "https://petapixel.com/2026/12/23/the-ricoh-gr-iv-is-getting-more-expensive-in-japan-will-the-rest-of-the-world-follow/",
    "summary": "Ricoh Imaging Japan has announced a price increase for its GR IV Series cameras, taking effect on January 6, 2027. The last time this happened, prices rose elsewhere, too. [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/ricoh-gr-iv-header.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-23T14:45:29.000Z"
@@ -473,7 +518,7 @@
    "title": "California Cops Share AI-Edited Photo of Theft Suspect With Fake Stolen Goods",
    "link": "https://petapixel.com/2026/12/23/california-cops-share-ai-edited-photo-of-theft-suspect-with-fake-stolen-goods/",
    "summary": "California cops have faced backlash after sharing an AI-altered photo of a theft suspect that included details and stolen goods that never existed in the original doorbell camera footage. [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/ai-image-suspect-.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-23T14:01:18.000Z"
@@ -857,6 +902,15 @@
    "date": "2026-12-23T00:00:00.000Z"
   },
   {
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+   "source": "OpenAI",
+   "category": "ai",
+   "date": "2026-12-23T00:00:00.000Z"
+  },
+  {
    "title": "NANLITE Updates the pico LED Mini Pocket Light",
    "link": "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/",
    "summary": "NANLITE has upgraded its pico LED Mini Pocket Light, and it now features a dedicated Phone Clip, making it easier to attach the pico to a smartphone. The phone clip expands the standard NANLITE pico 4W RGBW pocket LED li",
@@ -1127,15 +1181,6 @@
    "date": "2026-12-22T16:38:12.000Z"
   },
   {
-   "title": "Tool Tip Tuesday for Adobe Premiere: Gang Source and Program Monitors",
-   "link": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-gang-source-and-program/",
-   "summary": "Welcome to Tool Tip Tuesday for Adobe Premiere on ProVideo Coalition There’s a useful feature in Adobe Premiere that will let you connect and keep in sync, or “gang”, the Source monitor and the Program monitor. Check und",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/tooltip_gang-source-and-program.jpg",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-22T16:31:35.000Z"
-  },
-  {
    "title": "Sundance 2027 Lineup – 107 Features, Sloan Prize for Antarctica-Shot “Shiver” and AI-Themed New Frontier in Boulder",
    "link": "https://www.cined.com/sundance-2027-lineup-107-features-sloan-prize-for-antarctica-shot-shiver-and-ai-themed-new-frontier-in-boulder/",
    "summary": "Sundance has announced its full lineup for 2027, and it is a big one: 107 feature films from 42 countries and territories, nine episodic projects and 65 short films, with 95% world premieres among the features and series",
@@ -1242,15 +1287,6 @@
    "source": "The Verge",
    "category": "ai",
    "date": "2026-12-22T13:27:18.000Z"
-  },
-  {
-   "title": "Luminar Is Launching a Community to Help Photographers Grow With Their Peers",
-   "link": "https://fstoppers.com/apps/luminar-launching-community-help-photographers-grow-their-peers-906119?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Here’s a new idea from Skylum, the company that gave us Luminar. It’s creating a community for photographers to learn, collaborate, and share ideas. [ Read More ]",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/luminar-hero.jpg.webp?itok=EBpSp87r",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-22T13:03:01.000Z"
   },
   {
    "title": "Mitchell’s 2026 Photo of the Year: Portraits of a city on fire",
@@ -1377,33 +1413,6 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-22T06:43:58.000Z"
-  },
-  {
-   "title": "Godox KNOWLED BF12 Bowens Mount Fresnel",
-   "link": "https://www.newsshooter.com/2026/12/21/godox-knowled-bf12-bowens-mount-fresnel/",
-   "summary": "Godox has announced the KNOWLED BF12, a Bowens mount Fresnel that provides a 15°–50° adjustable spot-to-flood beam angle. Key features The KNOWLED BF12 weighs 8.71 lb / 3.95 kg, and it is compatible with the Godox PL Ser",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/BF12.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-22T04:34:19.000Z"
-  },
-  {
-   "title": "Panasonic LUMIX Flow & LUMIX Lab App Updates",
-   "link": "https://www.newsshooter.com/2026/12/21/panasonic-lumix-flow-lumix-lab-app-updates/",
-   "summary": "Panasonic has released LUMIX Flow and LUMIX Lab App updates. The latest versions of LUMIX Flow and LUMIX Lab bring the following new features and improvements: LUMIX Flow Ver. 1.8.0 *Smartphone Sync Recording and Sequent",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/lumix.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-22T04:17:29.000Z"
-  },
-  {
-   "title": "Sony pulls out of acquiring Tamron",
-   "link": "https://www.newsshooter.com/2026/12/21/sony-pulls-out-of-acquiring-tamron/",
-   "summary": "A disclosure by Tamron on the Tokyo Stock Exchange states that Sony has withdrawn its acquisition proposal. Following the withdrawal, Tamron’s stock price fell by around 16%, although it had risen by almost 20% days befo",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Tamron-Sony.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-22T02:42:45.000Z"
   },
   {
    "title": "Dale’s 2026 photo of the year: Polar bears killing time",
@@ -1791,15 +1800,6 @@
    "source": "OpenAI",
    "category": "ai",
    "date": "2026-12-21T05:44:00.000Z"
-  },
-  {
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-   "image": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
-   "source": "OpenAI",
-   "category": "ai",
-   "date": "2026-12-21T00:00:00.000Z"
   },
   {
    "title": "Weekly Nikon news flash #917",
