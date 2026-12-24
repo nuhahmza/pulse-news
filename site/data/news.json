@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-24T03:04:42.280Z",
+ "updated": "2026-12-24T10:50:00.546Z",
  "items": [
+  {
+   "title": "AtomOS 12.9 Released – On-Device Calibration and LUMIX SHX1 ProRes RAW",
+   "link": "https://www.cined.com/atomos-12-9-released-on-device-calibration-lumix-shx1-prores-raw/",
+   "summary": "Atomos has just released AtomOS 12.9.0, a free firmware update for the Ninja TX, Ninja TX GO, and Ninja RAW. The three 5-inch monitor-recorders can now calibrate their own displays with a USB colorimeter and no computer.",
+   "image": "https://www.cined.com/content/uploads/2026/12/atomos-ninja-atomos-12-9-panasonic-lumix-shx1-featured-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-24T10:21:26.000Z"
+  },
+  {
+   "title": "AI is giving people an extreme case of future shock",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Clau",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "date": "2026-12-24T10:00:00.000Z"
+  },
+  {
+   "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+   "link": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+   "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models c",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-24T09:55:58.000Z"
+  },
+  {
+   "title": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+   "link": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "summary": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he cla",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-24T09:45:30.000Z"
+  },
+  {
+   "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+   "link": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/",
+   "summary": "ChatGPT and Codex can now generate stereo audio tracks for videos, games, and animations, complete with sound effects, ambient sounds, instrumental music, and synthetic speech. Users can control timing and volume right i",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-24T08:50:06.000Z"
+  },
+  {
+   "title": "Nikon Patents Cinema Camera Technology for Advanced LED Wall Filming",
+   "link": "https://ymcinema.com/2026/12/24/nikon-cinema-camera-led-wall-filming-patent/",
+   "summary": "Nikon has been granted a brand-new patent describing a cinema camera architecture designed for advanced virtual production. The technology lets a single camera capture multiple versions of the same performance with diffe",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-Patents-Cinema-Camera-Technology-for-Advanced-LED-Wall-Filming.002.webp",
+   "source": "Y.M.Cinema",
+   "category": "video",
+   "date": "2026-12-24T08:15:17.000Z"
+  },
+  {
+   "title": "Save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light",
+   "link": "https://www.newsshooter.com/2026/12/23/save-120-usd-on-the-gator-professional-broadcast-boom-mic-stand-with-led-light/",
+   "summary": "You can save $120 USD on the Gator Professional Broadcast Boom Mic Stand with LED Light and purchase it for $39.99 USD. Key features The Professional Broadcast Boom Mic Stand with LED Light features a spring-loaded artic",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Gator.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-24T07:49:49.000Z"
+  },
+  {
+   "title": "Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter on sale for $199 USD",
+   "link": "https://www.newsshooter.com/2026/12/23/megadap-etz21-pro-sony-e-mount-lens-to-nikon-z-mount-autofocus-adapter-on-sale-for-199-usd/",
+   "summary": "The Megadap ETZ21 Pro+ Sony E-Mount Lens to Nikon Z-Mount Autofocus Adapter is on sale for $199 USD, which is a discount of $50 USD. Key features The Megadap ETZ21 Pro+ Autofocus Adapter allows you to mount a Sony E-moun",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Megadap.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-24T07:42:32.000Z"
+  },
+  {
+   "title": "What should I improve next on SonyAlphaRumors? Four quick polls for you!",
+   "link": "https://www.sonyalpharumors.com/what-should-i-improve-next-on-sonyalpharumors-four-quick-polls-for-you/",
+   "summary": "First of all, a big thank you to everyone who shared constructive feedback on the new SonyAlphaRumors layout! Your suggestions have already helped me make a few changes, and with your help,…",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/dmx-iconic/v1-df7629-review.png",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-24T07:33:31.000Z"
+  },
+  {
+   "title": "From Capture to Final Cut: A Smarter Post-Production Workflow with LUMIX",
+   "link": "https://nofilmschool.com/lumix-production-workflow",
+   "summary": "Are you an indie filmmaker, or perhaps a professional videographer working with your own tight-knit production crew, looking for the ideal camera to streamline your production workflow? Well, you’re in luck, as we know t",
+   "image": "https://nofilmschool.com/media-library/a-person-holds-a-professional-video-camera-with-a-large-lens-in-front-of-a-wooden-door.jpg?id=68952226&width=980",
+   "source": "No Film School",
+   "category": "video",
+   "date": "2026-12-24T04:40:29.000Z"
+  },
   {
    "title": "AltCineCam NIKODA– a retro-styled Prototype Digital Cinema Camera",
    "link": "https://www.newsshooter.com/2026/12/23/altcinecam-nikoda-a-retro-styled-prototype-digital-cinema-camera/",
@@ -9,6 +99,15 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-24T00:30:49.000Z"
+  },
+  {
+   "title": "Stowaway Is a Free 3D Flight Tracker That Puts You in the Window Seat of Planes Overhead",
+   "link": "https://fstoppers.com/news/stowaway-free-3d-flight-tracker-puts-window-seat-planes-overhead-906154?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Stowaway is a free website that renders your own sky in 3D, then fills it with the planes and satellites actually flying through it. Pick one crossing overhead, and the site seats you by its window, looking down at the t",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/airliner-crossing-full-moon-lead.jpg.webp?itok=3KqPlNDB",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-24T00:29:54.000Z"
   },
   {
    "title": "OWC USB4 Portable Dock Review",
@@ -171,6 +270,15 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-23T18:30:02.000Z"
+  },
+  {
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-23T18:12:10.000Z"
   },
   {
    "title": "Cinematographer Set Record for Highest Drone Flight Ever While Filming Above Mount Everest",
@@ -464,7 +572,7 @@
    "title": "The Ricoh GR IV Is Getting More Expensive in Japan, Will the Rest of the World Follow?",
    "link": "https://petapixel.com/2026/12/23/the-ricoh-gr-iv-is-getting-more-expensive-in-japan-will-the-rest-of-the-world-follow/",
    "summary": "Ricoh Imaging Japan has announced a price increase for its GR IV Series cameras, taking effect on January 6, 2027. The last time this happened, prices rose elsewhere, too. [ Read More ]",
-   "image": "https://petapixel.com/assets/uploads/2026/12/ricoh-gr-iv-header.jpg",
+   "image": "",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-23T14:45:29.000Z"
@@ -518,7 +626,7 @@
    "title": "California Cops Share AI-Edited Photo of Theft Suspect With Fake Stolen Goods",
    "link": "https://petapixel.com/2026/12/23/california-cops-share-ai-edited-photo-of-theft-suspect-with-fake-stolen-goods/",
    "summary": "California cops have faced backlash after sharing an AI-altered photo of a theft suspect that included details and stolen goods that never existed in the original doorbell camera footage. [ Read More ]",
-   "image": "https://petapixel.com/assets/uploads/2026/12/ai-image-suspect-.jpg",
+   "image": "",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-23T14:01:18.000Z"
@@ -1037,15 +1145,6 @@
    "date": "2026-12-22T19:43:10.000Z"
   },
   {
-   "title": "Today only: Save big on Lexar SD cards!",
-   "link": "https://www.sonyalpharumors.com/today-only-save-big-on-lexar-sd-cards/",
-   "summary": "Today only you save big on those items sold at BHphoto (Click here): Save up to $90.00, plus up to an extra $350.00 with coupon on Lexar SDXC & CFexpress Memory Cards.…",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/BHphoto-Dealzone-LastCall.png",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-22T19:38:19.000Z"
-  },
-  {
    "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
    "link": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
    "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the tot",
@@ -1055,24 +1154,6 @@
    "date": "2026-12-22T19:33:21.000Z"
   },
   {
-   "title": "This Oscar-Winner Is Scared of the First Screenplay Line, Too",
-   "link": "https://nofilmschool.com/alfonso-cuaron-screenwriting-tips",
-   "summary": "Sitting down in front of a blank page is inherently daunting. Where do you start? What is your first image or line of dialogue? Will it hook your reader? Sometimes it's helpful to just skip the opening scene and jump int",
-   "image": "https://nofilmschool.com/media-library/sandra-bullock-george-clooney-and-director-alfonso-cuaron-on-the-set-of-the-dramatic-thriller-gravity.jpg?id=68984862&width=980",
-   "source": "No Film School",
-   "category": "video",
-   "date": "2026-12-22T19:30:03.000Z"
-  },
-  {
-   "title": "Anthropic says AI agents now handle roughly half of its AI research work",
-   "link": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
-   "summary": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/05/anthropic_logo_wall-1.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-22T19:28:55.000Z"
-  },
-  {
    "title": "Let there be light: we’re bringing back a much-requested theme",
    "link": "https://www.dpreview.com/news/dpreview-light-mode-launch-beta-redesign/",
    "summary": "Light mode is here today in beta.",
@@ -1080,15 +1161,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-22T19:14:23.000Z"
-  },
-  {
-   "title": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
-   "link": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
-   "summary": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, w",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_red_Logo.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-22T19:11:10.000Z"
   },
   {
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -1244,15 +1316,6 @@
    "date": "2026-12-22T14:59:22.000Z"
   },
   {
-   "title": "Anthropic filters out select training data that could turn Claude against the company",
-   "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-   "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-22T14:47:18.000Z"
-  },
-  {
    "title": "ByteDance Seed Audio 1.5 Released – Video-Referenced Sound, Separate Tracks and Six-Minute Generations",
    "link": "https://www.cined.com/bytedance-seed-audio-1-5-video-referenced-sound-separate-tracks-six-minute-generations/",
    "summary": "ByteDance has released Seed Audio 1.5, the new version of its AI audio model from the Seed team. It can now use a video as a reference and generate dialogue, sound effects, ambience and music that follow the picture. It ",
@@ -1260,15 +1323,6 @@
    "source": "CineD",
    "category": "video",
    "date": "2026-12-22T14:03:32.000Z"
-  },
-  {
-   "title": "Why Clients Stopped Haggling After One Photographer Doubled Her Rates",
-   "link": "https://fstoppers.com/business/why-clients-stopped-haggling-after-one-photographer-doubled-her-rates-906101?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "Pricing your first paid shoot is mostly guesswork, and the number you pick shapes which clients show up and how they treat you once they do. Set it too high for your current work and nobody answers your emails, but set i",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_74.jpg.webp?itok=CK26JvDJ",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-22T14:03:01.000Z"
   },
   {
    "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -1395,24 +1449,6 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-22T08:04:50.000Z"
-  },
-  {
-   "title": "Blackmagic Design Blackmagic Camera 10.4 update",
-   "link": "https://www.newsshooter.com/2026/12/21/blackmagic-design-blackmagic-camera-10-4-update/",
-   "summary": "Blackmagic Design has released the Blackmagic Camera 10.4 update, which adds improved SMPTE-2110 video support in HD and Ultra HD to Blackmagic Studio Camera 4K Pro, 4K Pro G2 and 6K Pro models. When connected to Blackma",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Blackmagic-Camera.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-22T07:58:16.000Z"
-  },
-  {
-   "title": "GoPro MAX 360 Action Camera on sale for $179.99 USD",
-   "link": "https://www.newsshooter.com/2026/12/21/gopro-max-360-action-camera-on-sale-for-179-99-usd/",
-   "summary": "The GoPro MAX 360 Action Camera is on sale for $179.99 USD, which is a discount of $190 USD. Key features The GoPro MAX 360 Action Camera uses opposite-side lenses so that it can capture everything that happens in a 360°",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/GoPro.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-22T06:43:58.000Z"
   },
   {
    "title": "Dale’s 2026 photo of the year: Polar bears killing time",
@@ -1602,15 +1638,6 @@
    "source": "Hugging Face",
    "category": "ai",
    "date": "2026-12-21T18:12:39.000Z"
-  },
-  {
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ada-e1797875354936.jpg?w=957",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-21T18:05:35.000Z"
   },
   {
    "title": "Trending Songs on TikTok – Top 10 Viral Songs",
@@ -1818,15 +1845,6 @@
    "source": "Hootsuite",
    "category": "tiktok",
    "date": "2026-12-20T22:21:02.000Z"
-  },
-  {
-   "title": "Oscars 2027 Shortlists – The Cameras Behind 20 Cinematography Contenders",
-   "link": "https://www.cined.com/oscars-2027-shortlists-the-cameras-behind-20-cinematography-contenders/",
-   "summary": "The Academy recently published its shortlists for the 99th Oscars, and 20 films are still in the race for Best Cinematography. I went through all of them to find out what they were shot on: seven originated mainly on fil",
-   "image": "https://www.cined.com/content/uploads/2026/11/camerimage-2026-disclosure-day-janusz-kaminski-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-20T19:13:45.000Z"
   },
   {
    "title": "The Nikon Z70 camera is made in Thailand",
@@ -2396,15 +2414,6 @@
    "date": "2026-12-14T18:17:53.000Z"
   },
   {
-   "title": "We might be easier to clone than we think",
-   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-ret",
-   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
-   "source": "MIT Tech Review",
-   "category": "ai",
-   "date": "2026-12-14T18:07:49.000Z"
-  },
-  {
    "title": "Canon Releases New Firmwre for the EOS R8 Mark II",
    "link": "https://www.canonrumors.com/canon-releases-new-firmwre-for-the-eos-r8-mark-ii/",
    "summary": "Canon has released a minor firmware update for the Canon EOS R8 Mark II, bringing the camera to version 1.0.1. The update addresses the annoying Err70 issue as well as improvements to stability. Canon EOS R8 Mark II v1.0",
@@ -2412,15 +2421,6 @@
    "source": "Canon Rumors",
    "category": "photo",
    "date": "2026-12-14T13:08:01.000Z"
-  },
-  {
-   "title": "Fujifilm’s IMAX-Certified GFX ETERNA 55 Is Now Shipping in Europe for €9,000",
-   "link": "https://ymcinema.com/2026/12/14/fujifilm-gfx-eterna-55-europe-shipping/",
-   "summary": "Fujifilm has officially confirmed that the body-only version of its IMAX-certified GFX ETERNA 55 cinema camera is now shipping in Europe at a suggested retail price of €8,749 excluding tax. The company has also introduce",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Fujifilms-IMAX-Certified-GFX-ETERNA-55-Is-Now-Shipping-in-Europe-for-E9000.002.webp",
-   "source": "Y.M.Cinema",
-   "category": "video",
-   "date": "2026-12-14T13:01:37.000Z"
   },
   {
    "title": "Threads gets its own version of Instagram’s ‘Close Friends’",
@@ -2565,15 +2565,6 @@
    "source": "Later",
    "category": "tiktok",
    "date": "2026-11-30T23:06:37.000Z"
-  },
-  {
-   "title": "How To Use New TikTok Comment Features To Speed Up Conversion",
-   "link": "https://www.socialmediaexaminer.com/how-to-use-new-tiktok-comment-features-to-speed-up-conversion/",
-   "summary": "Wondering how to turn TikTok comments into leads and sales when you can’t post links in comments or use a chatbot? Want to know how to use TikTok voice comments, comment polls, carousel comments, and Keyword Amplifier to",
-   "image": "https://www.socialmediaexaminer.com/wp-content/uploads/2026/11/SMMP746_AI.jpg",
-   "source": "Social Media Examiner",
-   "category": "tiktok",
-   "date": "2026-11-26T11:00:00.000Z"
   },
   {
    "title": "TikTok was down",
