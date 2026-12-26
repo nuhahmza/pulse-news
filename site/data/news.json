@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-26T02:32:33.438Z",
+ "updated": "2026-12-26T09:37:13.503Z",
  "items": [
+  {
+   "title": "Would the rumored 16.8MP Sony A7S IV be enough for your photography?",
+   "link": "https://www.sonyalpharumors.com/would-the-rumored-16-8mp-sony-a7s-iv-be-enough-for-your-photography/",
+   "summary": "On December 19, I shared a rumor that the full-frame Sony A7S IV would get a 16.8MP sensor.",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/159593a7ds3204_IMG_1394272.jpg",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-26T06:46:20.000Z"
+  },
+  {
+   "title": "LG UltraFine evo AI 40U990C-W 39.7-inch 5K2K Curved Monitor",
+   "link": "https://www.newsshooter.com/2026/12/25/lg-ultrafine-evo-ai-40u990c-w-39-7-inch-5k2k-curved-monitor/",
+   "summary": "LG has announced the 40U990C-W, a 39.7-inch 5K2K curved ultra-wide monitor. It is the latest addition to its LG UltraFine evo AI series. The monitor features a resolution of 5120 x 2160, which gives users the ability to ",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/LG.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-26T04:12:33.000Z"
+  },
   {
    "title": "Christmas sale from 7Artisans, Thypoch, Astrhori, Brightin Star, Sirui, SG-Image, Laowa, and Viltrox",
    "link": "https://nikonrumors.com/2026/12/25/christmas-sale-from-7artisans-thypoch-astrhori-brightin-star-sirui-sg-image-laowa-and-viltrox.aspx/",
@@ -65,15 +83,6 @@
    "date": "2026-12-25T19:54:05.000Z"
   },
   {
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-3",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T19:35:47.000Z"
-  },
-  {
    "title": "Merry Christmas, FujiRumors Friends! 🎄",
    "link": "https://www.fujirumors.com/merry-christmas-fujirumors-friends-%f0%9f%8e%84/",
    "summary": "Fellow FR-readers, This Christmas, I hope you get to spend time with the people you love and take a few photos you’ll still smile at years from now. And thank you for…",
@@ -90,15 +99,6 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-25T19:00:04.000Z"
-  },
-  {
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,50",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T18:45:28.000Z"
   },
   {
    "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
@@ -200,24 +200,6 @@
    "date": "2026-12-25T15:24:56.000Z"
   },
   {
-   "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-   "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-   "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T14:43:05.000Z"
-  },
-  {
-   "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-   "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-   "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. ",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T14:32:20.000Z"
-  },
-  {
    "title": "The Nikon Z70 Turns a 400mm f/2.8 Into a 1,176mm f/4 for Wildlife",
    "link": "https://fstoppers.com/gear/nikon-z70-turns-400mm-f28-1176mm-f4-wildlife-906151?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
    "summary": "The Nikon Z70 puts 41 megapixels on a DX sensor, and that density changes what a long lens can do when the subject is small and far away. If you shoot birds, sports, or anything you can't walk closer to, it can add reach",
@@ -308,15 +290,6 @@
    "date": "2026-12-25T11:36:05.000Z"
   },
   {
-   "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-   "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-   "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans comp",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T10:15:53.000Z"
-  },
-  {
    "title": "Why Fujifilm Owners Are Writing Their Own Camera Firmware",
    "link": "https://fstoppers.com/gear/why-fujifilm-owners-are-writing-their-own-camera-firmware-906149?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
    "summary": "Fujifilm owners have started writing their own camera firmware with AI coding tools, and a video that spread this week shows homemade builds smoothing out autofocus behavior people have complained about for years. Fujifi",
@@ -329,19 +302,10 @@
    "title": "TikTok Statistics in 2027: Audience, Engagement, and Ad Data for Social Media Managers",
    "link": "https://metricool.com/tiktok-statistics/",
    "summary": "TikTok's audience keeps growing, and the way brands reach it keeps changing. These TikTok statistics cover the platform's users, engagement by account size, content, discovery, ads, and TikTok Shop.",
-   "image": "https://metricool.com/wp-content/uploads/feature-image-twoitems-1780956410769.webp",
+   "image": "https://metricool.com/wp-content/uploads/tiktok-statistics.webp",
    "source": "Metricool",
    "category": "tiktok",
    "date": "2026-12-25T10:00:00.000Z"
-  },
-  {
-   "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-   "link": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-   "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T09:20:41.000Z"
   },
   {
    "title": "How to Connect Claude to Threads: MCP Guide for AI Scheduling",
@@ -351,15 +315,6 @@
    "source": "Metricool",
    "category": "instagram",
    "date": "2026-12-25T08:05:00.000Z"
-  },
-  {
-   "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-   "link": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-   "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of atte",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/multiverse-benchmark-google-deepmind-virtual-work-gpt-image.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T08:00:10.000Z"
   },
   {
    "title": "First image of the new AstrHori 15mm f/4 Tilt-Shift E-mount Full Frame lens",
@@ -473,7 +428,7 @@
    "title": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
    "link": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
    "summary": "HBO's long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no AI was used in production. [ Read More ]",
-   "image": "https://petapixel.com/assets/uploads/2026/12/alastair-stout-dominic-mclaughlin.jpg",
+   "image": "",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-24T20:00:42.000Z"
@@ -614,15 +569,6 @@
    "date": "2026-12-24T15:03:01.000Z"
   },
   {
-   "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-   "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-   "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles mo",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-24T15:01:33.000Z"
-  },
-  {
    "title": "The Smithsonian Celebrates Aviation and Space History in New Photo Book",
    "link": "https://petapixel.com/2026/12/24/the-smithsonian-celebrates-aviation-and-space-history-in-new-photo-book/",
    "summary": "The Smithsonian's National Air and Space Museum has published a new book that explores 365 milestones in aviation and space history, with one significant event for every day of the year. [ Read More ]",
@@ -689,7 +635,7 @@
    "title": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
    "link": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
    "summary": "Asus is introducing five new ROG OLED monitors at CES 2027, including two 4K displays with Tandem QD-OLED panels, HDR peak brightness up to 1,800 nits, and specs that could appeal to photographers and video editors. [ Re",
-   "image": "https://petapixel.com/assets/uploads/2026/12/ASUS-Unveils-Five-New-ROG-OLED-PetaPixel-Cover.jpg",
+   "image": "",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-24T13:00:01.000Z"
@@ -731,15 +677,6 @@
    "date": "2026-12-24T12:00:00.000Z"
   },
   {
-   "title": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-   "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-   "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-B",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-24T11:46:27.000Z"
-  },
-  {
    "title": "This Is What the Sony FX5 Looks Like as a Full-Size Cinema Camera",
    "link": "https://ymcinema.com/2026/12/24/sony-fx5-cineback-full-size-cinema-camera/",
    "summary": "No, this is not AI-generated FX5. Camera Foundry has introduced its CineBack rig for the Sony FX5, turning Sony’s relatively compact cinema camera into a fully configured production camera with the ergonomics, power dist",
@@ -747,15 +684,6 @@
    "source": "Y.M.Cinema",
    "category": "video",
    "date": "2026-12-24T11:43:09.000Z"
-  },
-  {
-   "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-   "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-   "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-24T11:23:16.000Z"
   },
   {
    "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
@@ -846,15 +774,6 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-24T07:42:32.000Z"
-  },
-  {
-   "title": "What should I improve next on SonyAlphaRumors? Four quick polls for you!",
-   "link": "https://www.sonyalpharumors.com/what-should-i-improve-next-on-sonyalpharumors-four-quick-polls-for-you/",
-   "summary": "First of all, a big thank you to everyone who shared constructive feedback on the new SonyAlphaRumors layout! Your suggestions have already helped me make a few changes, and with your help,…",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/dmx-iconic/v1-df7629-review.png",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-24T07:33:31.000Z"
   },
   {
    "title": "From Capture to Final Cut: A Smarter Post-Production Workflow with LUMIX",
@@ -1368,15 +1287,6 @@
    "source": "OpenAI",
    "category": "ai",
    "date": "2026-12-23T00:00:00.000Z"
-  },
-  {
-   "title": "NANLITE Updates the pico LED Mini Pocket Light",
-   "link": "https://www.newsshooter.com/2026/12/22/nanlite-updates-the-pico-led-mini-pocket-light/",
-   "summary": "NANLITE has upgraded its pico LED Mini Pocket Light, and it now features a dedicated Phone Clip, making it easier to attach the pico to a smartphone. The phone clip expands the standard NANLITE pico 4W RGBW pocket LED li",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/NANLITE-pico.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-22T23:18:54.000Z"
   },
   {
    "title": "I tried Google Home’s big December update – now Gemini gets to the point",
