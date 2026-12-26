@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-26T16:07:38.269Z",
+ "updated": "2026-12-26T20:16:50.763Z",
  "items": [
+  {
+   "title": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+   "link": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+   "summary": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/looped_transformer_no_cot.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-26T19:10:36.000Z"
+  },
+  {
+   "title": "Hot Rumor time coming next week!",
+   "link": "https://www.sonyalpharumors.com/hot-rumor-time-coming-next-week/",
+   "summary": "I promised you a firework of rumors after Christmas. Buckle up folks…it’s Sony time ;) Many many sources shared info about multiple cameras and lenses. I am double and triple checking all…",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Sony-BIG-reveal-scaled.jpeg",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-26T18:44:18.000Z"
+  },
+  {
+   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-26T18:25:12.000Z"
+  },
+  {
+   "title": "VOTE – Which Fujifilm X Camera do You Own? – Measuring the Success (or not) of Fujifilm X-T6",
+   "link": "https://www.fujirumors.com/vote-which-fujifilm-x-camera-do-you-own-measuring-the-success-or-not-of-fujifilm-x-t6/",
+   "summary": "Fujifilm X-T6 🇺🇸 USA: BHphoto / Amazon US (black – silver) / Adorama / BestBuy / Nuzira / Focuscamera It’s been over a year that we asked you which Fujifilm camera you…",
+   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/Vote-Camera-Own.jpeg",
+   "source": "Fuji Rumors",
+   "category": "photo",
+   "date": "2026-12-26T17:26:46.000Z"
+  },
+  {
+   "title": "ARRI Clears Inventory Ahead of New Products in 2027",
+   "link": "https://ymcinema.com/2026/12/26/arri-clearance-sale-new-products-2027/",
+   "summary": "ARRI is clearing inventory to make room for its next-generation products. In a recent announcement, the German cinema technology manufacturer explicitly linked its ongoing clearance sale to new products coming in 2027. A",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/ARRI-Clears-Inventory-Ahead-of-New-Products-in-2027.002.webp",
+   "source": "Y.M.Cinema",
+   "category": "video",
+   "date": "2026-12-26T17:17:21.000Z"
+  },
+  {
+   "title": "From Snow Leopards to Whales: The Wildlife Conservation Society’s 12 Favorite Photos of 2026",
+   "link": "https://petapixel.com/2026/12/26/from-snow-leopards-to-whales-the-wildlife-conservation-societys-12-favorite-photos-of-2026/",
+   "summary": "The Wildlife Conservation Society (WCS) has shared its 12 favorite stories and photos from 2026, each showcasing what happens when science and passion for conservation come together. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-26T17:00:24.000Z"
+  },
   {
    "title": "GoPro Gets Nasdaq Warning Ahead of January 4 Starman Optical Merger Vote",
    "link": "https://www.cined.com/gopro-nasdaq-warning-starman-optical-merger-vote/",
@@ -77,7 +131,7 @@
    "title": "How a 19th-Century Farmer Photographed the First-Ever Snowflake",
    "link": "https://petapixel.com/2026/12/26/how-a-19th-century-farmer-photographed-the-first-ever-snowflake/",
    "summary": "Photography has unlocked so many of life's secrets, and the pioneering spirit of its early practitioners is perhaps best exemplified by Wilson Bentley, known as the \"Snowflake Man.\" [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Wilson-Bentley-Snowflakes.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-26T12:00:18.000Z"
@@ -245,6 +299,15 @@
    "date": "2026-12-25T22:03:02.000Z"
   },
   {
+   "title": "First-ever 4K24 12-bit Bayer RAW (CinemaDNG) over USB 3.0 on a Sony ZV-E10.",
+   "link": "https://www.sonyalpharumors.com/first-ever-4k24-12-bit-bayer-raw-cinemadng-over-usb-3-0-on-a-sony-zv-e10/",
+   "summary": "It’s hard for me to keep up with the pace of features added to a ton of cameras. A tipster (thanks, man!) sent me this about the Sony ZV-E10: First-ever 4K24 12-bit…",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/tBP3shkdS8N3-premiere_cinemadng.jpg",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-25T21:27:28.000Z"
+  },
+  {
    "title": "Sony FX5 vs. ARRI ALEXA 35: One for Instagram, the Other for the Big Screen?",
    "link": "https://ymcinema.com/2026/12/25/sony-fx5-arri-alexa-35-viewing-platform/",
    "summary": "Filmmaker Malte Gödderz of Popcorn Productions has put together an intriguing side-by-side comparison of the Sony FX5 and ARRI ALEXA 35. By mounting both cinema cameras on a single rig and capturing the same scenes simul",
@@ -279,15 +342,6 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-25T19:00:04.000Z"
-  },
-  {
-   "title": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
-   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-   "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,50",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T18:45:28.000Z"
   },
   {
    "title": "Leica Celebrates Christmas By Showing Off Some of its Rarest Cameras",
@@ -707,7 +761,7 @@
    "title": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
    "link": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
    "summary": "PGYTECH is entering the hard-shell rolling camera case market with the Roller Air Camera Case 21, a 29-liter carry-on built to protect and organize gear during air travel. [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/PGYTECH-Roller-Air-Camera-Case-21-29L-PetaPixel-Cover.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-24T17:00:18.000Z"
@@ -821,24 +875,6 @@
    "date": "2026-12-24T13:08:03.000Z"
   },
   {
-   "title": "Asus Unveils Five New Bright and Fast ROG OLED Monitors",
-   "link": "https://petapixel.com/2026/12/24/asus-unveils-five-new-bright-and-fast-rog-oled-monitors/",
-   "summary": "Asus is introducing five new ROG OLED monitors at CES 2027, including two 4K displays with Tandem QD-OLED panels, HDR peak brightness up to 1,800 nits, and specs that could appeal to photographers and video editors. [ Re",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T13:00:01.000Z"
-  },
-  {
-   "title": "Thanks to My Sources for This Week’s Rumors — Double-Checking Everything Now!",
-   "link": "https://www.sonyalpharumors.com/thanks-to-my-sources-for-this-weeks-rumors-double-checking-everything-now/",
-   "summary": "Message to sources: In the past seven days, I received multiple rumors about Sony cameras and lenses. Most of the messages are from new sources, so first of all, I want to…",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/dmx-iconic/v1-df7629-camera.png",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-24T12:39:15.000Z"
-  },
-  {
    "title": "Why One Faint Blue Flame Made Flash Useless for This Christmas Shot",
    "link": "https://fstoppers.com/education/why-one-faint-blue-flame-made-flash-useless-christmas-shot-906138?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
    "summary": "A flaming Christmas pudding looks simple on a dessert table, yet the blue flame from burning alcohol is so faint that most studio lighting wipes it out entirely. If you shoot food, products, or any scene with candles or ",
@@ -882,15 +918,6 @@
    "source": "WIRED",
    "category": "ai",
    "date": "2026-12-24T11:00:00.000Z"
-  },
-  {
-   "title": "Sony A7 IV hack: Developer reports 7K open-gate RAW video and 20 fps full-frame bursts!",
-   "link": "https://www.sonyalpharumors.com/sony-a7-iv-hack-developer-reports-7k-open-gate-raw-video-and-20-fps-full-frame-bursts/",
-   "summary": "Sony A7 IV developer Erlla reports recording 7K open-gate RAW video internally with an unofficial firmware build documented on GitHub in the sony-a7m4-custom-firmware project.",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2020/09/Sony-A7IV.jpg",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-24T10:57:25.000Z"
   },
   {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
@@ -1116,15 +1143,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-23T16:41:26.000Z"
-  },
-  {
-   "title": "SG-image Horizon AF 55mm F2 GFX – First Specs, Price and Image Gallery",
-   "link": "https://www.fujirumors.com/sg-image-horizon-af-55mm-f2-gfx-first-specs-price-and-image-gallery/",
-   "summary": "Rumor: A photographer tested an engineering sample of the SG-image Horizon AF 55mm f/2 on the Fujifilm GFX100 II and GFX100S.",
-   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/SG-Image-AF-55mmF2.0.jpg",
-   "source": "Fuji Rumors",
-   "category": "photo",
-   "date": "2026-12-23T16:36:30.000Z"
   },
   {
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -1712,15 +1730,6 @@
    "date": "2026-12-21T23:00:10.000Z"
   },
   {
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-   "image": "https://techcrunch.com/wp-content/uploads/2024/02/GettyImages-1930518491.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-21T21:55:48.000Z"
-  },
-  {
    "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
    "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
    "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
@@ -2250,15 +2259,6 @@
    "source": "MIT Tech Review",
    "category": "ai",
    "date": "2026-12-17T09:40:09.000Z"
-  },
-  {
-   "title": "Sony FX5: A Used Unit on Amazon Now Listed Above the Original Retail Price",
-   "link": "https://ymcinema.com/2026/12/17/sony-fx5-used-price-above-retail-amazon/",
-   "summary": "Nearly five months after its announcement, the Sony FX5 remains in limited supply at some major US retailers. An interesting development spotted by YMCinema on Amazon shows a used unit currently listed for $5,799, about ",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Sony-FX5-A-Used-Unit-on-Amazon-Now-Listed-Above-the-Original-Retail-Price.003.webp",
-   "source": "Y.M.Cinema",
-   "category": "video",
-   "date": "2026-12-17T08:51:27.000Z"
   },
   {
    "title": "13 Trending Sounds on Instagram in December 2026 (+ How to Use Them)",
