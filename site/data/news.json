@@ -1,6 +1,159 @@
 {
- "updated": "2026-12-27T11:58:44.688Z",
+ "updated": "2026-12-27T17:58:22.402Z",
  "items": [
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+   "source": "TechCrunch",
+   "category": "ai",
+   "date": "2026-12-27T17:00:00.000Z"
+  },
+  {
+   "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission",
+   "link": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
+   "summary": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T16:47:31.000Z"
+  },
+  {
+   "title": "Weekly Nikon news flash #918",
+   "link": "https://nikonrumors.com/2026/12/27/weekly-nikon-news-flash-918.aspx/",
+   "summary": "→ Coming soon: AstrHori 15mm f/4 full-frame tilt-shift lens for Nikon Z-mount. → Brightin Star released new Satin Gold Diffusion filters – designed to add a soft, warm golden glow to images, creating a subtle diffusion e",
+   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/66783fc5ly1ikedqebs17j21e02gx7wh-439x550.jpg",
+   "source": "Nikon Rumors",
+   "category": "photo",
+   "date": "2026-12-27T16:23:18.000Z"
+  },
+  {
+   "title": "AP’s Climate Coverage Exemplifies the Age of Multimedia Storytelling",
+   "link": "https://petapixel.com/2026/12/27/aps-climate-coverage-exemplifies-the-age-of-multimedia-storytelling/",
+   "summary": "The Associated Press multimedia climate report from Miami, posted December 18, included video and 17 photos. Photojournalist Alie Skowronski wrote the text and shot the visuals on climate impacts to seabirds. [ Read More",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T16:00:03.000Z"
+  },
+  {
+   "title": "This Custom, Limited Edition Rehoused Leica Lens Looks Amazing",
+   "link": "https://petapixel.com/2026/12/27/this-custom-limited-edition-rehoused-leica-lens-looks-amazing/",
+   "summary": "ATUMI Design and Japan Camera Hunter (JCH) have teamed up on a limited-edition titanium version of Leica's Summicron-M 35mm f/2 ASPH, pairing a revived classic barrel design with custom materials and detailing. [ Read Mo",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T15:30:23.000Z"
+  },
+  {
+   "title": "AI models think GPT-6.2 Astra is hilarious, humans don't",
+   "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and cla",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-27T15:09:44.000Z"
+  },
+  {
+   "title": "The Pope Uses Christmas Day Address to Warn of Dangers Posed by AI",
+   "link": "https://petapixel.com/2026/12/27/the-pope-uses-christmas-day-address-to-warn-of-dangers-posed-by-ai/",
+   "summary": "Pope Leo has renewed his warnings about the risks posed by artificial intelligence during his traditional Christmas Day address at the Vatican. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T14:50:29.000Z"
+  },
+  {
+   "title": "Every New Sony Camera Coming in 2027 (A7S IV, A7C III, A9 IV?)",
+   "link": "https://www.sonyalpharumors.com/every-new-sony-camera-coming-in-2027-a7s-iv-a7c-iii-a9-iv/",
+   "summary": "2027 is going to be a big year for Sony. These are my predictions for every Sony camera and lens coming next year, plus the one that could steal the show. Coming…",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/youtube-WQs1asnwg50.jpg",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-27T14:44:22.000Z"
+  },
+  {
+   "title": "Vegas Pro 2027.0.2 Released – Faster GPU Exports and Smoother MP4 Playback",
+   "link": "https://www.cined.com/vegas-pro-2027-0-2-released-faster-gpu-exports-smoother-mp4-playback/",
+   "summary": "Boris FX has just released Vegas Pro 2027.0.2, the second maintenance update for the 2027 version of its Windows editing software. It speeds up GPU exports, fixes a frame-ordering fault that made exported MP4 files stutt",
+   "image": "https://www.cined.com/content/uploads/2026/12/boris-fx-vegas-pro-2027-0-2-update-featured-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-27T14:32:00.000Z"
+  },
+  {
+   "title": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a ",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/poisonless_poisoning.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-27T14:19:17.000Z"
+  },
+  {
+   "title": "Photographer Henry Diltz Reveals How The Doors Snuck Into a Hotel to Shoot Iconic Album Cover",
+   "link": "https://petapixel.com/2026/12/27/photographer-henry-diltz-reveals-how-the-doors-snuck-into-a-hotel-to-shoot-iconic-album-cover/",
+   "summary": "Legendary photographer Henry Diltz has revealed how he captured the iconic cover image for The Doors’ 1970 album Morrison Hotel in just five minutes, using one roll of film. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T14:00:27.000Z"
+  },
+  {
+   "title": "Netflix Cuts Widely Ridiculed AI Scene From New David Fincher Film",
+   "link": "https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/",
+   "summary": "Netflix has quietly removed a widely criticized AI-generated scene from David Fincher's new movie The Further Mis-Adventures of Cliff Booth, a sequel to Quentin Tarantino's 2019 film Once Upon a Time in Hollywood. [ Read",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T13:31:01.000Z"
+  },
+  {
+   "title": "GlassCamera: free app puts Leica and Hasselblad cameras inside your iPhone",
+   "link": "https://www.provideocoalition.com/glasscamera-free-app-puts-leica-and-hasselblad-cameras-inside-your-iphone/",
+   "summary": "It’s built with AI, but it’s offered with a promise: no accounts, no subscriptions, no tracking, and no cloud uploads. Your photographs stay strictly on your iPhone. Discover GlassCamera! GlassCamera turns your iPhone in",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/glassworksarticle000.jpg",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2026-12-27T13:27:31.000Z"
+  },
+  {
+   "title": "Edvard Misquotes FujiRumors – And Shows How Much Fujifilm Modders Have Improved 5th Gen Camera Autofocus",
+   "link": "https://www.fujirumors.com/edvard-misquotes-fujirumors-and-shows-how-much-fujifilm-modders-have-improved-5th-gen-camera-autofocus/",
+   "summary": "Ouch Edvard!!! Before we share Edvard’s video, one thing. Edvard misquotes FujiRumors, forcing me now to set things right. He shows a screenshot in which I quote a FR-reader who thanked me…",
+   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/youtube-uZAyVG4M4h0.jpg",
+   "source": "Fuji Rumors",
+   "category": "photo",
+   "date": "2026-12-27T13:26:39.000Z"
+  },
+  {
+   "title": "Smaller cameras, bigger batteries: 2026’s emerging camera trends",
+   "link": "https://www.dpreview.com/photography/smaller-cameras-bigger-batteries-2026s-emerging-camera-trends/",
+   "summary": "Taking a look at the tech that defined the year.",
+   "image": "https://www.dpreview.com/wp-content/uploads/2026/10/PI_Sigma_FP2_battery.jpg",
+   "source": "DPReview",
+   "category": "photo",
+   "date": "2026-12-27T13:00:00.000Z"
+  },
+  {
+   "title": "Apollo 8 Captured a Photo of a Nuclear Bomb Exploding on Earth That Nobody Knew About",
+   "link": "https://petapixel.com/2026/12/27/apollo-8-captured-a-photo-of-a-nuclear-bomb-exploding-on-earth-that-nobody-knew-about/",
+   "summary": "Apollo 8 is perhaps most famous for returning with Bill Anders' iconic Earthrise photo. Yet it turns out the mission may have returned with another incredible photograph that everyone missed. [ Read More ]",
+   "image": "",
+   "source": "PetaPixel",
+   "category": "photo",
+   "date": "2026-12-27T12:57:19.000Z"
+  },
+  {
+   "title": "Avengers: Doomsday Shot on ARRI ALEXA 265: The First Film to Use AKIRA Lenses",
+   "link": "https://ymcinema.com/2026/12/27/avengers-doomsday-arri-alexa-265-akira-lenses/",
+   "summary": "ARRI Rental has confirmed that Marvel’s Avengers: Doomsday was captured on ALEXA 265 cameras paired with its exclusive AKIRA lenses. Directed by Anthony and Joe Russo and photographed by cinematographer Newton Thomas Sig",
+   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Avengers-Doomsday-Shot-on-ARRI-ALEXA-265-The-First-Film-to-Use-AKIRA-Lenses.003.webp",
+   "source": "Y.M.Cinema",
+   "category": "video",
+   "date": "2026-12-27T12:16:06.000Z"
+  },
   {
    "title": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
    "link": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
@@ -36,6 +189,15 @@
    "source": "WIRED",
    "category": "ai",
    "date": "2026-12-27T10:30:00.000Z"
+  },
+  {
+   "title": "Why Frost Makes Stalking Fallow Deer So Hard",
+   "link": "https://fstoppers.com/education/why-frost-makes-stalking-fallow-deer-so-hard-906190?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
+   "summary": "Frost makes a winter forest beautiful to photograph, but every step on frozen leaves also announces you to the animals you came to find. Under the trees, the light is often too weak for the shutter speeds that moving wil",
+   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_93.jpg.webp?itok=Pz5hY_lq",
+   "source": "Fstoppers",
+   "category": "photo",
+   "date": "2026-12-27T10:03:02.000Z"
   },
   {
    "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
@@ -398,24 +560,6 @@
    "date": "2026-12-26T09:48:43.000Z"
   },
   {
-   "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-   "link": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-   "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/07/claude_logo.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-26T09:34:32.000Z"
-  },
-  {
-   "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-   "link": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-   "summary": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update app",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/06/mistral-logo-wall-nano-banana-pro-scaled.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-26T09:34:13.000Z"
-  },
-  {
    "title": "Would the rumored 16.8MP Sony A7S IV be enough for your photography?",
    "link": "https://www.sonyalpharumors.com/would-the-rumored-16-8mp-sony-a7s-iv-be-enough-for-your-photography/",
    "summary": "On December 19, I shared a rumor that the full-frame Sony A7S IV would get a 16.8MP sensor.",
@@ -677,15 +821,6 @@
    "date": "2026-12-25T12:08:35.000Z"
   },
   {
-   "title": "Camera Raw 19.1 Can Now Remove Reflections From Glasses Without Generative AI",
-   "link": "https://fstoppers.com/education/camera-raw-191-can-now-remove-reflections-glasses-without-generative-ai-906150?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
-   "summary": "You've probably lost an otherwise great portrait to a window or softbox sitting right over someone's eye in their glasses. Camera Raw now has a tool built for that reflection, and if you photograph people who wear glasse",
-   "image": "https://cdn.fstoppers.com/styles/16_9_max_650/s3/lead/2026/12/thumbnail_85.jpg.webp?itok=y7mNDv32",
-   "source": "Fstoppers",
-   "category": "photo",
-   "date": "2026-12-25T12:03:02.000Z"
-  },
-  {
    "title": "Festive Film Friday: The Best Color Films to Fill Your Christmas Stocking",
    "link": "https://petapixel.com/2026/12/25/festive-film-friday-the-best-color-films-to-fill-your-christmas-stocking/",
    "summary": "‘Tis the holiday season and however you celebrate it we wanted to give you one more reason, so today we are launching our first Color Film Friday as a bit of a Christmas present from us to all of you. Today’s celebration",
@@ -785,15 +920,6 @@
    "date": "2026-12-24T23:52:45.000Z"
   },
   {
-   "title": "Edd Carr Printed Cyanotypes Onto Thrifted Denim for Girl in Red’s ‘Blue’ Music Video",
-   "link": "https://petapixel.com/2026/12/24/edd-carr-printed-cyanotypes-onto-thrifted-denim-for-girl-in-reds-blue-music-video/",
-   "summary": "Photographer and filmmaker Edd Carr, an expert in cyanotype photographic processes, recently collaborated with Norwegian musician Girl in Red on a cyanotype-infused music video for her song \"Blue.\" [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T23:00:45.000Z"
-  },
-  {
    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
    "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -801,33 +927,6 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-24T22:32:42.000Z"
-  },
-  {
-   "title": "Panasonic Lumix in 2026: What a Weird Mix of New Cameras",
-   "link": "https://petapixel.com/2026/12/24/panasonic-lumix-in-2026-what-a-weird-mix-of-new-cameras/",
-   "summary": "Panasonic Lumix celebrated its 25th anniversary this year by releasing some pretty interesting products, though it's not obvious that the company did quite enough to please longtime fans. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T21:00:02.000Z"
-  },
-  {
-   "title": "Sony a7 IV photographer says it took 300 frames to capture this spider at 6x magnification",
-   "link": "https://www.sonyalpharumors.com/sony-a7-iv-photographer-says-it-took-300-frames-to-capture-this-spider-at-6x-magnification/",
-   "summary": "A photographer on r/SonyAlpha says they stacked 300 frames shot with the Sony a7 IV at 6x magnification to create an uncropped spider portrait. I’d love to know what lens setup they…",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/ovoq8riai99i1-scaled.jpeg",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-24T20:32:38.000Z"
-  },
-  {
-   "title": "Director Says HBO’s ‘Harry Potter’ Has ‘Not One Iota’ of Generative AI",
-   "link": "https://petapixel.com/2026/12/24/director-says-hbos-harry-potter-has-not-one-iota-of-generative-ai/",
-   "summary": "HBO's long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no AI was used in production. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T20:00:42.000Z"
   },
   {
    "title": "10 Christmas Horror Movies To Watch This Year",
@@ -846,15 +945,6 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-24T19:30:03.000Z"
-  },
-  {
-   "title": "Learn Wildlife Filmmaking From BBC, Netflix, and Nat Geo Veterans",
-   "link": "https://petapixel.com/2026/12/24/learn-wildlife-filmmaking-from-bbc-netflix-and-nat-geo-veterans/",
-   "summary": "A new wildlife filmmaking education series launches in January 2027, giving aspiring filmmakers a chance to learn from experienced cinematographers, documentary directors, and editors working in natural history productio",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T19:00:58.000Z"
   },
   {
    "title": "Adobe’s Camera Raw Gets a Nice Boost With New Analog Film and Lighting Masks Features",
@@ -902,15 +992,6 @@
    "date": "2026-12-24T17:35:23.000Z"
   },
   {
-   "title": "PGYTECH’s $400 Roller Air Camera Case 21 Rolls Into the Carry-On Camera Case Market",
-   "link": "https://petapixel.com/2026/12/24/pgytechs-400-roller-air-camera-case-21-rolls-into-the-carry-on-camera-case-market/",
-   "summary": "PGYTECH is entering the hard-shell rolling camera case market with the Roller Air Camera Case 21, a 29-liter carry-on built to protect and organize gear during air travel. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T17:00:18.000Z"
-  },
-  {
    "title": "No Subscription, No Learning Curve: Denoise, Sharpen, and Upscale Your Fuji Shots Locally with VideoProc AI V9",
    "link": "https://www.fujirumors.com/denoise-sharpen-and-upscale-your-fuji-shots-locally-with-videoproc-ai-v9-lifetime-license-for-54-95/",
    "summary": "If you shoot Fujifilm, you see this a lot. You pull up a holiday shot in Classic Chrome on a 4K screen, and the mood, tone, and contrast are all there, yet…",
@@ -938,15 +1019,6 @@
    "date": "2026-12-24T15:03:08.000Z"
   },
   {
-   "title": "The Smithsonian Celebrates Aviation and Space History in New Photo Book",
-   "link": "https://petapixel.com/2026/12/24/the-smithsonian-celebrates-aviation-and-space-history-in-new-photo-book/",
-   "summary": "The Smithsonian's National Air and Space Museum has published a new book that explores 365 milestones in aviation and space history, with one significant event for every day of the year. [ Read More ]",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T15:00:17.000Z"
-  },
-  {
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
@@ -954,15 +1026,6 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-24T15:00:00.000Z"
-  },
-  {
-   "title": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
-   "link": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
-   "summary": "A Dutch court has ordered Meta to immediately stop selling its camera-equipped smart glasses in the Netherlands, ruling that the devices lack sufficient safeguards to protect the privacy of people who may be recorded wit",
-   "image": "",
-   "source": "PetaPixel",
-   "category": "photo",
-   "date": "2026-12-24T14:43:16.000Z"
   },
   {
    "title": "How Do You Film a Flying House? Inside Michelle Khare’s ‘Up’ House – Focus Check ep148",
@@ -1136,15 +1199,6 @@
    "date": "2026-12-23T22:19:38.000Z"
   },
   {
-   "title": "Fujifilm instax SQUARE 2 Instant Film Camera (BTS Special Edition) Launched",
-   "link": "https://www.fujirumors.com/fujifilm-instax-square-2-instant-film-camera-bts-special-edition-launched/",
-   "summary": "Fujifilm has launched the instax SQUARE 2 Instant Film Camera BTS Special Edition along with a new instax SQUARE Instant Film BTS Special Edition. You can get the Square 2 special edition…",
-   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/Bildschirmfoto-2026-12-23-um-09.58.47.jpg",
-   "source": "Fuji Rumors",
-   "category": "photo",
-   "date": "2026-12-23T21:53:57.000Z"
-  },
-  {
    "title": "Kofi Yeboah on Shooting Vertiscope, the Lumix SHX1, and Making Your Own Opportunities",
    "link": "https://nofilmschool.com/kofi-yeboah-on-shooting-vertiscope-the-lumix-shx1-and-making-your-own-opportunities",
    "summary": "In this episode of the No Film School Podcast , host GG Hawkins chats with filmmaker, cinematographer, and YouTuber Kofi Yeboah, who explains how he went from shooting fitness videos to landing commercial and documentary",
@@ -1314,15 +1368,6 @@
    "source": "ProVideo Coalition",
    "category": "video",
    "date": "2026-12-23T15:04:11.000Z"
-  },
-  {
-   "title": "RØDE firmware update adds USB-C 4K ISO recording & more to RØDEcaster Video capture modes with version 1.5",
-   "link": "https://www.provideocoalition.com/rode-firmware-update-adds-usb-c-4k-iso-recording-more-to-rodecaster-video-capture-modes-with-version-1-5/",
-   "summary": "RØDE just announced firmware 1.5, a free update for its RØDECaster Video, RØDECaster Video S and RØDECaster Video Core devices, introducing a switching workflow to the 4K UHD and FHD (1080p) Capture Modes: creators can n",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/Rode-firmeware-2026.jpeg",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-23T14:57:18.000Z"
   },
   {
    "title": "Kinefinity VISTA 6K Lab Test – Rolling Shutter, Dynamic Range and Exposure Latitude",
@@ -1604,15 +1649,6 @@
    "date": "2026-12-22T15:45:15.000Z"
   },
   {
-   "title": "Are we in the middle of the next crypto war?",
-   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "ai",
-   "date": "2026-12-22T15:00:00.000Z"
-  },
-  {
    "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
    "link": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
    "summary": "All Apple users should install the latest update to patch a serious security flaw. Here’s why.",
@@ -1638,15 +1674,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-22T13:00:00.000Z"
-  },
-  {
-   "title": "Sony Drops Tamron Takeover Bid – Lens Maker Stays Independent",
-   "link": "https://www.cined.com/sony-drops-tamron-takeover-bid-lens-maker-stays-independent/",
-   "summary": "Sony has withdrawn its proposal to buy Tamron and turn the Japanese lens maker into a wholly owned subsidiary. Tamron stays an independent company that builds lenses for Sony, Nikon, Canon, and FUJIFILM cameras, while So",
-   "image": "https://www.cined.com/content/uploads/2026/12/sony-tamron-takeover-withdrawn-featured-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-22T12:14:53.000Z"
   },
   {
    "title": "An update on OpenAI’s approach to safety cases",
@@ -1982,15 +2009,6 @@
    "date": "2026-12-20T14:00:00.000Z"
   },
   {
-   "title": "Hasselblad’s 65mm F1.7 medium format lens is beautiful… with a quirk",
-   "link": "https://www.dpreview.com/samples/hasselblads-65mm-f1-7-medium-format-lens-is-beautiful-with-a-quirk/",
-   "summary": "The bokeh is beautiful, as long as you're a fan of octagons.",
-   "image": "https://www.dpreview.com/wp-content/uploads/2026/12/Image-6-X2D-II-100C-XCD-65E-16x9-Lead-3.jpg",
-   "source": "DPReview",
-   "category": "photo",
-   "date": "2026-12-20T13:00:00.000Z"
-  },
-  {
    "title": "Nikon Patents a Four-Layer Image Sensor for Multiple Frame Rates Simultaneously",
    "link": "https://ymcinema.com/2026/12/20/nikon-four-layer-image-sensor-multiple-frame-rates/",
    "summary": "Nikon’s recently published patent application, titled Imaging Element and Imaging Device, describes a four-layer stacked image sensor that can operate different groups of pixels at multiple frame rates simultaneously. Th",
@@ -2106,15 +2124,6 @@
    "source": "Canon Rumors",
    "category": "photo",
    "date": "2026-12-18T13:24:28.000Z"
-  },
-  {
-   "title": "Amazon’s Most Popular Mirrorless Cameras Right Now",
-   "link": "https://ymcinema.com/2026/12/18/amazons-most-popular-mirrorless-cameras-right-now/",
-   "summary": "With Christmas approaching, Amazon’s mirrorless camera listings offer an interesting snapshot of consumer purchasing activity. As of December 18, 2026, five particularly popular camera bodies from Sony and Canon range in",
-   "image": "https://ymcinema.com/wp-content/uploads/2026/12/Amazons-Most-Popular-Mirrorless-Cameras-Right-Now.002.webp",
-   "source": "Y.M.Cinema",
-   "category": "video",
-   "date": "2026-12-18T12:01:16.000Z"
   },
   {
    "title": "13 Trending Songs on TikTok in December 2026 (+ How to Use Them)",
@@ -2286,15 +2295,6 @@
    "source": "Hugging Face",
    "category": "ai",
    "date": "2026-12-17T00:00:00.000Z"
-  },
-  {
-   "title": "Full list of discounted Nikkor Z lenses in the US: some lenses are now up to 40% off",
-   "link": "https://nikonrumors.com/2026/12/16/full-list-of-discounted-nikkor-z-lenses-in-the-us-some-lenses-are-now-up-to-40-off.aspx/",
-   "summary": "A quick update on my previous post about the latest Nikon rebates in the US: I have now included the full list of discounted Nikkor Z lenses. Nikon also still has the Z-lens trade-in program, where you can get up to $300",
-   "image": "https://nikonrumors.com/wp-content/uploads/2026/12/2612-0985_EB_Service_ZLens_SA_Dec11-Jan3-550x403.jpg",
-   "source": "Nikon Rumors",
-   "category": "photo",
-   "date": "2026-12-16T23:04:37.000Z"
   },
   {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
