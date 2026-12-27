@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-27T05:07:23.847Z",
+ "updated": "2026-12-27T11:58:44.688Z",
  "items": [
+  {
+   "title": "Nikon Patent Describes One Camera Recording Several LED Wall Scenes at Once",
+   "link": "https://www.cined.com/nikon-patent-multi-track-recording-led-wall-virtual-production/",
+   "summary": "Nikon has been granted a US patent for a cinema camera that records several LED wall scenes in a single take, for example day, night, and green screen, and saves each one as its own track. The camera in the drawings look",
+   "image": "https://www.cined.com/content/uploads/2026/12/nikon-red-multi-track-virtual-production-patent-featured-300x169.jpg",
+   "source": "CineD",
+   "category": "video",
+   "date": "2026-12-27T11:52:29.000Z"
+  },
+  {
+   "title": "Vibe Printing Is the Future of Manufacturing",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "image": "https://media.wired.com/photos/6b230a3cc79e9882e33746d1/master/pass/Home%20Factory%20final.jpg",
+   "source": "WIRED",
+   "category": "ai",
+   "date": "2026-12-27T11:00:00.000Z"
+  },
+  {
+   "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+   "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees sig",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-27T10:45:24.000Z"
+  },
+  {
+   "title": "It’s Official. I’m a Widget Guy Now",
+   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+   "image": "https://media.wired.com/photos/6b21ccb3e9a4cce96f238490/master/pass/GettyImages-2306943809.jpg",
+   "source": "WIRED",
+   "category": "ai",
+   "date": "2026-12-27T10:30:00.000Z"
+  },
+  {
+   "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "summary": "Tencent's Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs ",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-27T09:54:10.000Z"
+  },
+  {
+   "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2026-12-27T09:50:42.000Z"
+  },
+  {
+   "title": "Save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor",
+   "link": "https://www.newsshooter.com/2026/12/26/save-800-usd-on-the-dell-ultrasharp-39-7-5k-hdr-120hz-curved-thunderbolt-hub-monitor/",
+   "summary": "You can save $800 USD on the Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor and purchase it for $1,499.99 USD. Key features The Dell UltraSharp 39.7″ 5K HDR 120Hz Curved Thunderbolt Hub Monitor is able",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/DELL.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-27T06:34:39.000Z"
+  },
+  {
+   "title": "Save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card",
+   "link": "https://www.newsshooter.com/2026/12/26/save-145-usd-on-the-delkin-devices-512gb-power-4-0-cfexpress-type-b-memory-card/",
+   "summary": "You can save $145 USD on the Delkin Devices 512GB POWER 4.0 CFexpress Type B Memory Card and purchase it for $294.99 USD. Key features The 512GB POWER 4.0 CFexpress Type B Memory Card is designed for professional photogr",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Delkin-1.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2026-12-27T06:28:19.000Z"
+  },
   {
    "title": "Modders Are Proving Your Camera Can Do More Than Its Maker Allows",
    "link": "https://fstoppers.com/gear/modders-are-proving-your-camera-can-more-its-maker-allows-906216?utm_source=fstoppers&utm_medium=RSS&utm_campaign=rss_feed_articles",
@@ -108,15 +180,6 @@
    "source": "The Decoder",
    "category": "ai",
    "date": "2026-12-26T19:10:36.000Z"
-  },
-  {
-   "title": "Hot Rumor time coming next week!",
-   "link": "https://www.sonyalpharumors.com/hot-rumor-time-coming-next-week/",
-   "summary": "I promised you a firework of rumors after Christmas. Buckle up folks…it’s Sony time ;) Many many sources shared info about multiple cameras and lenses. I am double and triple checking all…",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Sony-BIG-reveal-scaled.jpeg",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-26T18:44:18.000Z"
   },
   {
    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -353,24 +416,6 @@
    "date": "2026-12-26T09:34:13.000Z"
   },
   {
-   "title": "Researchers test AI agents on cloning popular open-source software without source code",
-   "link": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-   "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GP",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/programbench-pro-generated-image-nano-banana-pro.jpeg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-26T08:12:33.000Z"
-  },
-  {
-   "title": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
-   "link": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-   "summary": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the mode",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cale_qwen.jpg",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-26T08:00:06.000Z"
-  },
-  {
    "title": "Would the rumored 16.8MP Sony A7S IV be enough for your photography?",
    "link": "https://www.sonyalpharumors.com/would-the-rumored-16-8mp-sony-a7s-iv-be-enough-for-your-photography/",
    "summary": "On December 19, I shared a rumor that the full-frame Sony A7S IV would get a 16.8MP sensor.",
@@ -461,15 +506,6 @@
    "date": "2026-12-25T19:54:05.000Z"
   },
   {
-   "title": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
-   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-   "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-3",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-25T19:35:47.000Z"
-  },
-  {
    "title": "Merry Christmas, FujiRumors Friends! 🎄",
    "link": "https://www.fujirumors.com/merry-christmas-fujirumors-friends-%f0%9f%8e%84/",
    "summary": "Fellow FR-readers, This Christmas, I hope you get to spend time with the people you love and take a few photos you’ll still smile at years from now. And thank you for…",
@@ -540,6 +576,15 @@
    "source": "No Film School",
    "category": "video",
    "date": "2026-12-25T17:00:03.000Z"
+  },
+  {
+   "title": "Hot Rumor time coming next week!",
+   "link": "https://www.sonyalpharumors.com/hot-rumor-time-coming-next-week/",
+   "summary": "I promised you a firework of rumors after Christmas. Buckle up folks…it’s Sony time ;) Many many sources shared info about multiple cameras and lenses. I am double and triple checking all…",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Sony-BIG-reveal-scaled.jpeg",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2026-12-25T16:48:02.000Z"
   },
   {
    "title": "DYK? The Same Director Made 'Black Christmas' and 'A Christmas Story'",
@@ -1406,24 +1451,6 @@
    "date": "2026-12-23T07:00:00.000Z"
   },
   {
-   "title": "Save $180 USD on the Think Tank Photo Urban Access 13 Backpack",
-   "link": "https://www.newsshooter.com/2026/12/22/save-180-usd-on-the-think-tank-photo-urban-access-13-backpack/",
-   "summary": "You can save $180 USD on the Think Tank Photo Urban Access 13 Backpack and purchase it for $85.75 USD. Key features The Urban Access 13 Backpack has a spacious main compartment that accommodates your DSLR or mirrorless c",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Think-Tank.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-23T05:32:40.000Z"
-  },
-  {
-   "title": "Save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3",
-   "link": "https://www.newsshooter.com/2026/12/22/save-1200-usd-on-the-smallhd-cine-7-red-rcp2-monitor-kit-for-komodo-dsmc3-2/",
-   "summary": "You can save $1,200 USD on the SmallHD Cine 7 RED RCP2 Monitor Kit for KOMODO/DSMC3 and purchase it for $1,399 USD. Key features The Cine 7 RED RCP2 Monitor Kit provides professional monitoring for your KOMODO or RED DSM",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/SmallHD-Deal-1.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-23T05:25:37.000Z"
-  },
-  {
    "title": "Could Nikon announce something like this: Nikon Z SP camera mockup",
    "link": "https://nikonrumors.com/2026/12/22/could-nikon-announce-something-like-this-nikon-z-sp-camera-mockup.aspx/",
    "summary": "After my post from earlier today, a reader sent me this link to Nikonland.it featuring a Nikon Z SP concept – a rangefinder-style Z-mount camera inspired by the classic Nikon S film series (this is not a rumor or a leak,",
@@ -1640,15 +1667,6 @@
    "date": "2026-12-22T11:00:00.000Z"
   },
   {
-   "title": "SplitRig 1.1.13 Released – Better Bluetooth Mic Sound for the Free iPhone Dual Camera App",
-   "link": "https://www.cined.com/splitrig-1-1-13-released-better-bluetooth-mic-sound-for-the-free-iphone-dual-camera-app/",
-   "summary": "SplitRig, the free app that records the front and rear iPhone cameras into one video, has just been updated to version 1.1.13. It is a small release: the sound with Bluetooth microphones gets better, the front camera now",
-   "image": "https://www.cined.com/content/uploads/2026/12/splitrig-dual-camera-app-layouts-featured-300x169.jpg",
-   "source": "CineD",
-   "category": "video",
-   "date": "2026-12-22T10:47:09.000Z"
-  },
-  {
    "title": "Facebook Ads, Instagram Content Strategy, and Industry News",
    "link": "https://www.socialmediaexaminer.com/facebook-ads-instagram-content-strategy-and-industry-news/",
    "summary": "All-Access and General Access prices go up Thursday. Lock in your seat in Anaheim before the holiday. Get my tickets Here’s a recap of the most important insights, trends, and updates you need to know about today! Catch ",
@@ -1728,15 +1746,6 @@
    "source": "ZDNet",
    "category": "ai",
    "date": "2026-12-21T23:00:10.000Z"
-  },
-  {
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-   "image": "https://media.wired.com/photos/6b2984274f9ebb3ca28449a1/master/pass/Congress-Votes-to-Rein-In-Trump-Power-Over-AI-Chip-Exports-to-China-Business.jpg",
-   "source": "WIRED",
-   "category": "ai",
-   "date": "2026-12-21T21:52:38.000Z"
   },
   {
    "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
@@ -1899,15 +1908,6 @@
    "source": "Ars Technica",
    "category": "ai",
    "date": "2026-12-21T12:00:51.000Z"
-  },
-  {
-   "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-   "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-   "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-   "image": "https://media.wired.com/photos/6abeb0c6be4bdb85e3b4d7e4/master/pass/Artificial-NYFF-Screening-Culture.jpg",
-   "source": "WIRED",
-   "category": "ai",
-   "date": "2026-12-21T12:00:00.000Z"
   },
   {
    "title": "How to Choose a Camera for Astrophotography in 2027",
