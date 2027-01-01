@@ -1,6 +1,96 @@
 {
- "updated": "2027-01-01T01:31:58.424Z",
+ "updated": "2027-01-01T09:30:36.384Z",
  "items": [
+  {
+   "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "summary": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unr",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2027-01-01T09:01:47.000Z"
+  },
+  {
+   "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+   "link": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+   "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anth",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
+   "source": "The Decoder",
+   "category": "ai",
+   "date": "2027-01-01T08:01:11.000Z"
+  },
+  {
+   "title": "New features in After Effects in 2026",
+   "link": "https://www.provideocoalition.com/aenew2026/",
+   "summary": "AI has put pressure on artists and companies that have supported them, especially if there’s a subscription instead of user license. Adobe subscription prices have risen over the years and now there added costs of AI cre",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/aeicon_b-417x400.jpg",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2027-01-01T07:59:26.000Z"
+  },
+  {
+   "title": "What our Sony Facebook groups talked about this week",
+   "link": "https://www.sonyalpharumors.com/sony-facebook-groups-most-discussed-this-week/",
+   "summary": "The most discussed posts of the last seven days in our eight Sony Facebook groups, from A7S IV leaks to \"is there a better camera than my A1 II?\"",
+   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Sony-Alpha-lineup.png",
+   "source": "Sony Alpha Rumors",
+   "category": "photo",
+   "date": "2027-01-01T07:30:16.000Z"
+  },
+  {
+   "title": "2027 Begins with a Big Thank You… and My Best Wishes to All of You!",
+   "link": "https://www.fujirumors.com/2027-begins-with-a-big-thank-you-and-my-best-wishes-to-all-of-you/",
+   "summary": "I’d like to begin by expressing a BIG THANKS for all of those, who supported FujiRumors throughout 2026: to all our sources, trusted, new or anonymous. Without you, I’d be lost in…",
+   "image": "https://www.fujirumors.com/wp-content/uploads/2027/01/Happy-New-Yaer.jpg",
+   "source": "Fuji Rumors",
+   "category": "photo",
+   "date": "2027-01-01T07:20:12.000Z"
+  },
+  {
+   "title": "The Most Popular Digital Cameras: 2026 Best Sellers by Brand",
+   "link": "https://digital-photography-school.com/popular-digital-cameras-and-gear/",
+   "summary": "The post The Most Popular Digital Cameras: 2026 Best Sellers by Brand appeared first on Digital Photography School . It was authored by Darren Rowse . See the most popular digital cameras from Canon, Sony, Nikon, Fujifil",
+   "image": "https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2027/01/canon-powershot-g7-x-mark-iii.webp?resize=480%2C320&#038;ssl=1",
+   "source": "Digital Photography School",
+   "category": "photo",
+   "date": "2027-01-01T05:51:58.000Z"
+  },
+  {
+   "title": "The Most Popular Camera Lenses: 2026 Best Sellers by Brand",
+   "link": "https://digital-photography-school.com/30-popular-dslr-lenses-readers/",
+   "summary": "The post The Most Popular Camera Lenses: 2026 Best Sellers by Brand appeared first on Digital Photography School . It was authored by Darren Rowse . Discover the most popular camera lenses for Canon, Sony, Nikon and Fuji",
+   "image": "https://i0.wp.com/digital-photography-school.com/wp-content/uploads/2027/01/sigma-24-70mm-f2-8-dg-dn-ii-art.webp?resize=480%2C320&#038;ssl=1",
+   "source": "Digital Photography School",
+   "category": "photo",
+   "date": "2027-01-01T05:48:07.000Z"
+  },
+  {
+   "title": "3D Film Parts Tilta Nucleus M2 hand unit ergo grip",
+   "link": "https://www.newsshooter.com/2026/12/31/3d-film-parts-tilta-nucleus-m2-hand-unit-ergo-grip/",
+   "summary": "The 3D Film Parts Tilta Nucleus M2 hand unit ergo grip bolts on to the back using the unit’s own screw points. It features a soft, textured pad shaped for your hand and an accessory mount on the top. It looks to be a goo",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/3D-Film-Parts-Tilta-Nucleus-M2-hand-unit-ergo-grip.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2027-01-01T05:15:22.000Z"
+  },
+  {
+   "title": "TYPHOON DIY digital cinema camera",
+   "link": "https://www.newsshooter.com/2026/12/31/typhoon-diy-digital-cinema-camera/",
+   "summary": "TYPHOON is a DIY digital cinema camera in a 3D-printed body that utilizes a Raspberry Pi 5 and a Sony IMX585 sensor (1/1.2”) on a StarlightEye board. Italian production company Disgrazia has shared some examples of the o",
+   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/TYPHOON-DIY-digital-cinema-camera.jpg",
+   "source": "Newsshooter",
+   "category": "video",
+   "date": "2027-01-01T05:03:51.000Z"
+  },
+  {
+   "title": "One guy, one AI, one Sci-Fi war short film",
+   "link": "https://www.provideocoalition.com/one-guy-one-ai-one-sci-fi-war-short-film/",
+   "summary": "To quote Apocalypse Now….The Horror, The Horror…………..So here’s the deal. I’m making a sci-fi war short film in the comfort of my own home. No crew, no soundstage, no pile of studio money. Just me, Blender, one pretty goo",
+   "image": "https://www.provideocoalition.com/wp-content/uploads/ozgk7yjyy4591.jpg",
+   "source": "ProVideo Coalition",
+   "category": "video",
+   "date": "2027-01-01T01:41:48.000Z"
+  },
   {
    "title": "25 Practical Photography Projects for the New Year",
    "link": "https://digital-photography-school.com/25-practical-photography-projects/",
@@ -113,7 +203,7 @@
    "title": "The P-35 Pinhole Camera Promises Dreamy Analog Photos for Photographers of All Skill Levels",
    "link": "https://petapixel.com/2026/12/31/the-p-35-pinhole-camera-promises-dreamy-analog-photos-for-photographers-of-all-skill-levels/",
    "summary": "Pinhole cameras have remained popular for a very long time, with new ones popping up on the market all the time. Slower Things' new 3D-printed P-35 pinhole camera sports a relatively modern, compact design. [ Read More ]",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Slower-Things-Pinhole-P-35-Gray-Left_1920x1920_crop_center.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-31T19:00:17.000Z"
@@ -302,7 +392,7 @@
    "title": "The Best of the Rest 2026: Gear We Love But Didn’t Talk About",
    "link": "https://petapixel.com/2026/12/31/the-best-of-the-rest-2026-gear-we-love-but-didnt-talk-about/",
    "summary": "We see a ton of gear throughout a calendar year here at PetaPixel, and that means we simply can't get to everything. But just because we didn't do full reviews or videos on something doesn't mean we didn't like it. [ Rea",
-   "image": "",
+   "image": "https://petapixel.com/assets/uploads/2026/12/The-Best-of-the-Rest-2026-Gear-We-Love-But-Didnt-Talk-About.jpg",
    "source": "PetaPixel",
    "category": "photo",
    "date": "2026-12-31T14:00:15.000Z"
@@ -540,15 +630,6 @@
    "source": "Sony Alpha Rumors",
    "category": "photo",
    "date": "2026-12-31T08:31:33.000Z"
-  },
-  {
-   "title": "Full new images and specs of the upcoming Samyang 28-135mm f/2.8 FE lens",
-   "link": "https://www.sonyalpharumors.com/full-new-images-and-specs-of-the-upcoming-samyang-28-135mm-f-2-8-fe-lens/",
-   "summary": "On February 4 Samyang will launch this new 28-135mm f/2.8 FE lens. The only real lens coming close is this Sigma 28–105mm f/2.8 DG DN Art lens. But the Sigma is surprisingly…",
-   "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/Samyang-28-135mm-FE-1-Sony-A7.png",
-   "source": "Sony Alpha Rumors",
-   "category": "photo",
-   "date": "2026-12-31T08:28:51.000Z"
   },
   {
    "title": "PanterLA: an open machine for developing film at home",
@@ -893,15 +974,6 @@
    "date": "2026-12-30T15:00:13.000Z"
   },
   {
-   "title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
-   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
-   "summary": "ByteDance is launching SeedWorld, a \"programmable world model\" that generates 4D worlds complete with physics, long-term memory, and sound. Users can control cameras, objects, and events with a mouse, keyboard, or voice ",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-e1798642166843.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-30T14:46:24.000Z"
-  },
-  {
    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
    "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
    "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports t",
@@ -918,15 +990,6 @@
    "source": "CineD",
    "category": "video",
    "date": "2026-12-30T14:03:52.000Z"
-  },
-  {
-   "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
-   "link": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
-   "summary": "Alibaba ATH has released Qwen-Image-3.5, a new AI model for generating and editing images. The company says it can preserve details through hundreds of edits, combine up to 10 reference images, and generate files with tr",
-   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png",
-   "source": "The Decoder",
-   "category": "ai",
-   "date": "2026-12-30T13:26:54.000Z"
   },
   {
    "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
@@ -1100,15 +1163,6 @@
    "date": "2026-12-29T20:15:00.000Z"
   },
   {
-   "title": "Viltrox 50-150mm Autofocus Lens Teased – First Viltrox APS-C AF Zoom Lens for Fujifilm X",
-   "link": "https://www.fujirumors.com/viltrox-50-150mm-autofocus-lens-teased-first-viltrox-aps-c-af-zoom-lens-for-fujifilm-x/",
-   "summary": "For Christmas, Viltrox sent out some Christmas gifts to influencers and bloggers. The interesting thing: the box teased a Viltrox AF 50-150mm autofocus lens coming in 2027, as you can see on…",
-   "image": "https://www.fujirumors.com/wp-content/uploads/2026/12/Viltrox-AF-50-150mm.jpeg",
-   "source": "Fuji Rumors",
-   "category": "photo",
-   "date": "2026-12-29T20:06:37.000Z"
-  },
-  {
    "title": "Adam Schiff to Renew Push for Federal Film and TV Tax Credit in 2027",
    "link": "https://www.provideocoalition.com/schiff-federal-film-tv-tax-credit-2027/",
    "summary": "Sen. Adam Schiff said the push for a federal film and TV production tax credit will resume in 2027. Congress closed out 2026 without taking up the incentive. Schiff said he was disappointed that the legislation was left ",
@@ -1154,15 +1208,6 @@
    "date": "2026-12-29T17:19:05.000Z"
   },
   {
-   "title": "Cutefish, Reef and Vellum: not yet working together",
-   "link": "https://www.provideocoalition.com/cutefish-reef-and-vellum-not-yet-working-together/",
-   "summary": "On December 10, 2026, I published the article: Beyond Hackintosh: Linux begins learning how to run Mac apps without macOS, where Cutefish (with Reef) was the most promising Linux project focused on this area. Ahead, I’ll",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/Cutefish-with-Vellum.jpg",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-29T17:02:59.000Z"
-  },
-  {
    "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
    "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
    "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
@@ -1170,15 +1215,6 @@
    "source": "TechCrunch",
    "category": "ai",
    "date": "2026-12-29T16:05:00.000Z"
-  },
-  {
-   "title": "Tool Tip Tuesday for Adobe Premiere: Turn off Auto-update in the Creative Cloud app",
-   "link": "https://www.provideocoalition.com/tool-tip-tuesday-for-adobe-premiere-turn-off-auto-update-in-the-creative-cloud-app/",
-   "summary": "Welcome to Tool Tip Tuesday for Adobe Premiere on ProVideo Coalition An Adobe Creative Cloud subscription uses the Creative Cloud app to install and manage updates for all of your Adobe applications. There is a setting f",
-   "image": "https://www.provideocoalition.com/wp-content/uploads/tooltip_auto-update.jpg",
-   "source": "ProVideo Coalition",
-   "category": "video",
-   "date": "2026-12-29T16:03:30.000Z"
   },
   {
    "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -1332,24 +1368,6 @@
    "source": "Newsshooter",
    "category": "video",
    "date": "2026-12-29T01:47:55.000Z"
-  },
-  {
-   "title": "Save $1,203 USD on the Luxli Timpani² 1×1 RGB LED Light Panel (3-Pack)",
-   "link": "https://www.newsshooter.com/2026/12/28/save-1203-usd-on-the-luxli-timpani%c2%b2-1x1-rgb-led-light-panel-3-pack/",
-   "summary": "You can save $1,203 USD on the Luxli Timpani² 1×1 RGB LED Light Panel (3-Pack) and purchase it for $2,094 USD. This would make for a good kit for anyone who travels a lot and needs to run fixtures remotely from camera ba",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/Luxli.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-29T00:01:15.000Z"
-  },
-  {
-   "title": "Save $20,000 USD on the ARRI ALEXA 35 Premium Production Set (19mm Studio)",
-   "link": "https://www.newsshooter.com/2026/12/28/save-20000-usd-on-the-arri-alexa-35-premium-production-set-19mm-studio/",
-   "summary": "Up until the 31st December, you can save $20,000 USD on the ARRI ALEXA 35 Premium Production Set (19mm Studio) and purchase it for $66,270 USD. Key features Key to the ALEXA 35’s amazing image quality is a new 4.6K Super",
-   "image": "https://media.newsshooter.com/wp-content/uploads/2026/12/ARRI-Deal.jpg",
-   "source": "Newsshooter",
-   "category": "video",
-   "date": "2026-12-28T23:53:19.000Z"
   },
   {
    "title": "Additional information/rumors on the upcoming Nikon compact full-frame Z-mount camera",
@@ -1710,15 +1728,6 @@
    "source": "DPReview",
    "category": "photo",
    "date": "2026-12-25T11:36:05.000Z"
-  },
-  {
-   "title": "TikTok Statistics in 2027: Audience, Engagement, and Ad Data for Social Media Managers",
-   "link": "https://metricool.com/tiktok-statistics/",
-   "summary": "TikTok's audience keeps growing, and the way brands reach it keeps changing. These TikTok statistics cover the platform's users, engagement by account size, content, discovery, ads, and TikTok Shop.",
-   "image": "https://metricool.com/wp-content/uploads/tiktok-statistics.webp",
-   "source": "Metricool",
-   "category": "tiktok",
-   "date": "2026-12-25T10:00:00.000Z"
   },
   {
    "title": "What to expect next from Nikon (updated December 2026)",
@@ -2351,20 +2360,20 @@
    "date": "2026-12-04T15:00:12.000Z"
   },
   {
-   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
-   "source": "TechCrunch",
-   "category": "instagram",
-   "date": "2026-12-02T16:00:00.000Z"
-  },
-  {
    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
    "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements t",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Instagram-AI-content-recommendations.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
    "source": "The Verge",
+   "category": "instagram",
+   "date": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+   "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+   "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+   "source": "TechCrunch",
    "category": "instagram",
    "date": "2026-12-02T16:00:00.000Z"
   },
